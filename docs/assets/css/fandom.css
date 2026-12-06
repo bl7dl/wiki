@@ -93,6 +93,7 @@ html[data-theme="dark"] {
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -103,6 +104,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: clip;
 }
 
 a {
@@ -162,6 +164,8 @@ pre code {
   position: sticky;
   top: 0;
   z-index: 900;
+  width: 100%;
+  flex-shrink: 0;
   background: var(--topbar-bg);
   border-bottom: 1px solid var(--topbar-border);
   color: var(--topbar-text);
@@ -184,6 +188,7 @@ pre code {
   align-items: center;
   gap: 14px;
   flex-shrink: 0;
+  min-width: 0;
 }
 
 .topbar-brand {
@@ -223,7 +228,8 @@ pre code {
 /* Search bar */
 .topbar-search {
   position: relative;
-  flex: 1 1 360px;
+  flex: 1 1 200px;
+  min-width: 0;
   max-width: 460px;
 }
 
@@ -354,6 +360,8 @@ pre code {
 .shield-btn,
 .theme-toggle,
 .mobile-nav-toggle {
+  appearance: none;
+  -webkit-appearance: none;
   border: 1px solid transparent;
   background: transparent;
   color: #e4e9ee;
@@ -376,8 +384,9 @@ pre code {
 }
 
 .theme-toggle {
-  background: #252e35;
-  border-color: #39444d;
+  background-color: #252e35;
+  border: 1px solid #39444d;
+  color: #eef1f3;
   height: 30px;
   width: 32px;
   display: inline-flex;
@@ -392,8 +401,9 @@ html[data-theme="dark"] .theme-icon-light {
 
 .mobile-nav-toggle {
   display: none;
-  background: #252e35;
-  border-color: #39444d;
+  background-color: #252e35;
+  border: 1px solid #39444d;
+  color: #eef1f3;
   height: 30px;
   padding: 0 9px;
 }
@@ -594,6 +604,7 @@ html[data-theme="dark"] .theme-icon-light {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-width: 0;
 }
 
 .rail-module {
@@ -602,6 +613,7 @@ html[data-theme="dark"] .theme-icon-light {
   border-radius: 4px;
   padding: 14px 16px;
   box-shadow: var(--shadow-page);
+  min-width: 0;
 }
 
 .rail-toc-module {
@@ -845,6 +857,7 @@ html[data-theme="dark"] .theme-icon-light {
 
 /* Headings inside article */
 .article-content h2 {
+  display: flow-root;
   margin: 26px 0 10px;
   padding-bottom: 5px;
   border-bottom: 1px solid var(--border);
@@ -1059,8 +1072,8 @@ h4:hover .heading-anchor {
    TOC, Quotes, Callouts, Tabs, Spoilers, Tables
    ========================================================================== */
 .toc {
-  display: inline-block;
-  min-width: 240px;
+  display: flow-root;
+  width: auto;
   max-width: 100%;
   margin: 6px 0 18px;
   background: var(--surface-alt);
@@ -1091,17 +1104,37 @@ h4:hover .heading-anchor {
 }
 
 .toc-list {
+  list-style: none;
+  counter-reset: toc-h2;
   margin: 8px 0 0;
-  padding-left: 20px;
+  padding-left: 0;
 }
 
 .toc-list.is-collapsed {
   display: none;
 }
 
+.toc-list li {
+  margin: 2px 0;
+}
+
+.toc-level-2 {
+  counter-increment: toc-h2;
+}
+
+.toc-level-2::before {
+  content: counter(toc-h2) ". ";
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
 .toc-level-3 {
-  margin-left: 14px;
-  list-style-type: circle;
+  margin-left: 18px;
+}
+
+.toc-level-3::before {
+  content: "• ";
+  color: var(--text-muted);
 }
 
 /* Pull-quotes */
@@ -1848,16 +1881,109 @@ h4:hover .heading-anchor {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 960px) {
   .topbar-quick-link,
-  .shield-label,
+  .shield-label {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
   .search-kbd {
     display: none;
+  }
+
+  .fandom-topbar {
+    position: static;
+    height: auto;
+  }
+
+  .fandom-topbar-inner {
+    flex-wrap: wrap;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .topbar-left {
+    flex: 1 1 0%;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .topbar-brand {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .topbar-brand-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 13px;
+  }
+
+  .topbar-controls {
+    flex-shrink: 0;
+    gap: 6px;
+  }
+
+  .shield-control {
+    padding: 2px 3px;
+  }
+
+  .shield-btn {
+    padding: 2px 5px;
+    font-size: 12px;
+  }
+
+  .theme-toggle {
+    width: 30px;
+    height: 28px;
+    padding: 0;
   }
 
   .mobile-nav-toggle {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 28px;
+    padding: 0;
+  }
+
+  .topbar-search {
+    order: 3;
+    flex: 1 0 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .topbar-search-input {
+    height: 32px;
+    padding: 0 10px;
+  }
+
+  .community-header {
+    padding: 14px 12px 0;
+  }
+
+  .community-emblem {
+    width: 44px;
+    height: 44px;
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+
+  .community-title {
+    font-size: 21px;
+  }
+
+  .fandom-shell {
+    padding: 12px 10px 24px;
+  }
+
+  .article-title {
+    font-size: 24px;
   }
 
   .community-nav {
