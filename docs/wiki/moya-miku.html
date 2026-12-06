@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Моя Мику — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Истинная концовка рута «Мику-Диджей», открывающаяся через общий эпилог «Мёрзну без тебя»: история о срыве из лагеря, чужой памяти носителя, письме из Саппоро и втором шансе в «Совёнке».">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 7</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мультиверс</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дорога</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Юля</span>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Разбор концовки «Искорка»</span>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">Концовка «Моя Мику»</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="moya-miku" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-routes">Сюжет, руты и разборы</a>
+      <span class="crumb-sep">/</span>
+      <span>Моя Мику</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/khronologii-i-razbory.html">Хронологии и разборы</a>,         <a href="../category/miku-didzhey.html">Мику-Диджей</a>,         <a href="../category/kontsovki.html">Концовки</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Моя Мику</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Хронология / Разбор</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~10 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Концовка «Моя Мику», Разбор концовки «Моя Мику», Истинная концовка Мику-Диджей, Мёрзну без тебя, С новым счастьем</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Моя Мику</div>
+        <div class="pi-subtitle">Истинная концовка рута «Мику-Диджей»</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Воссоединение</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Встреча в детстве</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/moya-miku-reenter.jpg" alt="Моя Мику — Воссоединение" loading="lazy">
+          <figcaption class="pi-caption">Семён и Мику в музыкальном клубе («Мику-Диджей — концовка «Моя Мику»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/moya-miku-lost-boy.jpg" alt="Моя Мику — Встреча в детстве" loading="lazy">
+          <figcaption class="pi-caption">Мику встречает потерявшегося шестилетнего Сеню («Мику-Диджей, День 7 — Мёрзну без тебя»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Рут</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Тип финала</div>
+          <div class="pi-data-value">Истинная концовка (фрагмент пазла)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Общий эпилог</div>
+          <div class="pi-data-value">Мику-Диджей, День 7 — Мёрзну без тебя</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Контрастный финал</div>
+          <div class="pi-data-value">«С новым счастьем!» (плохая концовка)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевые участники</div>
+          <div class="pi-data-value">Семён, <span class="redlink" title="Статья «miku» ещё не создана">Мику</span>, <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span>, мальчик-носитель, мать Мику, <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Места действия</div>
+          <div class="pi-data-value">автобус, Саппоро, кладбище, заброшенный «Совёнок», музыкальный клуб</div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Раз мы можем быть вместе только здесь, значит, и моё место здесь. Если не попробовать — точно ничего не получится.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Семён</strong>, Мику-Диджей — концовка «Моя Мику»
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#podvodka-k-epilogu">Подводка к эпилогу</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#obshchiy-epilog-myorznu-bez-tebya">Общий эпилог «Мёрзну без тебя»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#razvyazka-moya-miku">Развязка «Моя Мику»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#kontrast-s-kontsovkoy-s-novym-schastem">Контраст с концовкой «С новым счастьем!»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#ustroystvo-sobytiy-i-otkrytye-voprosy">Устройство событий и открытые вопросы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#galereya">Галерея</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>«Моя Мику»</strong> — истинная концовка рута <span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span> в визуальной новелле <strong>«7 Дней Лета: Lost Alpha»</strong> (один из шести финалов, входящих в собирательный «пазл» модификации). Она завершает связанную цепочку сцен седьмого дня: сначала герой проходит через общий эпилог <strong>«Мёрзну без тебя»</strong>, после чего история либо обрывается плохой концовкой <strong>«С новым счастьем!»</strong>, либо выводит к новому прибытию в «Совёнок» и воссоединению с Мику<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>В отличие от линейных романтических развязок, «Моя Мику» строится вокруг темы утраты, цены возвращения и столкновения двух разных версий одного и того же человека. Для протагониста путь назад к любимой проходит через гибель в собственном мире, жизнь в чужом теле и столкновение с тем, что во «внешней» линии времени Мику так и не дождалась его возвращения<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<h2 id="podvodka-k-epilogu">Подводка к эпилогу<a class="heading-anchor" href="#podvodka-k-epilogu" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Завязка этой ветки формируется на шестой и седьмой дни рута <span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span>:</p>
+<ul><li>Вечером шестого дня у склада <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span> прямо говорит Семёну, что знает или догадывается о его чужеродности и предлагает способ вернуться домой<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. Если Семён отказывается уходить (<em>«Остаться»</em>) ради Мику, он надеется удержаться в лагере, хотя уже тогда боится, что невидимая «натянутая резиночка» всё равно сорвёт его обратно<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li>В альтернативном развитии событий, на обратном пути из лагеря, Мику засыпает на плече у Семёна, во сне называя его <em>«Сенечка»</em>, а сам герой тщетно пытается побороть навалившийся сон и не заснуть в автобусе<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li></ul>
+<p>В обоих случаях Семён закрывает глаза в летнем «Икарусе» — и просыпается уже в своём холодном мире, убедившись, что удержаться в «Совёнке» ему не удалось<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="obshchiy-epilog-myorznu-bez-tebya">Общий эпилог «Мёрзну без тебя»<a class="heading-anchor" href="#obshchiy-epilog-myorznu-bez-tebya" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Сразу после рывка обратно в город Семён осознаёт пустоту реальности, в которой Мику больше нет. Отчаяние быстро превращается в готовность рискнуть всем ради шанса снова её увидеть: герой уходит к мосту, перелезает через ограждение и делает шаг в пустоту<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Дальнейшие события разворачиваются по цепочке:</p>
+<ol><li><strong>Пробуждение в чужом теле.</strong> Вместо небытия Семён приходит в себя в теле молодого человека с собственным лицом, но старше, физически крепче и с ленинградской пропиской. Постепенно память героя начинает перемешиваться с памятью хозяина тела (в терминологии сообщества такое второе тело обычно называют <em>носителем</em> или <em>квантом</em> Семёна — это условное обозначение, не звучащее в репликах напрямую). Из чужих воспоминаний всплывают выброшенные коньки, старая травма голеностопа и образ «симпатичной девочки с очень грустными глазами», которую носитель когда-то знал всего одну неделю<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Поездка в Саппоро и могила Мику.</strong> Используя сбережения, связи и адрес в Саппоро, намертво отпечатавшийся в памяти носителя, Семён оформляет документы и прилетает в Японию. Дверь ему открывает рано поседевшая женщина — мать Мику. На такси она привозит его на кладбище, где под дождём стоит плоская гранитная плита с надписью: <strong>«Хацунэ Мику, 31 августа 1972 года — 24 мая 1991 года»</strong> (<em>«Будущее… Мираи… Мику»</em>, — шепчет герой)<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Вспышка детской памяти носителя.</strong> От потрясения перед могилой прорываются забытые детские воспоминания владельца тела. Когда-то он был шестилетним мальчиком Сеней Персуновым из Санкт-Петербурга, пускавшим с ребятами кораблики у остановки. Оставшись один в автобусе, малыш выскочил на незнакомой улице и буквально наткнулся на грустную девушку с двумя длинными хвостами (<em>«Ты потерялся, малыш?»</em>). После больницы Мику целый месяц приходила навещать мальчика, гуляла с ним в парке и смеялась над его обещанием жениться, пока в последний раз, обняв на прощание перед отъездом на несколько месяцев, не заплакала и не прошептала: <em>«Почему ты не исполнил своё обещание?»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Пакет и письмо.</strong> Перед расставанием мать Мику передаёт Семёну герметично запаянный пакет, который её дочь просила отдать человеку с таким именем. Внутри оказываются старый потёртый плеер-«волкмен» (в зависимости от событий шестого дня — вместе с отвалившимся колёсиком), прядь аквамариновых волос под обложкой диска и сложенный вчетверо листок в клеточку<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li></ol>
+<figure class="wiki-quote"><blockquote>«Наверное, и правда существуют некие законы мироздания, которые не обманешь. Я глупая, я знаю, но я тешу себя надеждой, что вот сейчас поставлю точку — и это письмо станет ненужным, и ты появишься передо мной. Настоящий. Взрослый. Мой.»</blockquote><figcaption class="wiki-quote-cite">— <strong>Мику</strong>, Мику-Диджей, День 7 — Мёрзну без тебя</figcaption></figure>
+<p>В письме с подписью <strong>«Твоя Мику»</strong> девушка признаётся, что ещё в том автобусе сразу поняла подмену — <em>«он глядел на меня так, словно впервые в жизни видел»</em>, — а встреченный позже шестилетний мальчик не помнил её. Она пишет о попытках петь и выступать на сцене, где без него всё кажется пустым, о загаданном под 108 новогодних ударов желании вернуть 28 декабря и Россию 2018 года и о страхе однажды забыть черты его лица<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Потрясённый словами <em>«Я всё-таки сдержал обещание. А ты… Обманула»</em>, Семён возвращается в «Пулково», находит в сети старые фотографии разрушенных руин пионерлагеря и покупает билет на поезд до Калинина<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="razvyazka-moya-miku">Развязка «Моя Мику»<a class="heading-anchor" href="#razvyazka-moya-miku" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Именно после покупки билета повествование расходится на два финала. В истинной концовке <strong>«Моя Мику»</strong> Семён внезапно приходит в себя не в зимнем автобусе у руин, а в том самом летнем автобусе, который впервые привёз его в «Совёнок»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Рядом оказывается <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span> (кошкодевочка). Она напоминает, что герой уже растратил свой единственный шанс, но, видя его решимость (<em>«Раз мы можем быть вместе только здесь, значит, и моё место здесь»</em>), предупреждает: <em>«Ещё одного шанса не будет точно»</em>. У ворот лагеря автобус уезжает, и Юля отпускает его со словами: <em>«Она ждёт тебя. Дальше, я думаю, сам справишься»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>У входа в лагерь Семёна встречает <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span>. Герой сразу спрашивает про Мику, называя себя её «давним поклонником», и без провожатых идёт к музыкальному клубу. По дороге перед ним проносятся тёплые воспоминания о проведённых вместе днях: ночная «охота» на ежа ради шёлкового браслета и разговор с Мику о её родине и мягком климате у подножия Фудзи-сан<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Внутри музыкального клуба стоит лагерная Мику — и в первую секунду она хмурится, принимая героя за незнакомого новенького, как при самой первой встрече, и снова начинает сбивчиво тараторить. Тогда Семён повторяет фразу-ключ из их давнего вечернего разговора на пляже<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>:</p>
+<blockquote class="wiki-blockquote"><p><em>«Если не хочешь, чтобы от тебя люди сбегали, попробуй говорить как поёшь. Одна фраза — одна мысль.»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></p></blockquote>
+<p>В этот момент происходит вспышка и перенос памяти: Мику бросается к нему в объятия (<em>«Семён? Но как…»</em>), герой прижимает палец к её губам, боясь проснуться, и произносит финальные слова: <strong>«Моя Мику»</strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<h2 id="kontrast-s-kontsovkoy-s-novym-schastem">Контраст с концовкой «С новым счастьем!»<a class="heading-anchor" href="#kontrast-s-kontsovkoy-s-novym-schastem" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Чтобы сильнее оттенить выбор Семёна в «Моей Мику», в ветке существует плохая концовка <strong>«С новым счастьем!»</strong>, вытекающая из того же эпилога<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<div class="wiki-spoiler spoiler-level-route" data-spoiler-level="route" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🟡 Спойлеры рута</span><span class="wiki-spoiler-title">Сюжет и смысл концовки «С новым счастьем!»</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>Если герой не получает второго шанса в летнем автобусе, он добирается до Калинина, а затем на комфортабельном автобусе приезжает к заснеженным, мёртвым руинам «Совёнка» в новогоднюю ночь перед наступлением <strong>2019 года</strong><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<p>У разрушенных домиков, почти без десяти минут полночь, под звуки салютов со стороны Волги, в памяти протагониста прорывается последнее, самое страшное воспоминание носителя — <strong>конец мая 1991 года</strong>, дождливый терминал «Пулково». Мальчик сбежал встречать свой «личного ангела-хранителя», но заходящий на посадку лайнер («Тушка») ударился о полосу с подломившейся передней стойкой шасси. Из двухсот пострадавших скончались двое — и одной из них оказалась Мику на брезентовых носилках: <em>«Привет, малыш… Кажется, кто-то сверху очень не хочет, чтобы мы были вместе»</em><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<p>После этого откровения Семён оставляет на снегу плеер и плетёный браслет, прощается с Мику и с настоящим хозяином тела (<em>«И… спасибо. С новым годом тебя. С новым счастьем»</em>) и закрывает глаза, уступая чужую жизнь её законному владельцу<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p></div></div>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Аспект</th><th style="text-align:left">«С новым счастьем!» (плохая)</th><th style="text-align:left">«Моя Мику» (истинная)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Место развязки</strong></td><td style="text-align:left">Заснеженные руины «Совёнка» (ночь на 2019 год)<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td><td style="text-align:left">Летний «Совёнок» (возвращение в начало смены)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr><tr><td style="text-align:left"><strong>Ключевое открытие</strong></td><td style="text-align:left">Гибель Мику в авиакатастрофе в «Пулково» (май 1991)<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td><td style="text-align:left">Осознание, что единственное место встречи — лагерь<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr><tr><td style="text-align:left"><strong>Роль Юли</strong></td><td style="text-align:left">Не появляется в финальной сцене<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td><td style="text-align:left">Возвращает Семёна в автобус и предупреждает о последнем шансе<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr><tr><td style="text-align:left"><strong>Итог для Семёна</strong></td><td style="text-align:left">Отказывается от чужого тела и возвращает его носителю<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td><td style="text-align:left">Воссоединяется с Мику в музыкальном клубе, пробуждая её память<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr></tbody></table></div>
+<h2 id="ustroystvo-sobytiy-i-otkrytye-voprosy">Устройство событий и открытые вопросы<a class="heading-anchor" href="#ustroystvo-sobytiy-i-otkrytye-voprosy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Связь с механикой мира и ранним лором</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><p>Внутри вселенной «7 Дней Лета: Lost Alpha» цепочка эпилогов «Мику-Диджей» показывает сразу несколько ключевых закономерностей мира (с использованием условных терминов сообщества — <em>квант Семёна</em>, <em>Нулевая реальность</em>, <em>носитель</em> — для пояснения механики):</p>
+<ol><li><strong>Переселение сознания после смерти.</strong> Шагнув с моста, главный Семён не исчезает, а просыпается в другом варианте себя (в другом <em>кванте</em> Семёна), причём по мере пребывания в новом теле память гостя и носителя всё сильнее переплетается<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Схожий приём «второй жизни через другое тело» используется и в других ветках новеллы, но здесь подчёркнута этическая цена присвоения чужой жизни<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li><strong>Рассогласование времени между мирами.</strong> Внешняя жизнь Мику после расставания в автобусе протекает между концом 1980-х и гибелью <strong>24 мая 1991 года</strong>, тогда как сам герой родом из <strong>2018 года</strong>, а прощание в зимнем лагере приходится на ночь на <strong>2019 год</strong><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. В логике <span class="redlink" title="Статья «multivers» ещё не создана">мультиверса</span> новеллы время в разных мирах и <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазмах</span> течёт независимо, поэтому встреча маленького Сени с Мику и перенос туда взрослого Семёна оказываются разнесены на десятилетия.</li><li><strong>Упоминание в авторских архивах.</strong> В архивной хронологии <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">«Краткая история 7дл»</a> отмечается, что концовка «Моя Мику» была написана ещё на раннем этапе развития мода и выросла из концепции «сновидцев» из разных миров, которые способны пересечься только в пространстве лагеря, а образ мальчика, встретившего Мику в детстве, позже получил дальнейшее осмысление в более поздних рутах.</li></ol></div></div>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Что текст оставляет недосказанным</div><div class="wiki-callout-body"><ul><li><strong>Механизм возвращения памяти Мику.</strong> В момент встречи в музыкальном клубе Мику сначала не узнаёт Семёна, а затем внезапно вспоминает его после ключевой фразы<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Прямого объяснения, сработала ли тут помощь <span class="redlink" title="Статья «yulya» ещё не создана">Юли</span> или внутренний отклик на знакомые слова, текст не даёт.</li><li><strong>Отношение к лагерной Мику.</strong> Реплика <em>«Семён? Но как…»</em> показывает пробуждение памяти той самой Мику, которая любила героя<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>, однако остаётся за кадром, вытеснила ли она «базовую» личность лагерной Мику или слилась с ней.</li><li><strong>Судьба носителя в истинной ветке.</strong> Если в «С новым счастьем!» Семён прямо возвращает тело его законному владельцу<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>, то в «Моей Мику» дальнейшая судьба покинутого тела (и самой внешней линии 1991/2018 года) не раскрывается<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li></ul></div></div>
+<h2 id="galereya">Галерея<a class="heading-anchor" href="#galereya" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/moya-miku-lost-boy.jpg" alt="Знакомство Мику с потерявшимся шестилетним Сеней Персуновым («Мёрзну без тебя»)" loading="lazy"><figcaption>Знакомство Мику с потерявшимся шестилетним Сеней Персуновым («Мёрзну без тебя»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/moya-miku-letter.jpg" alt="Прощальное письмо Мику под проливным дождём («Мёрзну без тебя»)" loading="lazy"><figcaption>Прощальное письмо Мику под проливным дождём («Мёрзну без тебя»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/moya-miku-farewell.jpg" alt="Прощание в заснеженных руинах «Совёнка» в новогоднюю ночь («С новым счастьем!»)" loading="lazy"><figcaption>Прощание в заснеженных руинах «Совёнка» в новогоднюю ночь («С новым счастьем!»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/moya-miku-reenter.jpg" alt="Вспышка узнавания и воссоединение в музыкальном клубе («Моя Мику»)" loading="lazy"><figcaption>Вспышка узнавания и воссоединение в музыкальном клубе («Моя Мику»)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span> — основная ветка, приводящая к цепочке эпилогов.</li><li><span class="redlink" title="Статья «miku» ещё не создана">Мику</span> — профиль героини в лагере и за его пределами.</li><li><span class="redlink" title="Статья «yulya» ещё не создана">Юля</span> — персонаж пограничья, возвращающий Семёна на второй заход.</li><li><a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a> — архивный разбор ранней концепции «сновидцев» и места «Моей Мику» в развитии мода.</li><li><span class="redlink" title="Статья «multivers» ещё не создана">Мультиверс</span> — устройство параллельных миров и несовпадения временных линий.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Мику-Диджей — концовка «Моя Мику». <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Мику-Диджей, День 7 — Мёрзну без тебя. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Мику-Диджей — концовка «С новым счастьем!». <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Мику-Диджей, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Мику-Диджей, День 7 — Отъезд. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Коммон-рут, День 2 — Вечер с Мику. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Сюжет, руты и разборы 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Руты героинь</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Мику-7дл» ещё не создана">Мику-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Мику-Диджей» ещё не создана">Мику-Диджей</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Алиса-7дл» ещё не создана">Алиса-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Алиса-Диджей» ещё не создана">Алиса-Диджей</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Славя-7дл» ещё не создана">Славя-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Славя-Классик» ещё не создана">Славя-Классик</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Лена-7дл» ещё не создана">Лена-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Лена-Френдзона» ещё не создана">Лена-Френдзона</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ольга-7дл» ещё не создана">Ольга-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ульяна-7дл» ещё не создана">Ульяна-7дл</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и общие ветки</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Коммон-рут» ещё не создана">Коммон-рут</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Семён-Одиночка» ещё не создана">Семён-Одиночка</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Семён-7дл» ещё не создана">Семён-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «DLC (1974)» ещё не создана">DLC (1974)</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Хронологии и разборы</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Дневники ОД и приезды Мажора</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Треугольник: ОД — Мажор — Лена» ещё не создана">Треугольник: ОД — Мажор — Лена</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Разбор «Искорки»» ещё не создана">Разбор «Искорки»</span>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Концовка «Моя Мику»</strong>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Техносны и Шурик» ещё не создана">Техносны и Шурик</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/khronologii-i-razbory.html">Хронологии и разборы</a></li>
+      <li><a class="cat-pill" href="../category/miku-didzhey.html">Мику-Диджей</a></li>
+      <li><a class="cat-pill" href="../category/kontsovki.html">Концовки</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku-didzhey.html">
+              Мику-Диджей <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/realnosti-i-materiya.html">
+              Реальности и материя <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/ustroystvo-mira.html">
+              Устройство мира <span>(1)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#podvodka-k-epilogu" data-toc-target="podvodka-k-epilogu">Подводка к эпилогу</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#obshchiy-epilog-myorznu-bez-tebya" data-toc-target="obshchiy-epilog-myorznu-bez-tebya">Общий эпилог «Мёрзну без тебя»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#razvyazka-moya-miku" data-toc-target="razvyazka-moya-miku">Развязка «Моя Мику»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#kontrast-s-kontsovkoy-s-novym-schastem" data-toc-target="kontrast-s-kontsovkoy-s-novym-schastem">Контраст с концовкой «С новым счастьем!»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#ustroystvo-sobytiy-i-otkrytye-voprosy" data-toc-target="ustroystvo-sobytiy-i-otkrytye-voprosy">Устройство событий и открытые вопросы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#galereya" data-toc-target="galereya">Галерея</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (7)</a>
+        <span>•</span>
+        <span>Категорий: 11</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

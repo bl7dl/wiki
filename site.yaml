@@ -149,6 +149,8 @@ nav:
         text: "Треугольник: Ольга — Мажор — Лена"
       - slug: razbor-iskorki
         text: "Разбор концовки «Искорка»"
+      - slug: moya-miku
+        text: "Концовка «Моя Мику»"
   - label: "История и архив"
     section: history
     items:
@@ -289,6 +291,8 @@ navboxes:
             text: "Треугольник: ОД — Мажор — Лена"
           - slug: razbor-iskorki
             text: "Разбор «Искорки»"
+          - slug: moya-miku
+            text: "Концовка «Моя Мику»"
           - slug: tekhnosny-i-shurik
             text: "Техносны и Шурик"
   history:
