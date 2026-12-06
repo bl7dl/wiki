@@ -150,7 +150,7 @@ nav:
       - slug: razbor-iskorki
         text: "Разбор концовки «Искорка»"
       - slug: moya-miku
-        text: "Концовка «Моя Мику»"
+        text: "«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»"
   - label: "История и архив"
     section: history
     items:
@@ -292,7 +292,7 @@ navboxes:
           - slug: razbor-iskorki
             text: "Разбор «Искорки»"
           - slug: moya-miku
-            text: "Концовка «Моя Мику»"
+            text: "«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»"
           - slug: tekhnosny-i-shurik
             text: "Техносны и Шурик"
   history:
