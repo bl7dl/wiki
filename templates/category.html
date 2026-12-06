@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="article-top-bar">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки">
+    <a href="{{ root_prefix }}index.html">Главная</a>
+    <span class="crumb-sep">/</span>
+    <a href="{{ root_prefix }}all-pages.html">Категории</a>
+    <span class="crumb-sep">/</span>
+    <span>{{ category.name }}</span>
+  </nav>
+</div>
+
+<header class="article-header">
+  <h1 class="article-title">Категория: {{ category.name }}</h1>
+  <div class="article-meta-pills">
+    <span class="meta-pill type-pill">Статей: {{ category.pages | length }}</span>
+  </div>
+</header>
+
+<div class="article-cards-grid">
+  {% for p in category.pages %}
+  <article class="article-card">
+    <div class="article-card-meta">
+      <span class="meta-pill type-pill">{{ type_labels[p.page_type] | default(p.page_type) }}</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-{{ p.spoiler_level }}">{{ spoiler_levels[p.spoiler_level].badge | default(p.spoiler_level) }}</span>
+    </div>
+    <h2 class="article-card-title">
+      <a class="wikilink" href="{{ root_prefix }}wiki/{{ p.slug }}.html" data-preview-slug="{{ p.slug }}">{{ p.title }}</a>
+    </h2>
+    {% if p.summary %}
+    <p class="article-card-summary">{{ p.summary }}</p>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

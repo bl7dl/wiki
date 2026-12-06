@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="home-hero">
+  <div class="home-hero-badge">Энциклопедия лора и истории мира</div>
+  <h1>Добро пожаловать на {{ site.title }}</h1>
+  <p class="home-hero-lead">
+    {{ site.subtitle }}. Здесь собираются материалы по устройству вселенной, персонажам и ролям Семёна,
+    рутам и сквозным хронологиям, а также истории развития мода — без пошаговых гайдов и с защитой от спойлеров.
+  </p>
+  <div class="home-stats-strip">
+    <div class="home-stat-box">
+      <div class="stat-num">{{ stats.article_count }}</div>
+      <div class="stat-lbl">статей</div>
+    </div>
+    <div class="home-stat-box">
+      <div class="stat-num">{{ stats.category_count }}</div>
+      <div class="stat-lbl">категорий</div>
+    </div>
+    <div class="home-stat-box">
+      <div class="stat-num">{{ stats.section_count }}</div>
+      <div class="stat-lbl">раздела</div>
+    </div>
+    <div class="home-stat-box">
+      <div class="stat-num">{{ stats.missing_count }}</div>
+      <div class="stat-lbl">в планах (redlinks)</div>
+    </div>
+  </div>
+</section>
+
+<section class="home-portals">
+  <h2 class="section-heading">Основные разделы</h2>
+  <div class="portal-grid">
+    {% for sec in sections %}
+    <div class="portal-card" id="sec-{{ sec.id }}">
+      <div class="portal-card-head">
+        <span class="portal-icon">{{ sec.icon }}</span>
+        <h3>{{ sec.name }}</h3>
+        <span class="portal-count">{{ pages_by_section[sec.id] | length }}</span>
+      </div>
+      <p class="portal-desc">{{ sec.description }}</p>
+      {% if pages_by_section[sec.id] %}
+      <ul class="portal-pages-list">
+        {% for p in pages_by_section[sec.id] %}
+        <li>
+          <a class="wikilink" href="{{ root_prefix }}wiki/{{ p.slug }}.html" data-preview-slug="{{ p.slug }}">{{ p.title }}</a>
+          <span class="portal-sp-badge">{{ spoiler_levels[p.spoiler_level].short | default(p.spoiler_level) }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="portal-empty">Раздел подготовлен для наполнения.</p>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-recent">
+  <div class="home-recent-head">
+    <h2 class="section-heading">Все статьи вики</h2>
+    <a class="view-all-link" href="{{ root_prefix }}all-pages.html">Алфавитный индекс и категории →</a>
+  </div>
+  {% if recent_pages %}
+  <div class="article-cards-grid">
+    {% for p in recent_pages %}
+    <article class="article-card">
+      <div class="article-card-meta">
+        <span class="meta-pill type-pill">{{ type_labels[p.page_type] | default(p.page_type) }}</span>
+        <span class="meta-pill spoiler-pill spoiler-pill-{{ p.spoiler_level }}">{{ spoiler_levels[p.spoiler_level].badge | default(p.spoiler_level) }}</span>
+      </div>
+      <h3 class="article-card-title">
+        <a class="wikilink" href="{{ root_prefix }}wiki/{{ p.slug }}.html" data-preview-slug="{{ p.slug }}">{{ p.title }}</a>
+      </h3>
+      {% if p.summary %}
+      <p class="article-card-summary">{{ p.summary }}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="portal-empty">Пока не добавлено ни одной статьи. Каркас и шаблоны подготовлены в <code>archetypes/</code> и описаны в <code>STYLE_GUIDE.md</code>.</p>
+  {% endif %}
+</section>
+{% endblock %}

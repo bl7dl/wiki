@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block head_extra %}
+<style>
+  .notfound-box {
+    padding: 36px 24px;
+    text-align: center;
+    border: 1px solid var(--border, #d8d4cf);
+    border-radius: 6px;
+    background: var(--surface-alt, #f8f7f5);
+  }
+  .notfound-code {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--accent, #d96b27);
+    line-height: 1.1;
+  }
+  .notfound-actions {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .notfound-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background: var(--accent, #d96b27);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="notfound-box">
+  <div class="notfound-code">404</div>
+  <h1>Статья не найдена</h1>
+  <p>Страница по этому адресу отсутствует или ещё не написана в рамках «{{ site.title }}».</p>
+  <div class="notfound-actions">
+    <a class="notfound-btn" href="{{ root_prefix }}index.html">На главную</a>
+    <a class="notfound-btn" href="{{ root_prefix }}all-pages.html">Список всех статей</a>
+  </div>
+</div>
+{% endblock %}

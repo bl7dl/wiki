@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="{{ site.lang | default('ru') }}" data-theme="light" data-spoiler-shield="base" data-root="{{ root_prefix }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  {% if page is defined and page.summary %}
+  <meta name="description" content="{{ page.summary }}">
+  {% else %}
+  <meta name="description" content="{{ site.subtitle }}">
+  {% endif %}
+  <link rel="icon" type="image/svg+xml" href="{{ root_prefix }}assets/img/favicon.svg">
+  <link rel="stylesheet" href="{{ root_prefix }}assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="{{ root_prefix }}index.html">
+          <img class="topbar-logo" src="{{ root_prefix }}assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">{{ site.title }}</span>
+        </a>
+        <a class="topbar-quick-link" href="{{ root_prefix }}all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="{{ root_prefix }}index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">{{ site.tagline }}</div>
+          <div class="community-title-row">
+            <a class="community-title" href="{{ root_prefix }}index.html">{{ site.title }}</a>
+            <span class="community-counter">Статей: {{ stats.article_count }}</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link{% if active_section == 'home' %} is-active{% endif %}" href="{{ root_prefix }}index.html">Главная</a>
+          </li>
+          {% for group in nav_tree %}
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn{% if active_section == group.section %} is-active{% endif %}" aria-expanded="false">
+              {{ group.label }} <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+              {% for item in group['items'] %}
+                {% if item.exists %}
+                <a class="nav-dropdown-link" href="{{ item.href }}">{{ item.text }}</a>
+                {% else %}
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">{{ item.text }}</span>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </li>
+          {% endfor %}
+          <li class="nav-item">
+            <a class="nav-link{% if active_section == 'all' %} is-active{% endif %}" href="{{ root_prefix }}all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+        {% block content %}{% endblock %}
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+        {% block rail_top %}{% endblock %}
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            {% for sec in sections %}
+            <li>
+              <a class="rail-section-link{% if active_section == sec.id %} is-active{% endif %}" href="{{ root_prefix }}index.html#sec-{{ sec.id }}">
+                <span class="rail-sec-icon">{{ sec.icon }}</span>
+                <span class="rail-sec-name">{{ sec.name }}</span>
+                <span class="rail-sec-count">{{ pages_by_section[sec.id] | length }}</span>
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        {% if top_categories %}
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            {% for cat in top_categories %}
+            <a class="rail-cat-pill" href="{{ root_prefix }}category/{{ cat.slug }}.html">
+              {{ cat.name }} <span>({{ cat.pages | length }})</span>
+            </a>
+            {% endfor %}
+          </div>
+        </section>
+        {% endif %}
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>{{ site.title }}</strong> — {{ site.footer_note }}
+      </div>
+      <div class="footer-links">
+        <a href="{{ root_prefix }}index.html">Главная</a>
+        <span>•</span>
+        <a href="{{ root_prefix }}all-pages.html">Все статьи ({{ stats.article_count }})</a>
+        <span>•</span>
+        <span>Категорий: {{ stats.category_count }}</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="{{ root_prefix }}assets/search-index.js"></script>
+  <script src="{{ root_prefix }}assets/js/wiki.js"></script>
+</body>
+</html>

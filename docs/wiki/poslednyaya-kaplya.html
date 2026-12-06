@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Последняя капля — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Архивная статья команды разработки от 14 января 2019 года (в авторской редакции): хроника конфликта с 7дл-куном и отделения ветки «7 Дней Лета: Lost Alpha».">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 5</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мультиверс</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дорога</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Юля</span>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Разбор концовки «Искорка»</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="poslednyaya-kaplya" data-page-spoiler="base">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-history">История мода и архив</a>
+      <span class="crumb-sep">/</span>
+      <span>Последняя капля</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/istoriya-moda-i-arkhiv.html">История мода и архив</a>,         <a href="../category/avtorskie-arkhivy.html">Авторские архивы</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Последняя капля</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">История мода</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-base" title="Общие сведения, пролог и базовая завязка без спойлеров финалов и тайн мира.">
+        🟢 Общий слой
+      </span>
+      <span class="meta-pill time-pill">~14 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Последняя капля», Конфликт с 7дл-куном, Разделение 7DL и Lost Alpha</span>
+    </div>
+  </header>
+
+
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Последняя капля</div>
+        <div class="pi-subtitle">Авторский архивный материал</div>
+      </div>
+
+      <figure class="pi-media">
+        <img src="../assets/img/history/poslednyaya-kaplya-cover.jpg" alt="Последняя капля" loading="lazy">
+        <figcaption class="pi-caption">Обложка оригинальной статьи в сообществе ВК</figcaption>
+      </figure>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Тип материала</div>
+          <div class="pi-data-value">Авторская хроника (архив)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Дата публикации</div>
+          <div class="pi-data-value">14 января 2019 (с дополнением весны 2019)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Площадка</div>
+          <div class="pi-data-value">Сообщество «7ДЛ: LA | 700 МБ | Brewery Games»</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Первоисточник</div>
+          <div class="pi-data-value"><a class="external-link" href="https://vk.ru/@bl_7dl-poslednyaya-kaplya" target="_blank" rel="noopener noreferrer">Статья во ВКонтакте</a></div>
+        </div>
+      </section>
+    </aside>
+
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#ya-s-trudom-vspominayu-s-chego-vsyo-nachinalos">Я с трудом вспоминаю, с чего всё начиналось…</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#seroe-nastoyashchee">Серое настоящее</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#konflikt-poslednyaya-kaplya">Конфликт — последняя капля.</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svetloe-budushchee">Светлое будущее?</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#epilog">Эпилог.</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#chto-bylo-dalshe">Что было дальше.</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <div class="wiki-callout callout-info"><div class="wiki-callout-title">Архивный материал (авторская редакция)</div><div class="wiki-callout-body"><p>Статья публикуется в оригинальной авторской редакции от 14 января 2019 года (с авторским дополнением о событиях весны 2019 года) с сохранением авторской орфографии, пунктуации, лексики и приложенных скриншотов. Первоисточник: <a class="external-link" href="https://vk.ru/@bl_7dl-poslednyaya-kaplya" target="_blank" rel="noopener noreferrer">vk.ru/@bl_7dl-poslednyaya-kaplya</a>.</p></div></div>
+<h2 id="ya-s-trudom-vspominayu-s-chego-vsyo-nachinalos">Я с трудом вспоминаю, с чего всё начиналось…<a class="heading-anchor" href="#ya-s-trudom-vspominayu-s-chego-vsyo-nachinalos" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Начало всему было положено на “старом” форуме. Ядро 7дл-комьюнити сформировалось и определённое время существовало именно там.</p>
+<p>Фактически это был закрытый клуб: сначала была закрыта регистрация, потом и возможность просматривать темы.</p>
+<p>В то время бурлили дискуссии. Частые и громкие - люди не спали ночами. Фидбек оказывал сильное влияние на мод: переписывались сцены, характеры персонажей (знаменитый Славятник).</p>
+<p>Спустя некоторое время после выхода первой версии мода товарищ “Элдхенн” портировал мод в Стим, что принесло моду широчайшую известность.</p>
+<blockquote class="wiki-blockquote"><p>Мод в стим добавил я, просто так, потому что решил поделиться с людьми хорошей, годной новеллой. Два года я его вёл в одиночку, в своё личное время. Поддержки от Димы не было никакой, он даже ни разу не назвал мне свой аккаунт в стиме. Сейчас автор заявляет (в очередной раз), что двачедегенераты вместе со стимохомячками ему не нужны. Ну не нужны так не нужны, да, окей?”</p>
+<ul><li>Элдхенн.</li></ul></blockquote>
+<figure class="wiki-figure wiki-figure-wide"><img src="../assets/img/history/poslednyaya-kaplya/img-01.jpg" alt="Скриншот 1 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-02.jpg" alt="Усекли, хомяки?" loading="lazy"><figcaption>Усекли, хомяки?</figcaption></figure>
+<p>Время движется вперёд. Осенью 2016 товарищ, известный малому кругу лиц, под ником “Гром” (River Song), проявил инициативу и создал группу в ВК. Дмитрий не возражал.</p>
+<p>Позже в группе обосновались и начали наполнять её контентом и другие форумчане: sitzileon, salotor, shers.</p>
+<p>Группа росла. Росло и число подписчиков в Steam Workshop.</p>
+<p>В декабре 2016 состоялся релиз Мику-7дл, который был омрачён множеством технических проблем: в первое время игра вообще не запускалась, а отлов багов затянулся на месяцы. Это было связано с тем, что старая команда (Дантирас, Арлиен, Элдхенн и другие) уже не участвовала в тестировании мода, а новая ещё не сформировалась.</p>
+<p>Уже весной 2017 началась активная работа. Отдельная благодарность товарищу sitzileon’у - он проявил себя наиболее активно в доведении мода до рабочего состояния.</p>
+<p>Далее началась работа над меню мода. Силами Грома и Салотора разрабатывался UI, в дальнейшем он согласовывался с 7дл-куном, а Д.Кладов (уже давно в вольном плавании) написал первую версию кода.</p>
+<p>Осенью 2017 года Салотор создал непубличный репозиторий для 7дл на сайте “Гитхаб”. С этого момента новая команда (так называемые “амбалы”) начала вести работу там в закрытом режиме, из-за чего на форуме практически исчезли посты, указывающие на ошибки. Форум медленно умирал.</p>
+<h2 id="seroe-nastoyashchee">Серое настоящее<a class="heading-anchor" href="#seroe-nastoyashchee" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Руты Ульяны-7дл, Слави-7дл и выходящий на днях рут Одиночки были протестированы командой альфа-теста. Только при тестировании последнего рута Одиночки командой было внесено свыше 2000 правок.</p>
+<p>Большинство из них касалось аудио-визуальной части, плюс банальные очепятки, сотни их. Как бы ни был важен сценарий, именно аудиовизуал во многом задаёт атмосферу повествования. В конце-концов, это визуальная новелла, а не фанфик. Никому не нравится, когда музыка резко обрывается, персонаж по тексту испытывает множество эмоций, а его спрайт не меняется на протяжении всей сцены. Протагонист закрыл глаза - это тоже нужно показать на экране. Нюансов много, но на альфа-тест зачастую попадала версия с весьма скудной режиссурой.</p>
+<p>И нет, это не самодеятельность амбалов - гит позволяет отменить любое изменение, а напрямую правились только очевидные косяки, остальные указывались в комментах в качестве рекомендаций.</p>
+<p>Ошибки в задании ресурсов, опечатки в их вызове - рутина. Иногда на альфу отправлялся билд, который просто не запускался.</p>
+<p>Ещё одна фишка - это автозамены. 7дл-кун ОЧЕНЬ любит делать бездумные автозамены, которые потом приходится пару часов разгребать, чтобы билд начал хотя бы запускаться. (Знающие люди спросят: “а почему вы просто не откатите коммит с автозаменами?”. Ответ - потому что Дмитрий все правки вносит одним коммитом. Ему так проще, а наше удобство его не очень-то и волнует.)</p>
+<p>Другая больная тема - стойкое нежелание 7дл-куна переходить на обновлённую версию движка renpy, из-за которого амбалам (в основном товарищу Салотору) приходилось регулярно решать проблемы совместимости с версией БЛ 1.1 (версия renpy 6.16.3.502). Кроме кучи лишних проверок, нагружающих код, возникали проблемы с введением новых фишек, как то: галерея и обновлённый ачивлист. Какие-то их компоненты приходилось просто обрезать, каким-то искать аналоги. И это всё с учётом того, что мануалов по старым версиям ren’py уже не найти толком. А значит, приходится писать код методом тыка. Ко всему прочему, некоторый функционал старые версии ren’py не поддерживают и вовсе (например, запуск музыкальной композиции с определённого момента, в результате чего в моде наличествует великолепная аудио-режиссура, привязанная к СКОРОСТИ ЧТЕНИЯ 7ДЛ-КУНА). А ведь как показывает статистика из недавних опросов, на 1.1 мод запускают лишь 4,78% аудитории. Те же Булки неспроста перешли на последнюю версию движка. А мы занимались ретроградством, потому что 7дл-куну так было удобнее.</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-03.jpg" alt="Скриншот 3 из статьи «Последняя капля»" loading="lazy"></figure>
+<p>Один из наиболее ярких примеров отношения товарища Автора к чужому труду:</p>
+<p>Еще в 2015-м году на «новом» форуме автор запросил реквест на обновленный карточный турнир. Спустя некоторое время тов. nuttyproof предоставил готовый вариант - масштабный проект, включающий в себя почти 8 тысяч строк кода на Питоне. Однако из-за отсутствия нескольких десятков реплик персонажей, которые автор так и не дописал, турнир так и ждёт своего часа целых 3 года, мозоля глаза знающим.</p>
+<p>Ну и наше любимое - логика. Товарищ Sitzileon внёс особый вклад в это дело. 7дл-кун последние руты пишет так, будто предыдущих не было вовсе. Новые повороты сюжета противоречат старым (привет, треугольник Лена-Семён-Ольга и Мажор-Шиза). Всё это комментировалось в коде, либо обсуждалось в конфе. Рут Слави в этом вопросе стал рекордсменом - амбалы перечитывали руты Ольги и Лены, чтобы найти противоречия и конфликты, хватило на документ с десятком страниц (он будет выложен в комментариях). Мотивация героев в свете новых данных весьма сомнительна, а с одной из концовок Лены (КЗБТ) можно прощаться.</p>
+<p>Кроме основной занятости, кодер проекта (специалист по свистелкам и перделкам, как зовёт его Дмитрий) - Салотор - разработал UI и написал код для галереи и просмотрщика пройденных сцен (последний так и пылится на полке - названия главам Дмитрий давать не спешит).</p>
+<p>Есть ещё совершенно неинтересные вещи, которыми мы тут занимались. Например, Салотор написал скрипт для сбора спрайтов из списка, починил слетающие имена на 1.2, разработал универсальную версию мода; kaiserd написал новый код для ачивлиста, значительно ускоряющий его работу и упрощающий добавление новых разделов и ачивок, и куча более мелких вещей.</p>
+<p>Сотни часов работы были затрачены на улучшение всеми нами любимого мода. Однако статуса разработчика (или хотя бы члена команды) всё вышенаписанное никому не принесло. Он по прежнему один - сам Дмитрий. “Автор”. Но самое неприятное даже не это. Хоть какой-то внятной благодарности от него не было. Словно ему все должны и всё работает само собой.</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-04.jpg" alt="Речь идёт о режиссуре, Салотор переводил фанфик Огоньки в код, но Дмитрию не зашло. Хотя многие куски оттуда так и пошли практически неизменными в мод." loading="lazy"><figcaption>Речь идёт о режиссуре, Салотор переводил фанфик Огоньки в код, но Дмитрию не зашло. Хотя многие куски оттуда так и пошли практически неизменными в мод.</figcaption></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-05.jpg" alt="Те, кто по неосторожности или незнанию писал о людях, создающих 7дл, во множественном числе, получал бан лично от автора." loading="lazy"><figcaption>Те, кто по неосторожности или незнанию писал о людях, создающих 7дл, во множественном числе, получал бан лично от автора.</figcaption></figure>
+<p>Но было бы эгоистично писать только о себе. Как же композиторы, чья музыка играет в моде? А художники, чьи арты показываются в нём? Они тоже “никто”? Нона нарисовал больше трёх десятков чудесных артов для мода, но тоже не разработчик.</p>
+<p>Но не модом единым. Огромная работа проводилась в группе и Стиме. Техническая поддержка для всех игроков? Пожалуйста! Амбалы к вашим услугам. Дмитрий захотел выпустить порт мода на Андроид, ведь Загрузчик тормозит с релизами? Да, вы угадали. Весь контент в группе организовывался амбалами: каталог фото, аудиотека, чаты, опросы, релизы новых версий мода, да даже стримы с 7дл-куном.</p>
+<p>Когда Дмитрий собирался заморозить мод, сборы организовали снова амбалы. Даже на Патреон Дмитрия отправили амбалы.</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-06.jpg" alt="Скриншот 6 из статьи «Последняя капля»" loading="lazy"></figure>
+<p>Итак, подведём итоги, что же в моде 7дл сделано/организовано не самим Дмитрием (или частично с его участием):</p>
+<ul><li>альфа-тест, основная часть обновлённого кода (в том числе и рефаб);</li><li>техподдержка (и ответы на вопросы разной степени глупости);</li><li>меню;</li><li>ачивлист;</li><li>турнир;</li><li>галерея;</li><li>просмотрщик пройденных сцен;</li><li>виджеты (музыки и ЛП);</li><li>патреон и виджет для сбора донатов в группе;</li><li>стримы;</li><li>стимоверсия;</li><li>порт мода на мобильные устройства;</li><li>группа ВК;</li><li>вся музыка в моде;</li><li>почти вся графика.</li></ul>
+<p>Полагаем, будет справедливо сказать, что 7дл-комьюнити и то 7дл, которое вы знаете, не существовало бы без энтузиастов, часть из которых впоследствии стала “амбалами”. 7дл-кун писал сценарий. Комьюнити создало отлаженную систему. Немаловажную часть мода построили энтузиасты и просто причастные люди.</p>
+<p>А в ответ вместо благодарности Дмитрий жалуется, что мы завалили его правками, что это не критика, а нытьё. Но больше всего бьёт по морали, когда твои правки откатывают без разбора и называют самодеятельностью.</p>
+<p>И вот, спустя несколько лет, нас просто выставили за дверь. За ненадобностью.</p>
+<p>Но проблема даже не в этом. Проблема в том, что всё это повторяется:</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-07.jpg" alt="Скриншот 7 из статьи «Последняя капля»" loading="lazy"></figure>
+<p>Думаем, про нас Дмитрий в своей новой конфе будет писать ещё жёстче, всё-таки команда со “старого” форума развалилась без лишнего шума, а в амбалах одни бузотёры числятся.</p>
+<p>Стоит отметить, что у Дмитрия специфичное отношение к критике, и его понимание “конструктива” может разнится с вашим. На форуме находится кладезь таких моментов.</p>
+<p>Как пример, один из них - <a class="external-link" href="https://web.archive.org/web/20190101121703/https://7dneyleta.ru/viewtopic.php?id=9&amp;p=7#p17700" target="_blank" rel="noopener noreferrer">разбор</a> Алисы-7дл от пользователя BrunoPogo. Тем, кто не знаком, рекомендуем посетить <a class="external-link" href="https://7dl.h1n.ru/" target="_blank" rel="noopener noreferrer">форум</a> — много интересного найдёте.</p>
+<p>К слову, не только форумчанам досталось. Здесь Вождь недоволен тем, что люди флудят в пусть и тематическом, но чате(!)</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-08.jpg" alt="Скриншот 8 из статьи «Последняя капля»" loading="lazy"></figure>
+<blockquote class="wiki-blockquote"><p><em>Небольшое заявление. Вопреки распространяемой информации о том, что амбалы переписывают тексты автора, ничего подобного не было. Доказательства в репозитории на гитхабе, ссылку на него мы добавим после релиза Одиночки, дабы избежать слива. Более того, амбалы не прибегали к автору и не заставляли того переписывать не нравящиеся им сцены. Были жаркие дискуссии, было непонимание между сторонами, но это всегда было обсуждение, с аргументами и прочим сопутствующим. Если вы собираетесь обвинять амбалов в переписывании мода, будьте любезны предоставить на это пруф.</em></p></blockquote>
+<p>Upd. А вот и сама ссылка: <a class="external-link" href="https://github.com/salotron/scenario_alt" target="_blank" rel="noopener noreferrer">https://github.com/salotron/scenario_alt</a></p>
+<p>Мы работали в отдельной ветке «community fixes». Все изменения, прежде чем попасть в основную ветку, проходили через Дмитрия. Скрыть что-либо невозможно - все правки высвечиваются для каждого файла. Всё, что предлагалось для исправления, видно в пулл реквестах (ПР), которые альфа-тим периодически высылала Дмитрию. Он вносил в ПР свои правки, и только потом эти изменения попадали в основную ветку. Оценить объём работ можно, открыв статистику либо просмотрев эти самые ПР — но они уже включают в себя «правки правок» от Дмитрия. Активная работа велась, как правило, с 26 по 15 число каждого месяца.</p>
+<h2 id="konflikt-poslednyaya-kaplya">Конфликт — последняя капля.<a class="heading-anchor" href="#konflikt-poslednyaya-kaplya" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Началось всё 5 января…</p>
+<p>Один из подписчиков группы оставил на стене негативный отзыв по поводу последних рутов. Оригинальный пост, к сожалению, не сохранился (об этом позже), но текст имеется:</p>
+<figure class="wiki-figure wiki-figure-wide"><img src="../assets/img/history/poslednyaya-kaplya/img-09.jpg" alt="Та самая последняя соломинка" loading="lazy"><figcaption>Та самая последняя соломинка</figcaption></figure>
+<p>По сути, здесь автор лишь высказывает своё мнение по поводу того, что последние руты ему не понравились. Что самое важное: он не сыплет оскорблениями и не переходит на личности (в отличие от Югенда/Ласло/Авеля, на которых указывала Елена). В соответствии с правилами группы, его не в чем упрекнуть и тем более нет повода удалять данный пост. Пост собирает определённое число лайков и комментариев, разворачивается обсуждение (в котором принимают участие и “амбалы”, в чём-то соглашаясь с автором, в чём-то нет).</p>
+<p>Посовещавшись между собой, амбалы приходят к решению устроить в группе опрос на тему того, “а за что вы вообще любите 7 Дней Лета?” (опрос от 6 января), чтобы продемонстрировать 7дл-куну настроения читателей и, в случае несовпадения их с вектором развития 7дл, начать обсуждения по поводу возможности корректировки направления сюжета.</p>
+<p>В ответ 7дл-кун устраивает аналогичный опрос на Патреоне. Что он хотел этим добиться? Преуменьшить значимость того самого пункта, из-за которого начался спор? Или показать своё отношение к нам и мнению группы? Знает только сам 7дл-кун. У нас лишь догадки.</p>
+<p>“Переживания и драма” получают наименование “Сенситив порно”. Сразу видна непредвзятость, не правда ли? Но, что забавно, этот пункт всё равно оказывается в числе лидирующих.</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-10.jpg" alt="Опрос на патреон." loading="lazy"><figcaption>Опрос на патреон.</figcaption></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-11.jpg" alt="В опросе же, проводимом в группе, что не удивительно, лидируют “Драма и эмоции”, на нехватку которых как раз и жаловался автор того самого поста." loading="lazy"><figcaption>В опросе же, проводимом в группе, что не удивительно, лидируют “Драма и эмоции”, на нехватку которых как раз и жаловался автор того самого поста.</figcaption></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-12.jpg" alt="Чуть позже 7дл-кун решает удалить тот самый пост и выдать его автору пермач." loading="lazy"><figcaption>Чуть позже 7дл-кун решает удалить тот самый пост и выдать его автору пермач.</figcaption></figure>
+<p>Администрация, естественно, не оценила такое решение и выпустила ТС из бани. И вот тут-то всё и <del>пошло по пизде</del> началось… 7дл-кун заметил, что автор поста был разбанен и произошёл следующий великолепный диалог:</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-13.jpg" alt="Скриншот 13 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-14.jpg" alt="Скриншот 14 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-15.jpg" alt="Скриншот 15 из статьи «Последняя капля»" loading="lazy"></figure>
+<blockquote class="wiki-blockquote"><p><em>Прим. Салотора: “Да, отвечал я Дмитрию излишне жёстко. Но надо понимать, что я (да и не только я) гасил до этого множество подобных конфликтов. У Дмитрия постоянно находились причины для недовольства, но в этот раз он просто забанил и оскорбил совершенно невиновного человека, просто за критику. Я вспылил, особенно некрасиво выглядит фраза про то, что автор теперь должен. Но и плевать на комьюнити у него тоже нет права, оно его в прямом смысле кормит. И не надо говорить, что все, кто поддержали забаненного парня, не донатят и ничего не делают для мода, это наглая ложь”</em></p></blockquote>
+<p>Тут стоит уточнить, что сразу после ухода Дмитрия из конфы, он был убран из списка администраторов сообщества, из-за опасений по поводу того, что он станет делать с группой дальше (и во избежание очередных необоснованных банов участников).</p>
+<p>Далее со стороны амбалов были предприняты 2 попытки (в разные дни разными людьми) прийти к примирению сторон. Результаты… ну вы сами понимаете, какие. После второй попытки диалога из группы был убран виджет с донатами 7дл-куну, по причине того, что шансов на примирение и продолжение бывших отношений уже не оставалось.</p>
+<p>Вот пару любопытных цитат оттуда:</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-16.jpg" alt="Скриншот 16 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-17.jpg" alt="Скриншот 17 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-18.jpg" alt="Вспоминается, как банили Орику (ненадолго, но банили)" loading="lazy"><figcaption>Вспоминается, как банили Орику (ненадолго, но банили)</figcaption></figure>
+<p>Чем всё кончилось вы знаете: 7дл-кун публично объявил, что он больше не имеет никакого отношения к стимоверсии, группе и собственно, амбалам. Результатом чего и стала данная статья.</p>
+<h2 id="svetloe-budushchee">Светлое будущее?<a class="heading-anchor" href="#svetloe-budushchee" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Как бы мы ни относились к 7дл-куну, мы все любим “7 Дней Лета”. Иначе зачем бы мы все здесь оказались?.</p>
+<p>Поскольку группа и стимоверсия всегда были независимы от 7дл-куна, амбалы продолжат заниматься ими как и ранее.</p>
+<p>Что касается <strong>группы</strong> - для неё не изменится ровным счётом НИЧЕГО. Всё, чем занимался там Дмитрий - это периодически выдавал кому-то баны (ну и иногда отвечал в комментариях).</p>
+<p>Насчёт <strong>стимоверсии</strong> - мы продолжим выпускать своевременные релизы там. Кроме того, мы продолжаем техническую поддержку стимоверсии. Темы для отлова багов работают по-прежнему. Но учтите, что это касается ТОЛЬКО стимоверсии, которой занимаемся мы.</p>
+<p>Также, в случае, если 7дл-кун сам не опубликует <strong>порт на мобильные устройства</strong>, мы будем выпускать и поддерживать и его.</p>
+<p>Насчёт прочих версий - отныне пишите 7дл-куну.</p>
+<h2 id="epilog">Эпилог.<a class="heading-anchor" href="#epilog" aria-label="Ссылка на раздел">¶</a></h2>
+<blockquote class="wiki-blockquote"><p><strong><em>Салотор остаётся разрабом порта в стим (и 1.2). И будет им, пока не самовыпилится или пока не выпилю его я. Что там пивопис себе возомнил, никого не волнует, мы работали раньше без его поддержки и сможем работать без него в будущем.</em></strong></p>
+<ul><li>Элдхенн</li></ul></blockquote>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-19.jpg" alt="Небольшой бонус. Все вы знаете, какой тов. Автор на публику, но какой он инкогнито?" loading="lazy"><figcaption>Небольшой бонус. Все вы знаете, какой тов. Автор на публику, но какой он инкогнито?</figcaption></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-20.jpg" alt="Скриншот 20 из статьи «Последняя капля»" loading="lazy"></figure>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/poslednyaya-kaplya/img-21.jpg" alt="Мы сделяль!" loading="lazy"><figcaption>Мы сделяль!</figcaption></figure>
+<h2 id="chto-bylo-dalshe">Что было дальше.<a class="heading-anchor" href="#chto-bylo-dalshe" aria-label="Ссылка на раздел">¶</a></h2>
+<p>А дальше 7дл-кун решил выкладывать свою версию мода в Стиме отдельно. Одновременно с этим он решил избавиться от конкурентов, <a class="external-link" href="https://vk.ru/wall-128046483_44488" target="_blank" rel="noopener noreferrer">кинув страйк</a> на принадлежащую Элдхенну страницу мода в Стиме, на которую было подписано 80 000 человек, из-за чего люди больше месяца не могли подписаться на мод. Разблокировка мода в Стиме <a class="external-link" href="https://vk.ru/wall-128046483_47007" target="_blank" rel="noopener noreferrer">произошла</a> 5 марта, а уже 8 марта было <a class="external-link" href="http://web.archive.org/web/20191109214810/https://vk.com/wall-176683187_3919" target="_blank" rel="noopener noreferrer">объявлено о закрытии</a> версии мода от 7дл-куна. С этого момента команда, работавшая над "7 днями лета" вместе с 7дл-куном, самостоятельно продолжила разработку модификации под названием "7 Дней Лета: Lost Alpha".</p>
+<hr>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a> — авторский разбор эволюции рутов и лора, завершающийся событиями января 2019 года.</li><li><span class="redlink" title="Статья «khronologiya-vykhoda-rutov» ещё не создана">Хронология выхода рутов и обновлений</span> — общая летопись обновлений «7 Дней Лета: Lost Alpha».</li></ul>
+    </div>
+
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a>
+        <span class="backlink-type">(История мода)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">История мода и архив 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Эволюция проекта</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Хронология выхода рутов» ещё не создана">Хронология выхода рутов</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Изменения сюжета и старые арты» ещё не создана">Изменения сюжета и старые арты</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Архив: Старая дорога и Септим» ещё не создана">Архив: Старая дорога и Септим</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Авторские материалы и архив</div>
+          <div class="navbox-group-items">
+                <strong class="navbox-self">Последняя капля</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/istoriya-moda-i-arkhiv.html">История мода и архив</a></li>
+      <li><a class="cat-pill" href="../category/avtorskie-arkhivy.html">Авторские архивы</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#ya-s-trudom-vspominayu-s-chego-vsyo-nachinalos" data-toc-target="ya-s-trudom-vspominayu-s-chego-vsyo-nachinalos">Я с трудом вспоминаю, с чего всё начиналось…</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#seroe-nastoyashchee" data-toc-target="seroe-nastoyashchee">Серое настоящее</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#konflikt-poslednyaya-kaplya" data-toc-target="konflikt-poslednyaya-kaplya">Конфликт — последняя капля.</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svetloe-budushchee" data-toc-target="svetloe-budushchee">Светлое будущее?</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#epilog" data-toc-target="epilog">Эпилог.</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#chto-bylo-dalshe" data-toc-target="chto-bylo-dalshe">Что было дальше.</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/realnosti-i-materiya.html">
+              Реальности и материя <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/ustroystvo-mira.html">
+              Устройство мира <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/khronologii-i-razbory.html">
+              Хронологии и разборы <span>(1)</span>
+            </a>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (5)</a>
+        <span>•</span>
+        <span>Категорий: 9</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

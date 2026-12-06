@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Порридж — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Реликтовое первовещество из глубин Вселенной, залегающее под «Совёнком»: считывает психоприказ человека, порождает из его сознания новый фантазм и обращает исходного носителя в стёртого.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 5</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мультиверс</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дорога</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Юля</span>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Разбор концовки «Искорка»</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="porridzh" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Порридж</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/realnosti-i-materiya.html">Реальности и материя</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Порридж</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~10 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Первовещество, Кашка, Завеса, Создатель миров</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Порридж</div>
+        <div class="pi-subtitle">Первовещество вселенной 7DL</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Сердце шахты</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Контакт</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/porridzh-heart.jpg" alt="Порридж — Сердце шахты" loading="lazy">
+          <figcaption class="pi-caption">Глубинный зал шахт под «Совёнком» со светящейся породой (Славя-Классик)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/porridzh-major-cave.jpg" alt="Порридж — Контакт" loading="lazy">
+          <figcaption class="pi-caption">Семён Персунов в шахтах в момент контакта с порриджем (Семён-7дл — концовка «7 Дней Лета»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Свойства и статус</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Другие названия</div>
+          <div class="pi-data-value">Первовещество, «кашка», Завеса, «прана», Создатель миров</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Происхождение</div>
+          <div class="pi-data-value">Остаток первичного выброса вещества-энергии (6–8 млрд лет назад)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Связи с другими понятиями</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Порождает</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазмы</span>, <span class="redlink" title="Статья «stertye» ещё не создана">Стёртых</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Сдерживание</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «glushilka» ещё не создана">Глушилка</span> («Алгоритм»), <span class="redlink" title="Статья «tsr-i-komitet» ещё не создана">ЦСР и Комитет</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Особые связи</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «doroga» ещё не создана">Дорога</span>, <span class="redlink" title="Статья «psr» ещё не создана">ПСР</span>, <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Порридж построит из тебя новую вселенную, в которой твоё желание исполнилось. Автомат квантового копирования с человеческими душами в качестве платёжного жетона.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Саныч (Борис Александрович)</strong>, Славя-Классик, День ??? — Порридж
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#nazvaniya-i-proiskhozhdenie">Названия и происхождение</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#fizicheskie-svoystva-i-fazy">Физические свойства и фазы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#printsip-deystviya-fantazm-i-stiranie">Принцип действия: фантазм и стирание</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#vzaimodeystvie-s-psr">Взаимодействие с ПСР</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#sderzhivanie-i-kontrol">Сдерживание и контроль</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-epizody-s-uchastiem-porridzha">Ключевые эпизоды с участием порриджа</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#raskhozhdeniya-i-otkrytye-voprosy">Расхождения и открытые вопросы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Порридж</strong> (внутриигровой термин; также известный как <strong>первовещество</strong>, <strong>«кашка»</strong> и <strong>Завеса</strong>) — реликтовая субстанция, остаток первичного вещества-энергии времён возникновения Вселенной<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Одно из таких скоплений расположено в заброшенных шахтах глубоко под пионерлагерем «Совёнок» и является источником большинства сверхъестественных событий и аномалий в мире «7 Дней Лета: Lost Alpha»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Ключевое свойство порриджа — способность считывать сокровенное желание человека («психоприказ») и создавать на его основе полноценный параллельный мир (<span class="redlink" title="Статья «fantazmy» ещё не создана">фантазм</span>), где это желание воплощено, полностью забирая взамен личность и разум самого человека<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<h2 id="nazvaniya-i-proiskhozhdenie">Названия и происхождение<a class="heading-anchor" href="#nazvaniya-i-proiskhozhdenie" aria-label="Ссылка на раздел">¶</a></h2>
+<p>По рассказу <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a>, около 6–8 миллиардов лет назад при зарождении Вселенной произошёл мощный выброс вещества-энергии<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Со временем основная его масса превратилась в звёзды, планеты, материальные объекты и реликтовое излучение, однако небольшая часть первовещества сохранилась в неизменном состоянии<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Новые участки этой субстанции продолжают находить в разных точках Земли по сей день<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>: так, у <span class="redlink" title="Статья «tsr-i-komitet» ещё не создана">ЦСР</span> существуют и другие базы помимо «Совёнка»<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>, а в параллельной реальности концовки «Искорка» аналогичную аномалию обнаруживают в Африке<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p>
+<p>В зависимости от эпохи и среды исследователей явление носило разные имена:</p>
+<ul><li><strong>«Прана»</strong> или <strong>«дыхание Бога»</strong> — старинные и мистические названия, предшествовавшие научному изучению; до XX века люди считали подобные места проклятыми и избегали их<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>«Порридж»</strong> (от англ. <em>porridge</em> — овсяная каша) и разговорное <strong>«кашка»</strong> — название, закреплённое советскими исследователями из-за того, как субстанция выглядит в отсутствие рядом носителя воли<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>«Первовещество»</strong> и <strong>«Создатель миров»</strong> — определения, которыми пользуется <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span> (в отличие от пациентов <span class="redlink" title="Статья «tsr-i-komitet» ещё не создана">ЦСР</span>, употребляющих слово «порридж»)<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>«Завеса»</strong> — название аномалии в реальности Семёна-учёного, куда она была открыта у затерянного африканского племени, верившего, что через неё уходят души умерших<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li></ul>
+<h2 id="fizicheskie-svoystva-i-fazy">Физические свойства и фазы<a class="heading-anchor" href="#fizicheskie-svoystva-i-fazy" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/porridzh-mines-slavya.jpg" alt="Семён и Славя в глубине шахт под лагерем («Славя-Классик, День 5 — Туман»)" loading="lazy"><figcaption>Семён и <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span> в глубине шахт под лагерем («Славя-Классик, День 5 — Туман»)</figcaption></figure>
+<p>В зависимости от наличия поблизости человека порридж находится в одном из двух состояний<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>:</p>
+<ol><li><strong>Пассивная фаза.</strong> Когда рядом нет носителя воли, вещество выглядит как неподвижная вязкая масса («жижа»), похожая на овсяную кашку<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>. При физическом контакте она способна обволакивать и схватываться вокруг тела наподобие гипса<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li><li><strong>Активная фаза («фаза бодрствования»).</strong> Приближение человека пробуждает субстанцию: порридж поднимается клубящимся серым или белёсым туманом и вступает во взаимодействие с сознанием<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li></ol>
+<p>Кроме смены фаз, порридж обладает двумя критическими свойствами:</p>
+<ul><li><strong>Приманивание и внушение.</strong> Существуя за счёт контактов с людьми, субстанция развила способность приманивать носителей воли особыми волнами, погружая их в яркие видения заветного или тёплые детские воспоминания<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Так, <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span> видела между «клыками дракона» знакомый с детства выход в лес<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>, Анна Трофимова — восьмилетнюю сестру на карусели<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>, <span class="redlink" title="Статья «gerk» ещё не создана">Герк</span> — поле из детства и голос матери<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>, а <span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> — кубинские закаты и рассветы в лагере с <span class="redlink" title="Статья «olga» ещё не создана">Ольгой</span><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong>Искажение и перестройка пространства.</strong> Вещество меняет геометрию среды вокруг себя, не позволяя просто уничтожить себя или замуровать подходы: «наутро уже полностью восстановлен статус-кво»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. По словам Саныча, шахты под лагерем «растут, как грибница» — если перекрыть известный лаз на площади, порридж пробьёт новый проход в непредсказуемом месте; кроме того, рядом с ним уживаются не всякие постройки, что в конечном итоге и вынудило возвести над месторождением пионерлагерь<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Истончение границы миров.</strong> Вблизи первовещества истончается барьер между материальными мирами и <span class="redlink" title="Статья «doroga» ещё не создана">Старой Дорогой</span><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li></ul>
+<h2 id="printsip-deystviya-fantazm-i-stiranie">Принцип действия: фантазм и стирание<a class="heading-anchor" href="#printsip-deystviya-fantazm-i-stiranie" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Механизм работы порриджа Саныч описывает как «автомат квантового копирования с человеческими душами в качестве платёжного жетона»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>:</p>
+<ul><li><strong>Чтение психоприказа.</strong> Контактируя с человеком, порридж считывает его глубинное желание и строит на его основе новую вселенную — <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазм</span>, в котором это желание уже исполнено<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. При этом результат напрямую зависит от точности внутреннего импульса: если желающий хочет, чтобы изменился мир, но не закладывает туда самого себя в качестве живого свидетеля, он никогда не увидит плодов; при «эгоистичном» же желании для него в новом мире находится место<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Обращение в <span class="redlink" title="Статья «stertye» ещё не создана">стёртого</span>.</strong> Ценой сотворения мира становится сознание и личность человека целиком<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Тело остаётся биологически живым, однако его психика обнуляется до уровня младенца, «пустой оболочки» с «стеклянными глазами»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong>Необратимость распада.</strong> Из предсмертной кассетной записи Анны Трофимовой следует, что даже если человека физически оттащить от тумана, запущенный контакт не прекращается: <em>«Если ты уже пустил эту дрянь в свою голову, то ты мертвец»</em> — разрушение памяти и эмоций продолжается вплоть до полной утраты личности<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Побочное затягивание.</strong> Оказавшиеся рядом с точкой стирания люди в момент, пока старый и новый миры ещё не разошлись окончательно, могут быть ненадолго втянуты в чужой производный мир, но способны «проснуться» и вернуться обратно<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li></ul>
+<h2 id="vzaimodeystvie-s-psr">Взаимодействие с ПСР<a class="heading-anchor" href="#vzaimodeystvie-s-psr" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Особенности контакта для гостей и носителей ПСР</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>Механика порриджа принципиально по-разному работает с обычными людьми, пришельцами из сопряжённой реальности (<span class="redlink" title="Статья «psr» ещё не создана">ПСР</span>) и носителями синдрома (в сообществе также используется условный термин <strong>«хост»</strong>).</p>
+<ol><li><strong>Неуязвимость ПСР-гостя к прямому стиранию.</strong> Когда <span class="redlink" title="Статья «gerk» ещё не создана">Герк</span> пытается шагнуть в туман в шахтах, <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span> выдёргивает его и объясняет: <em>«Первовещество на тебя не подействует. По крайней мере, как на обычного человека... Потому что вас двое»</em><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Саныч подтверждает, что <span class="redlink" title="Статья «psr» ещё не создана">ПСР</span>, занимающий место в чужом разуме (условный термин сообщества — в его <span class="redlink" title="Статья «kvank» ещё не создана">кванковой копии</span>), практически невосприимчив к прямому стиранию, но побочные эффекты — притяжение и затягивание в чужие фантазмы — действуют на него в несколько раз сильнее<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Деградация нейронных связей у носителя.</strong> В разговоре с <span class="redlink" title="Статья «mazhor» ещё не создана">Мажором</span> <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> — ссылаясь на дошедшие отчёты нацистских экспериментов времён Второй мировой войны — сообщает, что каждое подселение гостя разрушает часть нейронных связей носителя<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. Вероятность успешно активировать порридж резко падает уже после второго гостя у взрослых и после первого — у детей<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li><strong>Искажённый фантазм при повреждённом сознании.</strong> Несмотря на прогнозы Виолы после шести подселений, <span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> всё же активирует порридж<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. Однако из-за отмерших нейронов и отпечатков чужих личностей вместо «мира мечты» возникает холодный, серый мир без СССР, без <span class="redlink" title="Статья «doroga» ещё не создана">Старой Дороги</span> и без знаний о первовеществе — мир, в котором рождается протагонист будущих рутов (в сообществе именуемый условной аббревиатурой «ГЛД» — <span class="redlink" title="Статья «gerk» ещё не создана">Герк</span>, <span class="redlink" title="Статья «loki» ещё не создана">Локи</span>, <span class="redlink" title="Статья «drishch» ещё не создана">Дрищ</span>)<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li></ol></div></div>
+<h2 id="sderzhivanie-i-kontrol">Сдерживание и контроль<a class="heading-anchor" href="#sderzhivanie-i-kontrol" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/porridzh-alice-1974.jpg" alt="Алиса Сидорова в катакомбах 1974 года перед выходом к аномалии («DLC (1974), Алиса — Цена Счастья»)" loading="lazy"><figcaption>Алиса Сидорова в катакомбах 1974 года перед выходом к аномалии («DLC (1974), Алиса — Цена Счастья»)</figcaption></figure>
+<p>Поскольку уничтожить или физически замуровать первовещество невозможно, <span class="redlink" title="Статья «tsr-i-komitet» ещё не создана">ЦСР и Комитет</span> выбрали стратегию скрытого наблюдения и волнового подавления<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>:</p>
+<ul><li>Открытый проход под постаментом на площади держат без замка, чтобы порридж не пробил неконтролируемый новый туннель в случайной точке лагеря<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li>Для нейтрализации приманивающего сигнала на территории лагеря работает <strong><span class="redlink" title="Статья «glushilka» ещё не создана">Глушилка</span></strong> (техническая завеса, «Алгоритм», «гуделка») — установка, излучающая подавляющие волны<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Разработкой принципа подавления долгие годы безуспешно занимались учёные, пока задачу не решил <span class="redlink" title="Статья «shurik» ещё не создана">Шурик</span><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li>В ходе санкционированного научного эксперимента с Мажором Глушилку целенаправленно отключают за заграждением в шахте и снова включают сразу после стирания испытуемого<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li></ul>
+<h2 id="klyuchevye-epizody-s-uchastiem-porridzha">Ключевые эпизоды с участием порриджа<a class="heading-anchor" href="#klyuchevye-epizody-s-uchastiem-porridzha" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Хронология и проявления в сюжете 7DL</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Период / ветка</th><th style="text-align:left">Событие</th><th style="text-align:left">Источник в новелле</th></tr></thead><tbody><tr><td style="text-align:left">Вторая мировая война</td><td style="text-align:left">Фашистские опыты по применению порриджа к носителям синдрома ПСР; собранные отчёты позже попали в СССР</td><td style="text-align:left">Семён-7дл, День 7 — Визит к Виоле<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td></tr><tr><td style="text-align:left">1946–1947</td><td style="text-align:left">Советско-японский проект ускоренного восстановления разрушений под руководством Гендо Икари. После неудачного опыта руководитель стёрт (вторичное имя — Ульян Игоревич Генда), проект закрыт</td><td style="text-align:left">Семён-Одиночка, День 4 — Вечер. Администрация<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>; День 5 — Свечка. Ответы. Локи<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup></td></tr><tr><td style="text-align:left">Август 1974</td><td style="text-align:left">Катастрофа в старом лагере: пионерка Алиса Сидорова, узнав о гибели брата Антона в Афганистане, уходит к туману и стирается ради мира без войны. Бросившаяся за ней Мария Трофимова также стирается; Анна Трофимова успевает вытащить сестру, но сама попадает под действие порриджа и кончает с собой, оставив две кассеты. Лагерь закрывают</td><td style="text-align:left">Семён-Одиночка, День 6. Ответы — Побег. Герк<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>; DLC (1974), Алиса — Цена Счастья<sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>; DLC (1974) — концовка «Ни шагу назад»<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup></td></tr><tr><td style="text-align:left">Июль 1989 (Славя-Классик)</td><td style="text-align:left">Отключение технической завесы приводит к стиранию <span class="redlink" title="Статья «slavya» ещё не создана">Слави</span> и поражению <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span>; Семён ненадолго попадает в производный фантазм Слави и узнаёт правду от <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a></td><td style="text-align:left">Славя-Классик, День 5 — Туман<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>; День 6 — Начальство Саныча<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>; День ??? — Порридж<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr><tr><td style="text-align:left">Июль 1989 (Семён-Одиночка)</td><td style="text-align:left"><span class="redlink" title="Статья «gerk» ещё не создана">Герк</span> спускается в шахты, пытаясь отдать себя порриджу ради спасения матери, но <span class="redlink" title="Статья «yulya» ещё не создана">Юля</span> останавливает его у тумана</td><td style="text-align:left">Семён-Одиночка, День 6. Ответы — Желание. Герк<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup></td></tr><tr><td style="text-align:left">Декабрь 1989</td><td style="text-align:left">Добровольное контролируемое стирание <span class="redlink" title="Статья «mazhor» ещё не создана">Мажора</span> в шахтах под присмотром <span class="redlink" title="Статья «viola» ещё не создана">Виолы</span> и научного центра, породившее мир ГЛД</td><td style="text-align:left">Семён-7дл — концовка «7 Дней Лета»<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup></td></tr><tr><td style="text-align:left">Мир «Искорки»</td><td style="text-align:left">В иной реальности Завесу находят в Африке; жертв стирания замораживают в криокапсулах. Семён-учёный шагает в Завесу ради мира с живой ИскРой-Мику; в послесловии борьба за Завесу приводит этот мир к ядерному конфликту</td><td style="text-align:left">Мику-7дл — концовка «Искорка»<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup></td></tr></tbody></table></div></div></div>
+<h2 id="raskhozhdeniya-i-otkrytye-voprosy">Расхождения и открытые вопросы<a class="heading-anchor" href="#raskhozhdeniya-i-otkrytye-voprosy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Граница фактов и противоречия между ветками</div><div class="wiki-callout-body"><ol><li><strong>Год стирания Гендо Икари.</strong> В одном эпизоде учебника истории в справочной сноске указаны годы жизни первичной личности <code>1899 – 1946</code><sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>, тогда как на следующий день в тексте того же параграфа говорится, что эксперимент завершился в <code>1947</code> году<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li><li><strong>Причина строительства старого лагеря.</strong> В рассказе <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a> из «Слави-Классик» старый лагерь и шахты появились над порриджем и позже были превращены в охраняемый объект<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>, тогда как в разговоре с <span class="redlink" title="Статья «gerk» ещё не создана">Герком</span> упор делается на вынужденное соседство после неудачных попыток изоляции — причём новый «Совёнок» снова пришлось строить рядом из-за несовместимости порриджа с другими постройками<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Порог необратимого контакта.</strong> В 1974 году короткого пребывания в тумане хватило, чтобы запустить необратимый распад личности Анны Трофимовой<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. В то же время в «Славе-Классик» Семён и Славя физически вязнут в пассивной «жиже» в шахтах и отделываются галлюцинациями, хотя позже Славя всё же стирается после отключения завесы<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup><sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>.</li><li><strong>Судьба сознания стёртого.</strong> Ни один наблюдатель не может подтвердить, действительно ли человек «просыпается» в сотворённом фантазме или просто погибает, а новый мир возникает отдельно: сама <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> называет истории о счастье бывшего владельца тела <em>«частью мифологии ЦСР»</em>, необходимой для утешения близких<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li></ol></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазмы</span> — производные миры, возникающие при контакте с порриджем.</li><li><span class="redlink" title="Статья «stertye» ещё не создана">Стёртые</span> — люди, чья личность была поглощена первовеществом.</li><li><span class="redlink" title="Статья «multivers» ещё не создана">Мультиверс</span> — общая модель реальностей и вариаций в 7DL.</li><li><span class="redlink" title="Статья «glushilka» ещё не создана">Глушилка</span> — устройство волнового подавления порриджа.</li><li><span class="redlink" title="Статья «doroga» ещё не создана">Дорога</span> — пограничное пространство, граница с которым истончается рядом с первовеществом.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Семён-Одиночка, День 6. Ответы — Побег. Герк. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Мику-7дл — концовка «Искорка» (включая послесловие). <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-Одиночка, День 6. Ответы — Желание. Герк. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Славя-Классик, День 5 — Туман. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Семён-Одиночка, День 4 — Вечер. Администрация. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Семён-Одиночка, День 5 — Свечка. Ответы. Локи. <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">DLC (1974), Алиса — Цена Счастья. <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">DLC (1974) — концовка «Ни шагу назад». <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Славя-Классик, День 6 — Начальство Саныча. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a>
+        <span class="backlink-type">(История мода)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Мультиверс» ещё не создана">Мультиверс</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Фантазмы» ещё не создана">Фантазмы</span>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Порридж</strong>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Стёртые» ещё не создана">Стёртые</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Дорога» ещё не создана">Дорога</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Огоньки» ещё не создана">Огоньки</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Тени» ещё не создана">Тени</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Юля» ещё не создана">Юля</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ПСР» ещё не создана">ПСР</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Кванк» ещё не создана">Кванк</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Катапульта» ещё не создана">Катапульта</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ЦСР и Комитет» ещё не создана">ЦСР и Комитет</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Глушилка» ещё не создана">Глушилка</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/realnosti-i-materiya.html">Реальности и материя</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#nazvaniya-i-proiskhozhdenie" data-toc-target="nazvaniya-i-proiskhozhdenie">Названия и происхождение</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#fizicheskie-svoystva-i-fazy" data-toc-target="fizicheskie-svoystva-i-fazy">Физические свойства и фазы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#printsip-deystviya-fantazm-i-stiranie" data-toc-target="printsip-deystviya-fantazm-i-stiranie">Принцип действия: фантазм и стирание</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#vzaimodeystvie-s-psr" data-toc-target="vzaimodeystvie-s-psr">Взаимодействие с ПСР</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#sderzhivanie-i-kontrol" data-toc-target="sderzhivanie-i-kontrol">Сдерживание и контроль</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-epizody-s-uchastiem-porridzha" data-toc-target="klyuchevye-epizody-s-uchastiem-porridzha">Ключевые эпизоды с участием порриджа</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#raskhozhdeniya-i-otkrytye-voprosy" data-toc-target="raskhozhdeniya-i-otkrytye-voprosy">Расхождения и открытые вопросы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/realnosti-i-materiya.html">
+              Реальности и материя <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/ustroystvo-mira.html">
+              Устройство мира <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/khronologii-i-razbory.html">
+              Хронологии и разборы <span>(1)</span>
+            </a>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (5)</a>
+        <span>•</span>
+        <span>Категорий: 9</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

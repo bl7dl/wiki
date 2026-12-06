@@ -1,0 +1,227 @@
+{% extends "base.html" %}
+
+{% block rail_top %}
+{% if toc_items %}
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      {% for item in toc_items %}
+      <li class="rail-toc-lvl-{{ item.level }}">
+        <a href="#{{ item.anchor }}" data-toc-target="{{ item.anchor }}">{{ item.text }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
+</section>
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<article class="wiki-article" data-page-slug="{{ page.slug }}" data-page-spoiler="{{ page.spoiler_level }}">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="{{ root_prefix }}index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="{{ root_prefix }}index.html#sec-{{ page.section }}">{{ section_info.name | default(page.section) }}</a>
+      <span class="crumb-sep">/</span>
+      <span>{{ page.title }}</span>
+    </nav>
+    {% if page_categories %}
+    <div class="top-categories">
+      в категории:
+      {% for cat in page_categories %}
+        <a href="{{ root_prefix }}category/{{ cat.slug }}.html">{{ cat.name }}</a>{% if not loop.last %}, {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">{{ page.title }}</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">{{ type_labels[page.page_type] | default(page.page_type) }}</span>
+      {% set sp = spoiler_levels[page.spoiler_level] | default({}) %}
+      <span class="meta-pill spoiler-pill spoiler-pill-{{ page.spoiler_level }}" title="{{ sp.description | default('') }}">
+        {{ sp.badge | default(page.spoiler_level) }}
+      </span>
+      <span class="meta-pill time-pill">~{{ page.reading_minutes }} мин. чтения</span>
+      {% if page.aliases %}
+      <span class="meta-pill alias-pill">Также: {{ page.aliases | join(", ") }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if page.status == 'draft' %}
+  <div class="article-notice notice-draft">
+    <strong>Эталонная / черновая статья.</strong> Каркас раздела собран и сверен со сценарием, но часть смежных статей пока остаётся красными ссылками.
+  </div>
+  {% elif page.status == 'stub' %}
+  <div class="article-notice notice-stub">
+    <strong>Заготовка статьи.</strong> Материал находится в процессе наполнения по тексту сценария.
+  </div>
+  {% endif %}
+
+  {% if page.spoiler_level == 'meta' %}
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+  {% endif %}
+
+  <div class="article-body-wrap">
+    {% if page.rendered_infobox %}
+    {% set ib = page.rendered_infobox %}
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">{{ ib.title }}</div>
+        {% if ib.subtitle %}
+        <div class="pi-subtitle">{{ ib.subtitle }}</div>
+        {% endif %}
+      </div>
+
+      {% if ib.images %}
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          {% for img in ib.images %}
+          <button type="button" class="pi-image-tab-btn{% if loop.first %} is-active{% endif %}" data-pi-img-idx="{{ loop.index0 }}">{{ img.tab }}</button>
+          {% endfor %}
+        </div>
+        {% for img in ib.images %}
+        <figure class="pi-media{% if not loop.first %} is-hidden{% endif %}" data-pi-img-panel="{{ loop.index0 }}">
+          <img src="{{ img.src }}" alt="{{ ib.title }} — {{ img.tab }}" loading="lazy">
+          {% if img.caption %}
+          <figcaption class="pi-caption">{{ img.caption }}</figcaption>
+          {% endif %}
+        </figure>
+        {% endfor %}
+      </div>
+      {% elif ib.image %}
+      <figure class="pi-media">
+        <img src="{{ ib.image }}" alt="{{ ib.title }}" loading="lazy">
+        {% if ib.caption %}
+        <figcaption class="pi-caption">{{ ib.caption }}</figcaption>
+        {% endif %}
+      </figure>
+      {% else %}
+      <div class="pi-monogram-box">
+        <div class="pi-monogram">{{ ib.monogram }}</div>
+        {% if ib.caption %}
+        <div class="pi-caption">{{ ib.caption }}</div>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      {% for grp in ib.groups %}
+      <section class="pi-group">
+        {% if grp.title %}
+        <h3 class="pi-group-header">{{ grp.title }}</h3>
+        {% endif %}
+        {% for row in grp.rows %}
+        <div class="pi-data">
+          <div class="pi-data-label">{{ row.label }}</div>
+          <div class="pi-data-value">{{ row.value_html | safe }}</div>
+        </div>
+        {% endfor %}
+      </section>
+      {% endfor %}
+    </aside>
+    {% endif %}
+
+    {% if page.rendered_quote %}
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«{{ page.rendered_quote.text_html | safe }}»</blockquote>
+      {% if page.rendered_quote.author or page.rendered_quote.source_html %}
+      <figcaption class="wiki-quote-cite">
+        — {% if page.rendered_quote.author %}<strong>{{ page.rendered_quote.author }}</strong>{% endif %}{% if page.rendered_quote.author and page.rendered_quote.source_html %}, {% endif %}{{ page.rendered_quote.source_html | safe }}
+      </figcaption>
+      {% endif %}
+    </figure>
+    {% endif %}
+
+    {% if toc_items %}
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        {% for item in toc_items %}
+        <li class="toc-level-{{ item.level }}">
+          <a href="#{{ item.anchor }}">{{ item.text }}</a>
+        </li>
+        {% endfor %}
+      </ol>
+    </nav>
+    {% endif %}
+
+    <div class="article-content">
+      {{ page.body_html | safe }}
+    </div>
+
+    {% if page.footnotes_html %}
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      {{ page.footnotes_html | safe }}
+    </section>
+    {% endif %}
+  </div>
+
+  {% if page.backlinks %}
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      {% for bl in page.backlinks %}
+      <li>
+        <a class="wikilink" href="{{ root_prefix }}wiki/{{ bl.slug }}.html" data-preview-slug="{{ bl.slug }}">{{ bl.title }}</a>
+        <span class="backlink-type">({{ type_labels[bl.page_type] | default(bl.page_type) }})</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if navboxes %}
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    {% for nb in navboxes %}
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">{{ nb.title }}</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        {% for grp in nb.groups %}
+        <div class="navbox-row">
+          <div class="navbox-group-label">{{ grp.label }}</div>
+          <div class="navbox-group-items">
+            {% for item in grp['items'] %}
+              {% if item.is_current %}
+                <strong class="navbox-self">{{ item.text }}</strong>
+              {% elif item.exists %}
+                <a class="wikilink" href="{{ item.href }}" data-preview-slug="{{ item.slug }}">{{ item.text }}</a>
+              {% else %}
+                <span class="redlink" title="Статья «{{ item.text }}» ещё не создана">{{ item.text }}</span>
+              {% endif %}
+              {% if not loop.last %}<span class="navbox-dot"> • </span>{% endif %}
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if page_categories %}
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      {% for cat in page_categories %}
+      <li><a class="cat-pill" href="{{ root_prefix }}category/{{ cat.slug }}.html">{{ cat.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </footer>
+  {% endif %}
+</article>
+{% endblock %}

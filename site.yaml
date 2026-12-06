@@ -1,0 +1,308 @@
+title: "7 Дней Лета: Lost Alpha Вики"
+subtitle: "Энциклопедия лора, персонажей, рутов и истории 7DL: Lost Alpha"
+tagline: "Lost Alpha • Устройство мира, персонажи, сюжеты и архив"
+lang: "ru"
+repo_url: "https://github.com/bl7dl/wiki"
+footer_note: "Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL)."
+
+sections:
+  - id: world
+    name: "Устройство мира"
+    short: "Мир"
+    icon: "◈"
+    description: "Законы вселенной 7DL: мультиверс, фантазмы, порридж, стёртые, Дорога, ПСР, кванки, катапульты, ЦСР и Глушилка."
+  - id: characters
+    name: "Персонажи"
+    short: "Персонажи"
+    icon: "☺"
+    description: "Семён и его роли (Локи, Герк, Дрищ, Мажор), главные героини, а также Саныч, Виола, Шурик, Тоник и другие обитатели лагеря."
+  - id: routes
+    name: "Сюжет, руты и разборы"
+    short: "Руты и разборы"
+    icon: "⇄"
+    description: "Руты и концовки по неймингу «Леса памяти», отличия при разных Семёнах, хронологии дневников Ольги, приездов Мажора и сквозных тайн."
+  - id: history
+    name: "История мода и архив"
+    short: "История"
+    icon: "◷"
+    description: "Хронология выхода рутов и обновлений, изменения сюжета, старые арты, вырезанный контент и архивные ветки."
+
+type_labels:
+  term: "Термин / Мир"
+  character: "Персонаж"
+  route: "Рут"
+  analysis: "Хронология / Разбор"
+  history: "История мода"
+
+spoiler_levels:
+  base:
+    label: "Общий слой"
+    short: "Общий"
+    badge: "🟢 Общий слой"
+    description: "Общие сведения, пролог и базовая завязка без спойлеров финалов и тайн мира."
+  route:
+    label: "Спойлеры рута"
+    short: "Рут"
+    badge: "🟡 Спойлеры рута"
+    description: "Сюжетные повороты, развилки и разбор концовок конкретных рутов."
+  meta:
+    label: "Глубокий лор"
+    short: "Глубокий лор"
+    badge: "🔴 Глубокий лор"
+    description: "Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы."
+
+nav:
+  - label: "Устройство мира"
+    section: world
+    items:
+      - slug: multivers
+        text: "Мультиверс"
+      - slug: fantazmy
+        text: "Фантазмы"
+      - slug: porridzh
+        text: "Порридж"
+      - slug: stertye
+        text: "Стёртые"
+      - slug: doroga
+        text: "Дорога"
+      - slug: ogonki
+        text: "Огоньки"
+      - slug: teni
+        text: "Тени"
+      - slug: psr
+        text: "ПСР"
+      - slug: kvank
+        text: "Кванк"
+      - slug: katapulta
+        text: "Катапульта"
+      - slug: tsr-i-komitet
+        text: "ЦСР и Комитет"
+      - slug: glushilka
+        text: "Глушилка"
+  - label: "Персонажи"
+    section: characters
+    items:
+      - slug: loki
+        text: "Локи"
+      - slug: gerk
+        text: "Герк"
+      - slug: drishch
+        text: "Дрищ"
+      - slug: mazhor
+        text: "Мажор"
+      - slug: alisa
+        text: "Алиса"
+      - slug: lena
+        text: "Лена"
+      - slug: miku
+        text: "Мику"
+      - slug: slavya
+        text: "Славя"
+      - slug: ulyana
+        text: "Ульяна"
+      - slug: olga
+        text: "Ольга Дмитриевна"
+      - slug: yulya
+        text: "Юля"
+      - slug: sanych
+        text: "Саныч (Борис Александрович)"
+      - slug: viola
+        text: "Виола"
+      - slug: shurik
+        text: "Шурик"
+      - slug: elektronik
+        text: "Электроник (Тоник)"
+      - slug: katushka
+        text: "Катушка"
+  - label: "Сюжет и разборы"
+    section: routes
+    items:
+      - slug: kommon-rut
+        text: "Коммон-рут"
+      - slug: miku-7dl
+        text: "Мику-7дл"
+      - slug: miku-dj
+        text: "Мику-Диджей"
+      - slug: alisa-7dl
+        text: "Алиса-7дл"
+      - slug: alisa-dj
+        text: "Алиса-Диджей"
+      - slug: slavya-7dl
+        text: "Славя-7дл"
+      - slug: slavya-klassik
+        text: "Славя-Классик"
+      - slug: lena-7dl
+        text: "Лена-7дл"
+      - slug: lena-frendzona
+        text: "Лена-Френдзона"
+      - slug: olga-7dl
+        text: "Ольга-7дл"
+      - slug: ulyana-7dl
+        text: "Ульяна-7дл"
+      - slug: semen-odinochka
+        text: "Семён-Одиночка"
+      - slug: semen-7dl
+        text: "Семён-7дл"
+      - slug: khronologiya-dnevnikov-od-i-priezdov-mazhora
+        text: "Хронология дневников ОД и приездов Мажора"
+      - slug: treugolnik-olga-mazhor-lena
+        text: "Треугольник: Ольга — Мажор — Лена"
+      - slug: razbor-iskorki
+        text: "Разбор концовки «Искорка»"
+  - label: "История и архив"
+    section: history
+    items:
+      - slug: poslednyaya-kaplya
+        text: "Последняя капля"
+      - slug: kratkaya-istoriya-piva
+        text: "Краткая история 7дл"
+      - slug: khronologiya-vykhoda-rutov
+        text: "Хронология выхода рутов и обновлений"
+      - slug: izmeneniya-syuzheta-i-starye-arty
+        text: "Изменения сюжета и старые арты"
+      - slug: arkhiv-staraya-doroga-i-septim
+        text: "Архив: Старая дорога и концовки Септима"
+
+navboxes:
+  world:
+    title: "Устройство мира «7 Дней Лета: Lost Alpha»"
+    groups:
+      - label: "Реальности и материя"
+        items:
+          - slug: multivers
+            text: "Мультиверс"
+          - slug: fantazmy
+            text: "Фантазмы"
+          - slug: porridzh
+            text: "Порридж"
+          - slug: stertye
+            text: "Стёртые"
+      - label: "Пограничье"
+        items:
+          - slug: doroga
+            text: "Дорога"
+          - slug: ogonki
+            text: "Огоньки"
+          - slug: teni
+            text: "Тени"
+          - slug: yulya
+            text: "Юля"
+      - label: "Перемещение сознания"
+        items:
+          - slug: psr
+            text: "ПСР"
+          - slug: kvank
+            text: "Кванк"
+          - slug: katapulta
+            text: "Катапульта"
+      - label: "Контроль и защита"
+        items:
+          - slug: tsr-i-komitet
+            text: "ЦСР и Комитет"
+          - slug: glushilka
+            text: "Глушилка"
+  characters:
+    title: "Персонажи «7 Дней Лета: Lost Alpha»"
+    groups:
+      - label: "Семён и его роли"
+        items:
+          - slug: loki
+            text: "Локи"
+          - slug: gerk
+            text: "Герк"
+          - slug: drishch
+            text: "Дрищ"
+          - slug: mazhor
+            text: "Мажор"
+      - label: "Героини"
+        items:
+          - slug: alisa
+            text: "Алиса"
+          - slug: lena
+            text: "Лена"
+          - slug: miku
+            text: "Мику"
+          - slug: slavya
+            text: "Славя"
+          - slug: ulyana
+            text: "Ульяна"
+          - slug: olga
+            text: "Ольга Дмитриевна"
+          - slug: yulya
+            text: "Юля"
+      - label: "Обитатели лагеря и ЦСР"
+        items:
+          - slug: sanych
+            text: "Саныч"
+          - slug: viola
+            text: "Виола"
+          - slug: shurik
+            text: "Шурик"
+          - slug: elektronik
+            text: "Электроник (Тоник)"
+          - slug: katushka
+            text: "Катушка"
+          - slug: zhenya
+            text: "Женя"
+  routes:
+    title: "Сюжет, руты и разборы 7DL"
+    groups:
+      - label: "Руты героинь"
+        items:
+          - slug: miku-7dl
+            text: "Мику-7дл"
+          - slug: miku-dj
+            text: "Мику-Диджей"
+          - slug: alisa-7dl
+            text: "Алиса-7дл"
+          - slug: alisa-dj
+            text: "Алиса-Диджей"
+          - slug: slavya-7dl
+            text: "Славя-7дл"
+          - slug: slavya-klassik
+            text: "Славя-Классик"
+          - slug: lena-7dl
+            text: "Лена-7дл"
+          - slug: lena-frendzona
+            text: "Лена-Френдзона"
+          - slug: olga-7dl
+            text: "Ольга-7дл"
+          - slug: ulyana-7dl
+            text: "Ульяна-7дл"
+      - label: "Семён и общие ветки"
+        items:
+          - slug: kommon-rut
+            text: "Коммон-рут"
+          - slug: semen-odinochka
+            text: "Семён-Одиночка"
+          - slug: semen-7dl
+            text: "Семён-7дл"
+          - slug: dlc-1974
+            text: "DLC (1974)"
+      - label: "Хронологии и разборы"
+        items:
+          - slug: khronologiya-dnevnikov-od-i-priezdov-mazhora
+            text: "Дневники ОД и приезды Мажора"
+          - slug: treugolnik-olga-mazhor-lena
+            text: "Треугольник: ОД — Мажор — Лена"
+          - slug: razbor-iskorki
+            text: "Разбор «Искорки»"
+          - slug: tekhnosny-i-shurik
+            text: "Техносны и Шурик"
+  history:
+    title: "История мода и архив 7DL"
+    groups:
+      - label: "Эволюция проекта"
+        items:
+          - slug: khronologiya-vykhoda-rutov
+            text: "Хронология выхода рутов"
+          - slug: izmeneniya-syuzheta-i-starye-arty
+            text: "Изменения сюжета и старые арты"
+          - slug: arkhiv-staraya-doroga-i-septim
+            text: "Архив: Старая дорога и Септим"
+      - label: "Авторские материалы и архив"
+        items:
+          - slug: poslednyaya-kaplya
+            text: "Последняя капля"
+          - slug: kratkaya-istoriya-piva
+            text: "Краткая история 7дл"

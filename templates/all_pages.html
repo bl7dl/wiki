@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="article-top-bar">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки">
+    <a href="{{ root_prefix }}index.html">Главная</a>
+    <span class="crumb-sep">/</span>
+    <span>Индекс и категории</span>
+  </nav>
+</div>
+
+<header class="article-header">
+  <h1 class="article-title">Все статьи, категории и красные ссылки</h1>
+  <div class="article-meta-pills">
+    <span class="meta-pill type-pill">Статей: {{ stats.article_count }}</span>
+    <span class="meta-pill type-pill">Категорий: {{ stats.category_count }}</span>
+    <span class="meta-pill type-pill">Требуются статьи: {{ stats.missing_count }}</span>
+  </div>
+</header>
+
+<section class="index-section">
+  <h2 class="section-heading">Алфавитный указатель</h2>
+  {% if alphabet_groups %}
+  <div class="alpha-grid">
+    {% for letter, group_pages in alphabet_groups %}
+    <div class="alpha-bucket">
+      <div class="alpha-letter">{{ letter }}</div>
+      <ul>
+        {% for p in group_pages %}
+        <li>
+          <a class="wikilink" href="{{ root_prefix }}wiki/{{ p.slug }}.html" data-preview-slug="{{ p.slug }}">{{ p.title }}</a>
+          <span class="alpha-type">{{ type_labels[p.page_type] | default(p.page_type) }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="index-note">Статей пока нет — алфавитный указатель заполнится автоматически после добавления первых материалов в <code>content/</code>.</p>
+  {% endif %}
+</section>
+
+<section class="index-section">
+  <h2 class="section-heading">Все категории</h2>
+  {% if all_categories %}
+  <div class="rail-tag-cloud">
+    {% for cat in all_categories %}
+    <a class="cat-pill" href="{{ root_prefix }}category/{{ cat.slug }}.html">
+      {{ cat.name }} ({{ cat.pages | length }})
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="index-note">Категории появятся автоматически по мере наполнения статей.</p>
+  {% endif %}
+</section>
+
+{% if missing_links %}
+<section class="index-section">
+  <h2 class="section-heading">Требуемые статьи (красные ссылки)</h2>
+  <p class="index-note">На эти темы уже стоят вики-ссылки в существующих статьях, но сами страницы ещё не созданы.</p>
+  <div class="table-wrap">
+    <table class="wikitable">
+      <thead>
+        <tr>
+          <th>Запланированный slug / заголовок</th>
+          <th>Где упоминается</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for target, refs in missing_links.items() %}
+        <tr>
+          <td><span class="redlink">{{ target }}</span></td>
+          <td>
+            {% for r in refs %}
+              <a class="wikilink" href="{{ root_prefix }}wiki/{{ r.slug }}.html" data-preview-slug="{{ r.slug }}">{{ r.title }}</a>{% if not loop.last %}, {% endif %}
+            {% endfor %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+{% endblock %}
