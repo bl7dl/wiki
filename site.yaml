@@ -152,6 +152,8 @@ nav:
   - label: "История и архив"
     section: history
     items:
+      - slug: rannyaya-istoriya-7dl
+        text: "Ранняя история 7ДЛ"
       - slug: poslednyaya-kaplya
         text: "Последняя капля"
       - slug: kratkaya-istoriya-piva
@@ -294,6 +296,8 @@ navboxes:
     groups:
       - label: "Эволюция проекта"
         items:
+          - slug: rannyaya-istoriya-7dl
+            text: "Ранняя история 7ДЛ"
           - slug: khronologiya-vykhoda-rutov
             text: "Хронология выхода рутов"
           - slug: izmeneniya-syuzheta-i-starye-arty

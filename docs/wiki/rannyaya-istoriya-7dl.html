@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ранняя история 7ДЛ — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Хроника становления модификации «7 Дней Лета» в 2014–2017 годах: от первых черновиков на Фикбуке и первого форума до выхода в Steam Workshop, порта на Android, завершения первых рутов, беты нового меню и первого авторского трека.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 6</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мультиверс</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дорога</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Юля</span>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Разбор концовки «Искорка»</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="rannyaya-istoriya-7dl" data-page-spoiler="base">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-history">История мода и архив</a>
+      <span class="crumb-sep">/</span>
+      <span>Ранняя история 7ДЛ</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/istoriya-moda-i-arkhiv.html">История мода и архив</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Ранняя история 7ДЛ</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">История мода</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-base" title="Общие сведения, пролог и базовая завязка без спойлеров финалов и тайн мира.">
+        🟢 Общий слой
+      </span>
+      <span class="meta-pill time-pill">~6 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Ранняя история 7 дней лета, История 7ДЛ (2014–2017)</span>
+    </div>
+  </header>
+
+
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Ранняя история 7ДЛ</div>
+        <div class="pi-subtitle">2014–2017 гг.</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Первое лого</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Первый арт</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/history/rannyaya-istoriya-7dl/acm-logo.png" alt="Ранняя история 7ДЛ — Первое лого" loading="lazy">
+          <figcaption class="pi-caption">Первоначальное лого модификации «7 Дней Лета» (август — ноябрь 2014)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/history/rannyaya-istoriya-7dl/d2-lena.png" alt="Ранняя история 7ДЛ — Первый арт" loading="lazy">
+          <figcaption class="pi-caption">Первый арт, заказанный для мода у Макса Смолева (26 августа 2014)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Период</div>
+          <div class="pi-data-value">Июль 2014 — сентябрь 2017</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Первые площадки</div>
+          <div class="pi-data-value">Фикбук, БЛ-вики, bl7dl.gip-gip.ru (2x2forum), 7dneyleta.ru, Steam Workshop, ВК</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Первый завершённый рут</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «lena-7dl» ещё не создана">Лена-7дл</span> (22 ноября 2014)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Первый художник</div>
+          <div class="pi-data-value">Макс Смолев</div>
+        </div>
+      </section>
+    </aside>
+
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#istoki-proekta-iyul-avgust-2014">Истоки проекта (июль — август 2014)</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#kak-menyalos-opisanie-chto-takoe-7dl">Как менялось описание «Что такое 7ДЛ?»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#rannyaya-kontseptsiya-krugov-i-rutov">Ранняя концепция кругов и рутов</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#khronologiya-2014-2017-godov">Хронология 2014–2017 годов</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#2014-pervye-arty-pervyy-forum-i-zavershenie-leny-7dl">2014: первые арты, первый форум и завершение Лены-7дл</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#2015-steam-workshop-android-pervye-zavershyonnye-ruty-i-novyy-forum">2015: Steam Workshop, Android, первые завершённые руты и новый форум</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#2016-2017-gruppa-vk-miku-7dl-novoe-menyu-i-pervyy-avtorskiy-trek">2016–2017: группа ВК, Мику-7дл, новое меню и первый авторский трек</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#galereya-rannikh-illyustratsiy-2014">Галерея ранних иллюстраций (2014)</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Ранняя история 7ДЛ</strong> охватывает первые три года существования модификации «7 Дней Лета» — от первых фанфиков июля 2014 года до осени 2017 года. За это время небольшой личный проект, который изначально планировалось закончить к концу 2014 года, вырос в крупную модификацию со своим форумом, системой кругов, первыми завершёнными рутами, релизом в Steam Workshop, портом на Android и собственным саундтреком. Последующие события и раскол начала 2019 года подробно освещены в материалах <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">«Краткая история 7дл»</a> и <a class="wikilink" href="../wiki/poslednyaya-kaplya.html" data-preview-slug="poslednyaya-kaplya">«Последняя капля»</a>.</p>
+<h2 id="istoki-proekta-iyul-avgust-2014">Истоки проекта (июль — август 2014)<a class="heading-anchor" href="#istoki-proekta-iyul-avgust-2014" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>28 июля 2014</strong> — публикация <a class="external-link" href="https://ficbook.net/authors/262837/profile/works?filter_fandom_id=29875&amp;p=2" target="_blank" rel="noopener noreferrer">первой работы по «Бесконечному лету» на Фикбуке</a>. Уже тогда прорабатывались сюжеты, которые позже легли в основу концовок разных рутов модификации: «Самое волшебное время», «На том же самом месте», «Чёртов процессор» и другие.</li><li><strong>1 августа 2014</strong> — на Фикбуке вышел <a class="external-link" href="https://ficbook.net/readfic/2235205" target="_blank" rel="noopener noreferrer">фанфик «7 дней лета»</a>. Автор ставил целью полностью расписать сценарий от пролога до эпилога; в течение месяца вышли четыре дня, описывающих начало рута Алисы.</li><li><strong>12 августа 2014</strong> — у мода «7 дней лета» появилась <a class="external-link" href="http://ru.everlasting-summer.wikia.com/wiki/7_%D0%94%D0%BD%D0%B5%D0%B9_%D0%9B%D0%B5%D1%82%D0%B0?oldid=3781" target="_blank" rel="noopener noreferrer">своя страница на БЛ-вики</a>. На тот момент модификация включала одну версию пролога и неполные два дня основного рута, а единственной концовкой была «Глубина…».</li></ul>
+<p>Изначально проект не задумывался таким масштабным: автор рассчитывал завершить его написание до конца 2014 года.</p>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/history/rannyaya-istoriya-7dl/acm-logo.png" alt="Первоначальный логотип «7 дней лета», использовавшийся до обновления в ноябре 2014 года." loading="lazy"><figcaption>Первоначальный логотип «7 дней лета», использовавшийся до обновления в ноябре 2014 года.</figcaption></figure>
+<h2 id="kak-menyalos-opisanie-chto-takoe-7dl">Как менялось описание «Что такое 7ДЛ?»<a class="heading-anchor" href="#kak-menyalos-opisanie-chto-takoe-7dl" aria-label="Ссылка на раздел">¶</a></h2>
+<p>По мере роста проекта менялось и то, как автор формулировал саму суть модификации — от личной переделки оригинала и черновиков беты 2009 года до самостоятельного альтернативного сценария с новыми иллюстрациями и музыкой:</p>
+<ol><li>«7 Дней Лета — мод, берущий начало в сюжете оригинального БЛ, однако, переделанный в соответствии с моими хотелками».</li><li>«7 ДЛ — мод, опирающийся на сценарий беты 2009 и мод ABCB — однако, переделанный в соответствии с моими хотелками».</li><li>«7 Дней Лета (7ДЛ) — сценарий, опирающийся на оригинальную нетленку АБЦБ, переписанный в соответствии с хотелками автора».</li><li>«7дл (7 дней лета) — это переписанный сценарий, во многом основанный на работе старого сценариста (ABCB). Основная задача мода — это вернуть читателя в лагерь ещё раз, только сделать в этот раз всё чуточку иначе».</li><li>«7 дней лета (7ДЛ) — альтернативный сценарий, во многом основанный на работе старого сценариста (ABCB). Основная задача мода — подарить автору ещё недельку в «Совёнке»».</li><li>«7 дней лета (7ДЛ) — пользовательский сценарий, основанный на концепте старого сценариста ABCB».</li><li>«„7 дней лета (7дл)“ — модификация для „Бесконечного лета“, представляющая собой альтернативный взгляд как на историю, так и на вселенную оригинальной игры. Включает в себя новый оригинальный сценарий, множество новых иллюстраций, а также почти полностью переосмысленное музыкальное сопровождение».</li></ol>
+<h2 id="rannyaya-kontseptsiya-krugov-i-rutov">Ранняя концепция кругов и рутов<a class="heading-anchor" href="#rannyaya-kontseptsiya-krugov-i-rutov" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Примерно к осени 2014 года сложилась концепция разделения повествования на два круга:</p>
+<ul><li><strong>«Малый» круг</strong> включал руты с суффиксом <strong>7дл</strong>;</li><li><strong>«Большой» круг</strong> помимо них охватывал и <strong>классик</strong>-руты, которые изначально планировалось по возможности написать в духе оригинальной новеллы.</li></ul>
+<p>Параллельно в планах появились «специальные» ветки — <strong>«диджей»</strong> для Алисы и Мику и <strong>«френдзона»</strong> для Лены — а также три варианта рута одиночки под разные типы отыгрыша: <em>дружба</em>, <em>трио</em> и <em>поиск ответов</em>.</p>
+<h2 id="khronologiya-2014-2017-godov">Хронология 2014–2017 годов<a class="heading-anchor" href="#khronologiya-2014-2017-godov" aria-label="Ссылка на раздел">¶</a></h2>
+<h3 id="2014-pervye-arty-pervyy-forum-i-zavershenie-leny-7dl">2014: первые арты, первый форум и завершение Лены-7дл<a class="heading-anchor" href="#2014-pervye-arty-pervyy-forum-i-zavershenie-leny-7dl" aria-label="Ссылка на раздел">¶</a></h3>
+<ul><li><strong>26 августа 2014</strong> — завершён первый арт, заказанный для мода у Макса Смолева (сцена с Леной).</li><li><strong>31 августа 2014</strong> — начата работа над первым полноценным рутом: <span class="redlink" title="Статья «alisa-7dl» ещё не создана">Алисой-7дл</span> (4-й день).</li><li><strong>2 сентября 2014</strong> — готов первый арт с Алисой.</li><li><strong>7 сентября 2014</strong> — создан официальный форум проекта (<code>bl7dl.gip-gip.ru</code>, известный также по адресу <code>bl7dl.2x2forum.ru</code>). В течение следующих полутора лет именно там шли основные обсуждения и сбор отзывов по моду; позже форум был заморожен, а регистрация закрыта. В этот же день начата работа над 4-м днём <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span>.</li><li><strong>13 сентября 2014</strong> — начата работа над 4-м днём Мику-классик, а также написан пролог для <span class="redlink" title="Статья «gerk» ещё не создана">Герка</span>.</li><li><strong>29 сентября 2014</strong> — написан 4-й день <span class="redlink" title="Статья «slavya-7dl» ещё не создана">Слави-7дл</span>.</li><li><strong>12 октября 2014</strong> — написан 4-й день <span class="redlink" title="Статья «lena-7dl» ещё не создана">Лены-7дл</span>.</li><li><strong>5 ноября 2014</strong> — завершены первый арт с Мику и обновлённый вариант иллюстрации Алисы-диджея.</li><li><strong>22 ноября 2014</strong> — полностью завершён первый рут мода, <span class="redlink" title="Статья «lena-7dl» ещё не создана">Лена-7дл</span> (с двумя концовками). Тогда же добавлен пролог <span class="redlink" title="Статья «loki» ещё не создана">Локи</span> и представлено новое лого модификации, сохранившееся на долгие годы.</li><li><strong>21 декабря 2014</strong> — написан 4-й день <span class="redlink" title="Статья «lena-frendzona» ещё не создана">Лены-Френдзоны</span>.</li></ul>
+<h3 id="2015-steam-workshop-android-pervye-zavershyonnye-ruty-i-novyy-forum">2015: Steam Workshop, Android, первые завершённые руты и новый форум<a class="heading-anchor" href="#2015-steam-workshop-android-pervye-zavershyonnye-ruty-i-novyy-forum" aria-label="Ссылка на раздел">¶</a></h3>
+<ul><li><strong>2 февраля 2015</strong> — написан 4-й день <span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span>.</li><li><strong>3 марта 2015</strong> — рут <span class="redlink" title="Статья «miku-dj» ещё не создана">Мику-Диджей</span> полностью завершён.</li><li><strong>6 марта 2015</strong> — вышла «КОШОЧКА», первое и единственное обновление от Кошкотим.</li><li><strong>8 мая 2015</strong> — вышел 5-й день <span class="redlink" title="Статья «alisa-7dl» ещё не создана">Алисы-7дл</span>.</li><li><strong>11 мая 2015</strong> — модификация «7 дней лета» вышла в Steam Workshop; одновременно в планах появился рут <span class="redlink" title="Статья «ulyana-7dl» ещё не создана">Ульяны</span>.</li><li><strong>14 мая 2015</strong> — релиз меню выбора отыгрыша.</li><li><strong>26 мая 2015</strong> — завершён рут <span class="redlink" title="Статья «alisa-7dl» ещё не создана">Алисы-7дл</span>.</li><li><strong>1 июня 2015</strong> — переписан пролог <span class="redlink" title="Статья «drishch» ещё не создана">Дрища</span>.</li><li><strong>5 июля 2015</strong> — мод впервые портирован на Android.</li><li><strong>27 июля 2015</strong> <em>(точная дата в заметках не зафиксирована)</em> — релиз новой карты лагеря.</li><li><strong>7 августа 2015</strong> — добавлен альтернативный первый день.</li><li><strong>26 августа 2015</strong> — написан 4-й день рута <span class="redlink" title="Статья «semen-odinochka» ещё не создана">одиночки</span>.</li><li><strong>29 августа 2015</strong> — написан 4-й день <span class="redlink" title="Статья «slavya-klassik» ещё не создана">Слави-Классик</span> и обновлён карточный турнир.</li><li><strong>18 октября 2015</strong> — завершён рут <span class="redlink" title="Статья «slavya-klassik» ещё не создана">Слави-Классик</span>.</li><li><strong>20 октября 2015</strong> — открыт новый форум проекта по адресу <code>7dl.boltun.su/</code>, который вскоре сменил домен на <code>7dneyleta.ru</code>.</li></ul>
+<h3 id="2016-2017-gruppa-vk-miku-7dl-novoe-menyu-i-pervyy-avtorskiy-trek">2016–2017: группа ВК, Мику-7дл, новое меню и первый авторский трек<a class="heading-anchor" href="#2016-2017-gruppa-vk-miku-7dl-novoe-menyu-i-pervyy-avtorskiy-trek" aria-label="Ссылка на раздел">¶</a></h3>
+<ul><li><strong>6 января 2016</strong> — вышел 5-й день рута <span class="redlink" title="Статья «semen-odinochka» ещё не создана">одиночки</span>.</li><li><strong>11 марта 2016</strong> — начат выход рута <span class="redlink" title="Статья «olga-7dl» ещё не создана">Ольги</span>.</li><li><strong>15 июля 2016</strong> — переписан 4-й день <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span>.</li><li><strong>12 сентября 2016</strong> — создана фан-группа 7ДЛ во ВКонтакте.</li><li><strong>28 декабря 2016</strong> — завершён рут <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span>.</li><li><strong>7 августа 2017</strong> — релиз первой бета-версии нового меню.</li><li><strong>5 сентября 2017</strong> — для 7ДЛ написан первый авторский музыкальный трек.</li></ul>
+<div class="wiki-callout callout-info"><div class="wiki-callout-title">Недатированная веха</div><div class="wiki-callout-body"><p>В ранних архивных записях отдельно упомянуто появление спрайта <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a>, однако точная дата этого события не сохранилась.</p></div></div>
+<h2 id="galereya-rannikh-illyustratsiy-2014">Галерея ранних иллюстраций (2014)<a class="heading-anchor" href="#galereya-rannikh-illyustratsiy-2014" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/history/rannyaya-istoriya-7dl/d2-lena.png" alt="Первый арт, заказанный у Макса Смолева для мода (завершён 26 августа 2014)" loading="lazy"><figcaption>Первый арт, заказанный у Макса Смолева для мода (завершён 26 августа 2014)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/history/rannyaya-istoriya-7dl/alice-dj.jpg" alt="Первый арт с Алисой (2 сентября 2014)" loading="lazy"><figcaption>Первый арт с Алисой (2 сентября 2014)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/history/rannyaya-istoriya-7dl/alice-dj80.jpg" alt="Ретро-версия арта с Алисой-диджеем (ноябрь 2014)" loading="lazy"><figcaption>Ретро-версия арта с Алисой-диджеем (ноябрь 2014)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/history/rannyaya-istoriya-7dl/d4-mi-dj-lib.jpg" alt="Первый арт с Мику (5 ноября 2014)" loading="lazy"><figcaption>Первый арт с Мику (5 ноября 2014)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a> — разбор эволюции сюжета и рутов вплоть до начала 2019 года.</li><li><a class="wikilink" href="../wiki/poslednyaya-kaplya.html" data-preview-slug="poslednyaya-kaplya">Последняя капля</a> — хроника команды разработки, конфликта января 2019 года и выделения «Lost Alpha».</li><li><a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a> — статья о персонаже, чей спрайт упомянут среди ранних материалов без точной даты.</li><li><span class="redlink" title="Статья «khronologiya-vykhoda-rutov» ещё не создана">Хронология выхода рутов и обновлений</span> — сводная летопись обновлений модификации.</li></ul>
+    </div>
+
+  </div>
+
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">История мода и архив 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Эволюция проекта</div>
+          <div class="navbox-group-items">
+                <strong class="navbox-self">Ранняя история 7ДЛ</strong>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Хронология выхода рутов» ещё не создана">Хронология выхода рутов</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Изменения сюжета и старые арты» ещё не создана">Изменения сюжета и старые арты</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Архив: Старая дорога и Септим» ещё не создана">Архив: Старая дорога и Септим</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Авторские материалы и архив</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/poslednyaya-kaplya.html" data-preview-slug="poslednyaya-kaplya">Последняя капля</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kratkaya-istoriya-piva.html" data-preview-slug="kratkaya-istoriya-piva">Краткая история 7дл</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/istoriya-moda-i-arkhiv.html">История мода и архив</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#istoki-proekta-iyul-avgust-2014" data-toc-target="istoki-proekta-iyul-avgust-2014">Истоки проекта (июль — август 2014)</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#kak-menyalos-opisanie-chto-takoe-7dl" data-toc-target="kak-menyalos-opisanie-chto-takoe-7dl">Как менялось описание «Что такое 7ДЛ?»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#rannyaya-kontseptsiya-krugov-i-rutov" data-toc-target="rannyaya-kontseptsiya-krugov-i-rutov">Ранняя концепция кругов и рутов</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#khronologiya-2014-2017-godov" data-toc-target="khronologiya-2014-2017-godov">Хронология 2014–2017 годов</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#2014-pervye-arty-pervyy-forum-i-zavershenie-leny-7dl" data-toc-target="2014-pervye-arty-pervyy-forum-i-zavershenie-leny-7dl">2014: первые арты, первый форум и завершение Лены-7дл</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#2015-steam-workshop-android-pervye-zavershyonnye-ruty-i-novyy-forum" data-toc-target="2015-steam-workshop-android-pervye-zavershyonnye-ruty-i-novyy-forum">2015: Steam Workshop, Android, первые завершённые руты и новый форум</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#2016-2017-gruppa-vk-miku-7dl-novoe-menyu-i-pervyy-avtorskiy-trek" data-toc-target="2016-2017-gruppa-vk-miku-7dl-novoe-menyu-i-pervyy-avtorskiy-trek">2016–2017: группа ВК, Мику-7дл, новое меню и первый авторский трек</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#galereya-rannikh-illyustratsiy-2014" data-toc-target="galereya-rannikh-illyustratsiy-2014">Галерея ранних иллюстраций (2014)</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">1</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/realnosti-i-materiya.html">
+              Реальности и материя <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/ustroystvo-mira.html">
+              Устройство мира <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/khronologii-i-razbory.html">
+              Хронологии и разборы <span>(1)</span>
+            </a>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (6)</a>
+        <span>•</span>
+        <span>Категорий: 9</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>
