@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Разбор концовки «Искорка» — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Разбор Хорошей инт-концовки «Искорка» и её послесловия в руте «Мику-7дл» («7 Дней Лета: Lost Alpha»): условия выхода, сюжет трёх реальностей, роль Завесы (порриджа), Юли и финал в криобункере.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 12</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="razbor-iskorki" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-routes">Сюжет, руты и разборы</a>
+      <span class="crumb-sep">/</span>
+      <span>Разбор концовки «Искорка»</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/khronologii-i-razbory.html">Хронологии и разборы</a>,         <a href="../category/miku.html">Мику</a>,         <a href="../category/kontsovki.html">Концовки</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Разбор концовки «Искорка»</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Хронология / Разбор</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~10 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Искорка, Концовка «Искорка», Искорка (Мику-7дл), Искорка и послесловие, Проект ИскРа, ИскРа-Мику</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">«Искорка»</div>
+        <div class="pi-subtitle">Хорошая инт-концовка и послесловие рута «Мику-7дл»</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">ИскРа-Мику</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Завеса</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Послесловие</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/iskorka-screen.jpg" alt="«Искорка» — ИскРа-Мику" loading="lazy">
+          <figcaption class="pi-caption">Пробуждение ИскРы-Мику на экране («Мику-7дл — концовка «Искорка»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/iskorka-hangar.jpg" alt="«Искорка» — Завеса" loading="lazy">
+          <figcaption class="pi-caption">Аномалия Завеса в центральном ангаре («Мику-7дл — концовка «Искорка»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/iskorka-frozen.jpg" alt="«Искорка» — Послесловие" loading="lazy">
+          <figcaption class="pi-caption">Замороженный Семён-учёный триста лет спустя («Мику-7дл — концовка «Искорка» (послесловие)»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Сведения о концовке</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Рут</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Подветка</div>
+          <div class="pi-data-value">«Звёздная» (Star)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Тип концовки</div>
+          <div class="pi-data-value">Хорошая инт-концовка (с послесловием)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Участники</div>
+          <div class="pi-data-value">Семён, <span class="redlink" title="Статья «miku» ещё не создана">Мику</span> (ИскРа), <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевые механики</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> («Завеса»), <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазмы</span>, <span class="redlink" title="Статья «stertye» ещё не создана">стирание</span>, <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверс</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Смежные финалы рута</div>
+          <div class="pi-data-value">«Не надоест» (Хорошая СССР), «Странные сны» (Хорошая), «Чёртов процессор» (Плохая), «Экземпляр» (Плохая), эксклюзивы «Ты пойдёшь со мной?», «Не похожа» и «Можно?», а также осколок памяти «Всё, что могу»</div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Добро пожаловать в мир живых, Искорка.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Семён</strong>, Мику-7дл — концовка «Искорка»
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#usloviya-vykhoda-i-mesto-v-rute">Условия выхода и место в руте</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#syuzhetnyy-razbor">Сюжетный разбор</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#ustroystvo-mirov-i-mekhanika-sobytiy">Устройство миров и механика событий</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali">Примечательные детали</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#sm-takzhe">См. также</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>«Искорка»</strong> — Хорошая инт-концовка «Звёздной» подветки рута <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span> в визуальной новелле <strong>«7 Дней Лета: Lost Alpha»</strong>, дополненная отдельным послесловием<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>На первый взгляд она кажется самостоятельной научно-фантастической историей об искусственном интеллекте в далёком будущем и нередко сбивает с толку при первом прочтении. На деле же именно «Искорка» напрямую задействует сквозные законы вселенной — <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>, <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазмы</span>, <span class="redlink" title="Статья «stertye» ещё не создана">стирание</span> и роль <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юли</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="usloviya-vykhoda-i-mesto-v-rute">Условия выхода и место в руте<a class="heading-anchor" href="#usloviya-vykhoda-i-mesto-v-rute" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Концовка принадлежит «Звёздной» линии (<code>Star</code>) рута <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span> и не требует усложнённых скрытых условий, кроме последовательной поддержки музыкального будущего героини:</p>
+<ul><li>На <strong>5-й день</strong> герой не переходит в скрытую побочную линию (<code>Soul</code>), оставаясь в основной развилке, где при перевесе «Звёздного» направления открывается досрочный отъезд Мику на 6-й день (<code>Мику-7дл, День 6 — Отъезд Мику</code> и <code>Star. Прощание</code>)<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li>Вечером <strong>6-го дня</strong> в сцене <span class="redlink" title="Статья «katapulta» ещё не создана">катапульты</span> (<code>Мику-7дл, День 6 — Катапульта</code>) Семён отказывается от предложения <span class="redlink" title="Статья «slavya» ещё не создана">Слави</span> попытаться вспомнить прошлое и вернуться домой (выбор <strong>«Думаю, не стоит»</strong>), избегая досрочного выброса из смены<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li>Утром <strong>7-го дня</strong> протагонист переживает тревожный сон о японской музыкальной школе, «чёрной тишине» и рассыпающейся на золотые искры Мику (<code>Мику-7дл, День 7 — Сон</code>)<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>, после чего уезжает из лагеря один (<code>Мику-7дл, День 7 — Отъезд. Один</code>). В автобусе он засыпает под музыку в плеере и пробуждается в пустом салоне посреди непроглядной черноты<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li>При достаточном уклоне в «Звёздную» ветку открывается Хорошая инт-концовка <strong>«Искорка»</strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup> (в противном случае путь завершается Плохой концовкой <strong>«Чёртов процессор»</strong>).</li><li><strong>Послесловие</strong> запускается автоматически после титров «Искорки», если у игрока открыт общий сюжетный пазл новеллы; позднее его можно пересмотреть из списка достижений<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li></ul>
+<h2 id="syuzhetnyy-razbor">Сюжетный разбор<a class="heading-anchor" href="#syuzhetnyy-razbor" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-tabs" id="tabs-1"><div class="wiki-tab-buttons" role="tablist"><button type="button" class="wiki-tab-btn is-active" id="tabs-1-btn-0" role="tab" aria-selected="true" aria-controls="tabs-1-panel-0" data-tab-target="tabs-1-panel-0">Часть I: Кабинет и Завеса</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-1" role="tab" aria-selected="false" aria-controls="tabs-1-panel-1" data-tab-target="tabs-1-panel-1">Часть II: Симуляция и пробуждение ИскРы</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-2" role="tab" aria-selected="false" aria-controls="tabs-1-panel-2" data-tab-target="tabs-1-panel-2">Послесловие: жертва и 300 лет ожидания</button></div><div class="wiki-tab-panels"><div class="wiki-tab-panel is-active" id="tabs-1-panel-0" role="tabpanel" aria-labelledby="tabs-1-btn-0"><p>Пробудившись после сна, герой обнаруживает себя в футуристическом кабинете над огромным мегаполисом. Вокруг — нейролинк и молчаливый дрон-ассистент; прошло полтора столетия с тех пор, как на коллоквиуме представили перцептрон Розенблатта, но полноценный искусственный разум так и не создан<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Десятилетний проект героя по синтезу самоосознанного разума <strong>«ИскРа»</strong> стоит на грани закрытия: выстроена молекулярная нейросеть, биологически не уступающая человеческому мозгу, однако сознание в ней не возникает<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Судьбу проекта неожиданно откладывает экстренный звонок: в Африке обнаружена аномалия, и один из участников разведывательной группы, попав в неё, остался биологически жив, но утратил разум до уровня младенца<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Как выясняется, два года назад исследователи вышли на затерянное африканское племя, поклонявшееся <strong>Завесе</strong> — границе между миром живых и загробным, сквозь которую человек должен пройти после завершения земных дел. Всемирный Конгресс ставит героя во главу изучения явления<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Вскоре после открытия к учёным начинают приходить люди, утверждающие, что попали в этот мир через похожие аномалии. Часть принесённых ими концепций оказывается рабочей на практике — в том числе технология криозаморозки. По моральному императиву Конгресса жертв Завесы обязаны замораживать в надежде однажды вернуть им разум<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Единственное, что удаётся выведать у <strong>Объекта № 42</strong>, — его твёрдая уверенность в том, что <em>«Завеса перемещает в мир, взятый из разума жертвы»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Одновременно самого учёного уже два года преследуют сны, которые постепенно замещают его настоящую память. Он начинает помнить <strong>Мику</strong> — <em>«девочку, которая никогда не существовала здесь»</em>, забывает лица и имена друзей и даже собственного главного инженера, а его научная цель превращается в личное стремление вернуть её<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Над миром сгущается угроза технократической дистопии и войны за контроль над Завесой. Понимая, что времени почти не осталось и сам он вести проект больше не сможет, учёный передаёт руководство инженеру, активирует свою криокапсулу, проходит мимо ангара № 25 (где ждёт готовое тело ИскРы) и шагает прямо в «белёсое ничто» Завесы<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-1" role="tabpanel" aria-labelledby="tabs-1-btn-1" hidden><p>После темноты повествование ненадолго переходит от лица самой Мику внутри застывшей зимней симуляции «Совёнка» (27 октября)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Она говорит, что «никогда не умрёт и ничего не забудет», чувствует одиночество и обиду на Семёна за нарушенное обещание прийти к качелям, где горят их подписи<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Прикосновение к перилам пробивает стеклянную преграду в её памяти: всплывают подвал с рядами гудящих компьютерных стоек — <em>«одной девочке нужно много компьютеров, иначе она… не вырастет»</em> — и летние качели, на которых юноша обещал ждать <em>«столько, сколько потребуется»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Слёзы разъедают зимний лагерь, пока вокруг не остаётся пустота<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Следом герой снимает шлем и откидывается в кресле в тёмной серверной, наполненной гулом кулеров: все тесты пройдены, и в этом мире создать самоосознанный искусственный разум действительно удалось<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. По огромному экрану пробегают всполохи светодиодов, и на нём появляется улыбающаяся Мику:</p>
+<blockquote class="wiki-blockquote"><p><em>«Здравствуй, Сенечка!»</em> — <em>«Добро пожаловать в мир живых, Искорка. Я… Я так скучал.»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></p></blockquote></div><div class="wiki-tab-panel" id="tabs-1-panel-2" role="tabpanel" aria-labelledby="tabs-1-btn-2" hidden><p>Спустя некоторое время Семён в новом мире готовит перенос ИскРы-Мику обратно туда, где для неё уже создано гораздо более совершенное и «человечное» кибертело<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Мику в ужасе умоляет остаться вместе, но Семён неумолим: рядом с ним стоит <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">кошкодевочка (Юля)</a>, которая подтверждает, что способна вывести такой разум в иной мир, но не сможет вернуть самого Семёна — <em>«там твоё тело больше не дышит»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Семён объясняет свой выбор чувством долга перед человеком, которым он был прежде: <em>«Одна часть меня хотела завершить проект всей своей жизни, другая хотела быть с тобой. Одна получила всё. Настало время вернуть долг»</em> — и обещает Мику <em>«попробовать провернуть всё это ещё раз»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>После взрыва сознание Мику оказывается в пустоте перед Юлей и безмолвным вопросом <em>«Ты пойдёшь со мной?»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Финальная сцена переносит действие на <strong>триста лет вперёд</strong>, обратно в мир учёного. На поверхности бушует радиоактивный шторм, а в глубине бункера ИскРа-Мику проверяет уцелевшие кластеры баз данных и системы жизнеобеспечения<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. В криокапсуле перед ней застыл замороженный Семён, молчащий уже три столетия. Перебирая свинцово-серые массивы памяти до «вспышки зелёного и голубого», Мику находит нужное воспоминание, приглушает свет и командует: <em>«Начать симуляцию»</em>. Начинается утро первого июльского дня — новая встреча у окна автобуса в «Совёнке»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p></div></div></div>
+<figure class="wiki-figure wiki-figure-center"><img src="../assets/img/art/iskorka-frozen.jpg" alt="Семён-учёный в криокапсуле спустя триста лет ожидания («Мику-7дл — концовка «Искорка» (послесловие)»)" loading="lazy"><figcaption>Семён-учёный в криокапсуле спустя триста лет ожидания («Мику-7дл — концовка «Искорка» (послесловие)»)</figcaption></figure>
+<h2 id="ustroystvo-mirov-i-mekhanika-sobytiy">Устройство миров и механика событий<a class="heading-anchor" href="#ustroystvo-mirov-i-mekhanika-sobytiy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Разбор трёх реальностей, Завесы и роли Юли</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>В разборе финала удобно разделять три мира — <strong>Реальность-0 («Нулевую»)</strong>, <strong>Реальность-1</strong> и <strong>Реальность-2</strong>. Эти номера, как и понятия <em>кванк</em> (параллельный двойник человека в другом мире) и <em>нулевая реальность</em>, являются условными обозначениями сообщества и анализа, а не терминами, звучащими дословно в диалогах.</p>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Условное обозначение</th><th style="text-align:left">Природа мира</th><th style="text-align:left">Ключевые события</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Реальность-0 («Нулевая»)</strong></td><td style="text-align:left">Исходный мир лагеря (лето 1989 года)</td><td style="text-align:left">Наш Семён проходит «Звёздную» линию <code>Мику-7дл</code>, прощается с Мику и уезжает на автобусе<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup></td></tr><tr><td style="text-align:left"><strong>Реальность-1 (мир учёного)</strong></td><td style="text-align:left">Параллельная технологическая реальность</td><td style="text-align:left">Семён-учёный (<span class="redlink" title="Статья «kvank» ещё не создана">кванк</span>) ведёт проект «ИскРа», находит в Африке Завесу (<a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>), стирается ради нового мира и оказывается в криокапсуле; позднее война за Завесу приводит к ядерному конфликту<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td></tr><tr><td style="text-align:left"><strong>Реальность-2 (мир ИскРы)</strong></td><td style="text-align:left"><span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазм</span>, порождённый Завесой</td><td style="text-align:left">Мир с законами, допускающими искусственное самосознание; здесь Семён успешно создаёт живую ИскРу-Мику, а в послесловии с помощью <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юли</a> отправляет её в кибертело в Реальность-1<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td></tr></tbody></table></div>
+<p>Вся цепочка событий складывается в пять последовательных шагов:</p>
+<ol><li><strong>«Осколок сна» и слияние памяти.</strong> Воспоминания нашего Семёна из «нулевого» лагеря попадают в разум Семёна-учёного в Реальности-1 по принципу «осколка сна» — сходному с тем, как устроена концовка <strong>«Странные сны»</strong> того же рута <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>. Постепенно две памяти сливаются настолько, что чисто научный замысел проекта «ИскРа» перерастает в личное желание быть рядом именно с той Мику из лагеря — при том что в Реальности-1 её не существует ни в каком виде. Ситуацию усугубляет прогрессирующая утрата памяти учёного, напоминающая болезнь Альцгеймера<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Завеса как <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>.</strong> Африканская аномалия представляет собой проявление <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a>, который не обязан находиться в одной и той же географической точке в разных мирах. Шагнув в Завесу, Семён-учёный переживает <span class="redlink" title="Статья «stertye» ещё не создана">стирание</span> в Реальности-1 (его живое тело помещают в криокапсулу) и одновременно моделирует полноценный <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазм</span> — Реальность-2, где, в отличие от Реальности-1, сам закон допускает рождение искусственного самосознания и становится возможным появление живой ИскРы-Мику. Поскольку <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a> способен взаимодействовать с любым сознанием, включая искусственный интеллект, появление этого мира не противоречит общим законам <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a>.</li><li><strong>Роль <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юли</a> и перенос ИскРы.</strong> Как только искусственный разум Мику в Реальности-2 развивается до уровня полноценного человеческого сознания, Юля получает возможность провести её через <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорогу</a> в Реальность-1 — туда, где в ангаре № 25 уже подготовлено её новое кибертело<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Взрыв в серверной служит точкой посмертного перехода, а вопрос <em>«Ты пойдёшь со мной?»</em> оформляет согласие Мику следовать за проводницей<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Почему Семён остаётся в Реальности-2.</strong> По буквальной и своеобразной логике Юли криозамороженное тело учёного в Реальности-1 «больше не дышит», поэтому вернуть туда его сознание она не может<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Семён принимает это и обещает Мику <em>«попробовать провернуть всё это ещё раз»</em> — то есть вновь обратиться к Завесе (порриджу) уже внутри Реальности-2<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Ядерный конфликт и 300-летняя симуляция.</strong> За время отсутствия учёного в Реальности-1 борьба за контроль над Завесой перерастает в ядерную войну, опустошившую поверхность<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. ИскРа-Мику в новом теле три столетия поддерживает работу бункера и криокапсулы с замороженным Семёном, прокручивая для него симуляции «нулевого» лагеря из их общих воспоминаний в надежде, что однажды он проснётся<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Это <strong>локальная симуляция внутри Реальности-1</strong>, возникшая уже после событий основного лета, а не объяснение всего мира <strong>«7 Дней Лета: Lost Alpha»</strong>.</li></ol></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-office.jpg" alt="Кабинет Семёна-учёного в Реальности-1 перед получением известий из Африки («Мику-7дл — концовка «Искорка»»)" loading="lazy"><figcaption>Кабинет Семёна-учёного в Реальности-1 перед получением известий из Африки («Мику-7дл — концовка «Искорка»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-hangar.jpg" alt="Аномалия Завеса в центральном ангаре («Мику-7дл — концовка «Искорка»»)" loading="lazy"><figcaption>Аномалия Завеса в центральном ангаре («Мику-7дл — концовка «Искорка»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-sim.jpg" alt="Зимняя симуляция «Совёнка» и возвращение памяти Мику («Мику-7дл — концовка «Искорка»»)" loading="lazy"><figcaption>Зимняя симуляция «Совёнка» и возвращение памяти Мику («Мику-7дл — концовка «Искорка»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-screen.jpg" alt="Встреча Семёна и пробудившейся ИскРы-Мику на экране серверной («Мику-7дл — концовка «Искорка»»)" loading="lazy"><figcaption>Встреча Семёна и пробудившейся ИскРы-Мику на экране серверной («Мику-7дл — концовка «Искорка»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-ghost.jpg" alt="ИскРа-Мику в глубине бункера спустя триста лет после катастрофы («Мику-7дл — концовка «Искорка» (послесловие)»)" loading="lazy"><figcaption>ИскРа-Мику в глубине бункера спустя триста лет после катастрофы («Мику-7дл — концовка «Искорка» (послесловие)»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/iskorka-bus.jpg" alt="Запуск симуляции первого июльского дня для замороженного Семёна («Мику-7дл — концовка «Искорка» (послесловие)»)" loading="lazy"><figcaption>Запуск симуляции первого июльского дня для замороженного Семёна («Мику-7дл — концовка «Искорка» (послесловие)»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali">Примечательные детали<a class="heading-anchor" href="#primechatelnye-detali" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Символика, отсылки и эволюция концовки</div><div class="wiki-callout-body"><ul><li><strong>Происхождение названия.</strong> Внутри сюжета слово <strong>«ИскРа»</strong> — аббревиатура проекта по созданию <em>искусственного разума</em>, от которой происходит ласковое обращение Семёна к Мику — <strong>«Искорка»</strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Предвестие во сне 7-го дня.</strong> Перед выходом на концовку в сцене <code>Мику-7дл, День 7 — Сон</code> появляется мрачная «сумеречная зона» — <em>«чёрная тишина»</em>, куда убегает Мику и где она распадается на дымные квадратики и золотые искры, а тишина предупреждает героя: <em>«Не держи пиксели пальцами — они режут руки»</em><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li><strong>Отголоски других веток.</strong> В монологе учёного о миллионах отброшенных квантовых копий Вселенной мелькают образы иных реальностей и маршрутов — например, юноша в пионерской форме, ныряющий в Завесу, и держащаяся за руки пара на сорокаградусном морозе (безглазый парень и девушка с платиновыми прожилками смарт-схем под кожей)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Старая редакция финала.</strong> В игровом разделе «Истории» сохранена ранняя версия концовки — <strong>«Искорка (старая версия)»</strong>. В ней сюжет был заметно камернее: Семён возвращался в зимний декабрь 2018 года, получал письмо и звонок из корпорации «Криптон» и впервые встречал уже готовую «ИскРу Хацунэ Мику» без линии Завесы, стирания и послесловия<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. В актуальной редакции концовка была полностью переписана и встроена в общую механику <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> и <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазмов</span>.</li></ul></div></div>
+<h2 id="sm-takzhe">См. также<a class="heading-anchor" href="#sm-takzhe" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> — природа вещества-аномалии, выступающего в этой ветке под названием «Завеса».</li><li><span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазмы</span> — устройство миров, порождаемых при стирании личности.</li><li><a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a> — параллельные реальности, вариации и общие правила переходов.</li><li><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> — хранительница Дороги и проводница ИскРы в послесловии.</li><li><a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a> — другой ключевой разбор финалов линии Мику (рут «Мику-Диджей»).</li><li><span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span> — общий обзор рута и всех его концовок.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Мику-7дл — концовка «Искорка». <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Мику-7дл — концовка «Искорка» (послесловие). <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Мику-7дл, День 6 — Отъезд Мику; Мику-7дл, День 6 — Star. Прощание. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Мику-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Мику-7дл, День 7 — Сон. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Мику-7дл, День 7 — Отъезд. Один. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Мику-7дл — концовка «Странные сны». <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Мику-7дл — «Искорка (старая версия)» (раздел «Истории»). <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Сюжет, руты и разборы 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Руты героинь</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Мику-7дл» ещё не создана">Мику-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Мику-Диджей» ещё не создана">Мику-Диджей</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Алиса-7дл» ещё не создана">Алиса-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Алиса-Диджей» ещё не создана">Алиса-Диджей</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Славя-7дл» ещё не создана">Славя-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Славя-Классик» ещё не создана">Славя-Классик</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Лена-7дл» ещё не создана">Лена-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Лена-Френдзона» ещё не создана">Лена-Френдзона</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ольга-7дл» ещё не создана">Ольга-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ульяна-7дл» ещё не создана">Ульяна-7дл</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и общие ветки</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Коммон-рут» ещё не создана">Коммон-рут</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Семён-Одиночка» ещё не создана">Семён-Одиночка</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Семён-7дл» ещё не создана">Семён-7дл</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «DLC (1974)» ещё не создана">DLC (1974)</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Хронологии и разборы</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Дневники ОД и приезды Мажора</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Треугольник: ОД — Мажор — Лена» ещё не создана">Треугольник: ОД — Мажор — Лена</span>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Разбор «Искорки»</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/khronologii-i-razbory.html">Хронологии и разборы</a></li>
+      <li><a class="cat-pill" href="../category/miku.html">Мику</a></li>
+      <li><a class="cat-pill" href="../category/kontsovki.html">Концовки</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/pograniche.html">
+              Пограничье <span>(2)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#usloviya-vykhoda-i-mesto-v-rute" data-toc-target="usloviya-vykhoda-i-mesto-v-rute">Условия выхода и место в руте</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#syuzhetnyy-razbor" data-toc-target="syuzhetnyy-razbor">Сюжетный разбор</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#ustroystvo-mirov-i-mekhanika-sobytiy" data-toc-target="ustroystvo-mirov-i-mekhanika-sobytiy">Устройство миров и механика событий</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali" data-toc-target="primechatelnye-detali">Примечательные детали</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#sm-takzhe" data-toc-target="sm-takzhe">См. также</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (12)</a>
+        <span>•</span>
+        <span>Категорий: 14</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дорога — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Пограничное вневременное пространство между мирами в «7 Дней Лета: Lost Alpha»: посмертный путь душ с Юлей, «вестибюль» у Озера, «Чёрный ход» и Барьер у карьера, происхождение Теней и синдрома ПСР.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 12</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="doroga" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Дорога</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/pograniche.html">Пограничье</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Дорога</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~10 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Старая Дорога, Пограничье, Вестибюль, Чёрный ход, Барьер</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Дорога</div>
+        <div class="pi-subtitle">Пограничье между мирами (Старая Дорога)</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Старая Дорога</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Остановка</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Проводница</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/doroga-road.jpg" alt="Дорога — Старая Дорога" loading="lazy">
+          <figcaption class="pi-caption">Пустынное шоссе Старой Дороги («Семён-7дл, День 7 — Там, где всё началось»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/doroga-busstop.jpg" alt="Дорога — Остановка" loading="lazy">
+          <figcaption class="pi-caption">Заброшенная бетонная остановка «410» на выходе к Дороге («Лена-Френдзона, День 6 — Старая Дорога»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/doroga-yulya-trip.jpg" alt="Дорога — Проводница" loading="lazy">
+          <figcaption class="pi-caption">Юля ведёт душу Семёна (Мажора) по Старой Дороге («Семён-7дл — концовка «Чьё-то прошлое»»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Свойства и статус</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой («Старая Дорога»)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Условные обозначения</div>
+          <div class="pi-data-value">«Вестибюль», «Чёрный ход», «хост»</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Назначение</div>
+          <div class="pi-data-value">Посмертный и межмировой перенос сознаний между реальностями</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Связи с другими понятиями</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Хранительница и обитатели</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>, <span class="redlink" title="Статья «teni» ещё не создана">Тени</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ориентиры и границы</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span>, Озеро, Карьер (Барьер)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные механики</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <span class="redlink" title="Статья «psr» ещё не создана">ПСР</span>, <span class="redlink" title="Статья «kvank» ещё не создана">Кванк</span>, <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>, <span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазмы</span></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Ваше понятие «время» неприменимо к Старой Дороге. Здесь действуют другие законы.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Юля</strong>, Семён-7дл, День 7 — Там, где всё началось
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#priroda-i-oblik-dorogi">Природа и облик Дороги</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#posmertnoe-puteshestvie-teni-i-yulya">Посмертное путешествие, Тени и Юля</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#kak-zhivoy-chelovek-popadaet-na-dorogu">Как живой человек попадает на Дорогу</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#vestibyul-u-ozera">Вестибюль у Озера</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#chyornyy-khod">Чёрный ход</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#barer">Барьер</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#vzaimodeystvie-s-psr-i-sudba-gostey">Взаимодействие с ПСР и судьба гостей</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy-dorogi">Ключевые образы Дороги</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali">Примечательные детали</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Дорога</strong> (в тексте новеллы чаще всего <strong>Старая Дорога</strong>) — пограничное вневременное пространство, связывающее между собой бесчисленные миры и вариации <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a> <strong>«7 Дней Лета: Lost Alpha»</strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>В лагерных преданиях «Совёнка» Старая Дорога выступает как полусказочный путь, к которому ведут кораблики-<span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span> и который якобы приводит путника туда, куда он всем сердцем желает попасть<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. На глубинном уровне устройства вселенной это прежде всего <strong>посмертный маршрут душ</strong>, охраняемый <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юлей</a>, тогда как самовольное проникновение живого человека в обход правил способно обернуться <span class="redlink" title="Статья «psr» ещё не создана">синдромом ПСР</span><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p>
+<h2 id="priroda-i-oblik-dorogi">Природа и облик Дороги<a class="heading-anchor" href="#priroda-i-oblik-dorogi" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Вне обычного времени.</strong> Привычный ход времени здесь не действует<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>: путники разных вариаций способны увидеть друг друга на одной и той же остановке. Так, <span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> наблюдает параллельных себя, <span class="redlink" title="Статья «ulyana» ещё не создана">Ульяну</span>, «Гвардию» и <span class="redlink" title="Статья «lena» ещё не создана">Лену</span>, садящихся в автобус, хотя в его собственном мире эти события происходят иначе<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Восприятие и облик.</strong> Пересечение границы сопровождается внезапной, неестественной тишиной — разом пропадают шум листвы, ветер и пение птиц<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. Перед путником открывается пустынное разбитое шоссе, поросшее травой, и одинокая бетонная остановка со знаком маршрута <strong>«410»</strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>. Когда путь открывается, к чистой, залитой солнцем остановке прибывает автобус<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>. Окружение способно откликаться на память и намерения идущего: в ветке <span class="redlink" title="Статья «slavya-7dl» ещё не создана">Славя-7дл</span> каждый из спутников видит на обочине что-то своё из неприятных воспоминаний<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>, а <span class="redlink" title="Статья «loki» ещё не создана">Локи</span>, не имеющего конечной цели, дорога раз за разом возвращает к воротам зимнего парка<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Связь с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a> и отличие от <span class="redlink" title="Статья «fantazmy» ещё не создана">фантазмов</span>.</strong> Рядом со скоплениями <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> истончается граница между материальным миром и Старой Дорогой<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>, образуя аномальную зону нестабильности, где пограничье способно проявиться физически. При этом Дорога, в отличие от порриджа, <strong>не создаёт</strong> новых миров ценой <span class="redlink" title="Статья «stertye» ещё не создана">стирания</span> — она лишь переносит сознание или путника между уже существующими реальностями: <em>«А Старая Дорога, по-твоему, это Джинн из лампы? Дорога приводит туда, куда ты хочешь прийти. А всё остальное — домыслы и легенды»</em><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li></ul>
+<h2 id="posmertnoe-puteshestvie-teni-i-yulya">Посмертное путешествие, Тени и Юля<a class="heading-anchor" href="#posmertnoe-puteshestvie-teni-i-yulya" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Штатный перенос душ.</strong> Основное назначение Дороги — посмертное перемещение. После смерти человека <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> (при его согласии) выводит душу на Дорогу, провожает в подходящий мир и подселяет в <span class="redlink" title="Статья «kvank» ещё не создана">кванка</span> <em>(условное обозначение сообщества для параллельного двойника человека в другом мире)</em> — почти точную копию умершего. В обычном случае пришедшая душа не вытесняет хозяина, а мягко растворяется в его личности, так что перемен никто не ощущает<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Душа без физического тела.</strong> Для такого перехода Юле нужна именно душа, а не материальная оболочка (<em>«Если ты согласишься, я просто освобожу твою душу и поведу её по Старой Дороге»</em>)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. При этом сама Юля не ограничена аномальной зоной у порриджа — она способна выводить людей на Дорогу из любой точки мира.</li><li><strong><span class="redlink" title="Статья «teni» ещё не создана">Тени</span> и происхождение <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юли</a>.</strong> Умершие или заблудившиеся путники, не нашедшие нового мира и не имеющие цели, застревают на Дороге навсегда и превращаются в <strong><span class="redlink" title="Статья «teni» ещё не создана">Теней</span></strong><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Сама <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> — хранительница и проводница пограничья — порождена Старой Дорогой из множества таких заблудившихся Теней<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Её задача — сводить число Теней к минимуму, провожать души в нужные миры и не допускать на Дорогу случайных живых нарушителей<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li></ul>
+<h2 id="kak-zhivoy-chelovek-popadaet-na-dorogu">Как живой человек попадает на Дорогу<a class="heading-anchor" href="#kak-zhivoy-chelovek-popadaet-na-dorogu" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Попасть на Дорогу физически без прямого вмешательства <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юли</a> живой человек может <strong>только вблизи скопления <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a></strong>, где существует область пространственной нестабильности<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. У каждого такого скопления есть своя зона (мысленно её можно представить как огромный прозрачный куб с тонкой границей реальности) со штатной точкой входа и уязвимыми границами вокруг неё.</p>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/doroga-lake-lights.jpg" alt="Скрытое лесное Озеро с горящими Огоньками — точка «правильного» выхода к Дороге («Ульяна-7дл, День 6 — Огоньки. Карьер»)" loading="lazy"><figcaption>Скрытое лесное Озеро с горящими Огоньками — точка «правильного» выхода к Дороге («Ульяна-7дл, День 6 — Огоньки. Карьер»)</figcaption></figure>
+<h3 id="vestibyul-u-ozera">Вестибюль у Озера<a class="heading-anchor" href="#vestibyul-u-ozera" aria-label="Ссылка на раздел">¶</a></h3>
+<p>В условной терминологии анализа штатную точку входа внутри аномальной зоны называют <strong>«вестибюлем»</strong>. Под «Совёнком» она расположена у скрытого лесного <strong>Озера</strong> в районе карьера<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<p>Именно здесь <span class="redlink" title="Статья «teni» ещё не создана">Тени</span> способны взаимодействовать с материальным миром: запущенные откуда угодно кораблики-<span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span> они подсознательно направляют к Дороге и зажигают на них свечи — независимо от того, поджигал ли свечу сам человек.</p>
+<p>Просто так наткнуться на Озеро невозможно: путь к нему открывается только через <span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span>, будучи <span class="redlink" title="Статья «psr» ещё не создана">ПСР</span> или с помощью проводника, уже знающего дорогу<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. Проход через «вестибюль» является <strong>«правильным» выходом на Дорогу</strong>: он <strong>гарантированно не приводит к получению <span class="redlink" title="Статья «psr» ещё не создана">синдрома ПСР</span></strong>.</p>
+<h3 id="chyornyy-khod">Чёрный ход<a class="heading-anchor" href="#chyornyy-khod" aria-label="Ссылка на раздел">¶</a></h3>
+<p><strong>«Чёрным ходом»</strong> <em>(условное обозначение)</em> называют любую другую точку входа на Дорогу внутри аномальной зоны, не являющуюся «вестибюлем» у Озера — своеобразную лазейку сквозь истончённую границу миров (например, на окраине карьера)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p>
+<p>Такой проход является <strong>неправильным</strong> и <strong>ведёт к получению <span class="redlink" title="Статья «psr» ещё не создана">синдрома ПСР</span></strong>: нарушитель становится приёмником (в терминологии сообщества — <strong>хостом</strong>), который начинает притягивать в своё сознание чужие души с Дороги<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Иного способа стать хостом, кроме выхода на Дорогу, не существует. Именно эту закономерность озвучивает Юля:</p>
+<blockquote class="wiki-blockquote"><p><em>«Старая Дорога не любит невежливых путников. Поэтому все, кто решил прийти в гости без спроса, сами начинают принимать гостей».</em><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup></p></blockquote>
+<h3 id="barer">Барьер<a class="heading-anchor" href="#barer" aria-label="Ссылка на раздел">¶</a></h3>
+<p>Невидимая преграда — <strong>Барьер</strong> — существует как в «вестибюле» у Озера, так и у «Чёрного хода»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>, однако условия его преодоления принципиально различаются:</p>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Параметр</th><th style="text-align:left">«Вестибюль» у Озера</th><th style="text-align:left">«Чёрный ход» (например, карьер)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Условие прохода</strong></td><td style="text-align:left">Достаточно знать путь (через <span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span> или проводника) и иметь желание попасть на Дорогу</td><td style="text-align:left">Требуется сильный эмоциональный всплеск и отчаянное желание изменить реальность или сбежать из этого мира</td></tr><tr><td style="text-align:left"><strong>Последствия</strong></td><td style="text-align:left">Безопасный выход без <span class="redlink" title="Статья «psr» ещё не создана">синдрома ПСР</span></td><td style="text-align:left">Получение <span class="redlink" title="Статья «psr» ещё не создана">синдрома ПСР</span> (человек становится хостом)</td></tr><tr><td style="text-align:left"><strong>Примеры в сюжете</strong></td><td style="text-align:left">Походы по <span class="redlink" title="Статья «ogonki» ещё не создана">Огонькам</span> в <span class="redlink" title="Статья «ulyana-7dl» ещё не создана">Ульяна-7дл</span> и <span class="redlink" title="Статья «slavya-7dl» ещё не создана">Славя-7дл</span><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup></td><td style="text-align:left">Прорыв <span class="redlink" title="Статья «mazhor» ещё не создана">Мажора</span> летом 1986 года<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>; попытка <span class="redlink" title="Статья «lena» ещё не создана">Лены</span> летом 1988 года; проход <span class="redlink" title="Статья «gerk» ещё не создана">Герка</span> с Леной в <span class="redlink" title="Статья «lena-frendzona» ещё не создана">Лена-Френдзона</span><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup></td></tr></tbody></table></div>
+<p>Три показательных случая раскрывают работу Барьера на практике:</p>
+<ol><li><strong><span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> (лето 1986 года).</strong> После ссоры и драки с Мирей из-за сломанных корабликов он в ярости и обиде убегает к карьеру, проклиная лагерь и желая оказаться где угодно далеко отсюда. Близость к аномалии, сильный эмоциональный всплеск и острое желание сбежать из своего мира позволяют пробить Барьер через «Чёрный ход» — так Мажор получает <span class="redlink" title="Статья «psr» ещё не создана">синдром ПСР</span><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong><span class="redlink" title="Статья «lena» ещё не создана">Лена</span> (лето 1988 года и 6-й день смены).</strong> В отчаянии после разрыва с гостем 1988 года она убегает к карьеру и упирается в невидимую преграду. Прорвать Барьер до конца ей не удаётся, однако соприкосновение с границей Дороги (и повторная попытка на 6-й день) оставляет след в виде снов о других реальностях<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong><span class="redlink" title="Статья «gerk» ещё не создана">Герк</span> в <span class="redlink" title="Статья «lena-frendzona» ещё не создана">Лена-Френдзона</span>.</strong> Проходит через Барьер у карьера благодаря тому, что хозяин тела (<span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span>) уже ходил этим путём и точно знает дорогу — внушил ли он это Герку или тот уловил путь подсознательно, остаётся за кадром, но пройти там мог именно Семён в этой ветке<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. Проведя за собой Лену в обход правил, он навлекает на неё цену «невежливых путников»<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li></ol>
+<h2 id="vzaimodeystvie-s-psr-i-sudba-gostey">Взаимодействие с ПСР и судьба гостей<a class="heading-anchor" href="#vzaimodeystvie-s-psr-i-sudba-gostey" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Перехват душ, разделение на Дороге и память героинь</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><ol><li><strong>Перехват душ хостом.</strong> Когда <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> ведёт душу умершего по Дороге, открытый приёмник-хост способен «перетянуть» её в собственное сознание раньше, чем та доберётся до своего нового мира: <em>«Я вывожу их на Старую Дорогу, но не успеваю довести до нового мира: ты их утаскиваешь в свою голову»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Три исхода для подселённого гостя.</strong> Оказавшись в теле хоста, гость (<span class="redlink" title="Статья «psr» ещё не создана">ПСР</span>) может:<ul><li>подавить личность хозяина и занять его место (если хост — ребёнок);</li><li>получить тело по добровольному согласию хозяина (как в ряде СССР-концовок и в «С новым счастьем!» <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">Мику-Диджей</a>);</li><li>покинуть тело спустя время и продолжить путь по Дороге к собственному <span class="redlink" title="Статья «kvank» ещё не создана">кванку</span> на постоянной основе (либо быть выброшенным раньше при <span class="redlink" title="Статья «katapulta» ещё не создана">катапульте</span>).</li></ul></li><li><strong>Разделение гостя и хозяина прямо на Дороге.</strong> В ветке Ответов (<span class="redlink" title="Статья «semen-odinochka» ещё не создана">Семён-Одиночка</span>) показано, что, выйдя на Старую Дорогу в теле хоста, <span class="redlink" title="Статья «psr» ещё не создана">ПСР</span> и хозяин могут добровольно разделиться: <span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> возвращается в лагерь в собственном теле, а бесплотное сознание <span class="redlink" title="Статья «loki» ещё не создана">Локи</span> остаётся на шоссе и без ясной цели рискует превратиться в <span class="redlink" title="Статья «teni» ещё не создана">Тень</span>, пока его не забирает <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Память героинь в фантазменных концовках.</strong> Поскольку <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверс</a> включает бесконечное множество вариаций, в одной из них героиня после окончания смены погибает, и её душа по Дороге попадает в <span class="redlink" title="Статья «kvank» ещё не создана">кванка</span> в РФ-фантазме. Позднее, когда Семён из этого фантазма сам выходит на Дорогу, она ведёт его не в случайный мир, а в загаданный — именно туда, где уже находится помнящая лагерь девушка.</li></ol></div></div>
+<h2 id="klyuchevye-obrazy-dorogi">Ключевые образы Дороги<a class="heading-anchor" href="#klyuchevye-obrazy-dorogi" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-lake-lights.jpg" alt="Ночное лесное Озеро с горящими Огоньками («Ульяна-7дл, День 6 — Огоньки. Карьер»)" loading="lazy"><figcaption>Ночное лесное Озеро с горящими Огоньками («Ульяна-7дл, День 6 — Огоньки. Карьер»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-sandpit.jpg" alt="Карьер за лагерем, рядом с которым пролегает невидимый Барьер («Лена-Френдзона, День 6 — Старая Дорога»)" loading="lazy"><figcaption>Карьер за лагерем, рядом с которым пролегает невидимый Барьер («Лена-Френдзона, День 6 — Старая Дорога»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-busstop.jpg" alt="Заброшенная бетонная остановка с упавшим знаком «410» («Лена-Френдзона, День 6 — Старая Дорога»)" loading="lazy"><figcaption>Заброшенная бетонная остановка с упавшим знаком «410» («Лена-Френдзона, День 6 — Старая Дорога»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-road.jpg" alt="Бесконечное пустынное шоссе Старой Дороги («Семён-7дл, День 7 — Там, где всё началось»)" loading="lazy"><figcaption>Бесконечное пустынное шоссе Старой Дороги («Семён-7дл, День 7 — Там, где всё началось»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-busstop-sun.jpg" alt="Солнечная остановка «410», открытая для прибытия автобуса («Славя-7дл, День 6 — Вечер. Дрищ. Дорога»)" loading="lazy"><figcaption>Солнечная остановка «410», открытая для прибытия автобуса («Славя-7дл, День 6 — Вечер. Дрищ. Дорога»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-yulya-trip.jpg" alt="Юля провожает душу Семёна (Мажора) в другую реальность («Семён-7дл — концовка «Чьё-то прошлое»»)" loading="lazy"><figcaption>Юля провожает душу Семёна (Мажора) в другую реальность («Семён-7дл — концовка «Чьё-то прошлое»»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali">Примечательные детали<a class="heading-anchor" href="#primechatelnye-detali" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Происхождение легенды в «Совёнке» и важные уточнения</div><div class="wiki-callout-body"><ul><li><strong>Откуда дети узнали о Старой Дороге.</strong> Знание об <span class="redlink" title="Статья «ogonki» ещё не создана">Огоньках</span> и Старой Дороге в «Совёнок» принёс самый первый ПСР-гость <span class="redlink" title="Статья «mazhor» ещё не создана">Мажора</span> летом 1986 года — его ровесник, веривший в Дорогу и пытавшийся с помощью корабликов вернуться домой к родителям<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>. Он обучил ритуалу помощника вожатой Диму Миронова (Мирю), от которого легенду переняли <span class="redlink" title="Статья «ulyana» ещё не создана">Ульяна</span> и её «Гвардия»<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>.</li><li><strong>Миф о «дороге только для детей».</strong> В лагерной сказке утверждается, что найти Старую Дорогу способны лишь дети, ещё умеющие верить в чудеса<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. На деле решающее значение имеют близость к аномальной зоне, ориентиры (<span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span> или опыт носителя) и сила намерения<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong>Мир ГЛД без Старой Дороги.</strong> <span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазм</span>, рождённый при стирании <span class="redlink" title="Статья «mazhor» ещё не создана">Мажора</span> 9 декабря 1989 года, сложился как «скучный и серьёзный» мир без сказок — в нём не знали о Старой Дороге и не запускали кораблики<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li><li><strong>Тёзка в истории модификации.</strong> В истории развития <strong>«7 Дней Лета: Lost Alpha»</strong> словосочетанием «Старая дорога» также называют архивный раздел с ранними, переписанными концовками прошлых лет (подробнее — <span class="redlink" title="Статья «arkhiv-staraya-doroga-i-septim» ещё не создана">Архив: Старая дорога и концовки Септима</span>).</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> — хранительница и проводница пограничья.</li><li><span class="redlink" title="Статья «teni» ещё не создана">Тени</span> — заблудившиеся души, оставшиеся на Старой Дороге.</li><li><span class="redlink" title="Статья «ogonki» ещё не создана">Огоньки</span> — кораблики, указывающие путь к «вестибюлю» у Озера.</li><li><span class="redlink" title="Статья «psr» ещё не создана">ПСР</span> и <span class="redlink" title="Статья «kvank» ещё не создана">Кванк</span> — механика межмирового подселения и носителей-хостов.</li><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> — субстанция, рядом с которой истончается граница миров.</li><li><a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a> и <span class="redlink" title="Статья «fantazmy» ещё не создана">Фантазмы</span> — устройство реальностей, которые связывает Дорога.</li><li><span class="redlink" title="Статья «mazhor» ещё не создана">Мажор</span> — носитель, прорвавший Барьер у карьера летом 1986 года.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Семён-Одиночка, День 6. Ответы — Старая Дорога. Локи. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Ульяна-7дл, День 6 — Огоньки. Карьер. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Лена-Френдзона, День 6 — Старая Дорога. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Лена-Френдзона — концовка «Никто никогда...» (послесловие). <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Славя-7дл, День 6 — Вечер. Дрищ. Дорога. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Лена-Френдзона, День 6 — Поиски. Старый лагерь. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Лена-Френдзона — концовка «Блуждающие огни». <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Семён-7дл, День 6 — Смирение. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Фантазмы» ещё не создана">Фантазмы</span>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Стёртые» ещё не создана">Стёртые</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <strong class="navbox-self">Дорога</strong>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Огоньки» ещё не создана">Огоньки</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Тени» ещё не создана">Тени</span>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ПСР» ещё не создана">ПСР</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Кванк» ещё не создана">Кванк</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Катапульта» ещё не создана">Катапульта</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ЦСР и Комитет» ещё не создана">ЦСР и Комитет</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Глушилка» ещё не создана">Глушилка</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/pograniche.html">Пограничье</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/pograniche.html">
+              Пограничье <span>(2)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#priroda-i-oblik-dorogi" data-toc-target="priroda-i-oblik-dorogi">Природа и облик Дороги</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#posmertnoe-puteshestvie-teni-i-yulya" data-toc-target="posmertnoe-puteshestvie-teni-i-yulya">Посмертное путешествие, Тени и Юля</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#kak-zhivoy-chelovek-popadaet-na-dorogu" data-toc-target="kak-zhivoy-chelovek-popadaet-na-dorogu">Как живой человек попадает на Дорогу</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#vestibyul-u-ozera" data-toc-target="vestibyul-u-ozera">Вестибюль у Озера</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#chyornyy-khod" data-toc-target="chyornyy-khod">Чёрный ход</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#barer" data-toc-target="barer">Барьер</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#vzaimodeystvie-s-psr-i-sudba-gostey" data-toc-target="vzaimodeystvie-s-psr-i-sudba-gostey">Взаимодействие с ПСР и судьба гостей</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy-dorogi" data-toc-target="klyuchevye-obrazy-dorogi">Ключевые образы Дороги</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali" data-toc-target="primechatelnye-detali">Примечательные детали</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (12)</a>
+        <span>•</span>
+        <span>Категорий: 14</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

@@ -151,6 +151,8 @@ nav:
         text: "Разбор концовки «Искорка»"
       - slug: moya-miku
         text: "«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»"
+      - slug: tekhnosny-i-shurik
+        text: "Техносны и Шурик"
   - label: "История и архив"
     section: history
     items:

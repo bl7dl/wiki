@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Юля — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Таинственная кошкодевочка из снов и проводница Старой Дороги в «7 Дней Лета: Lost Alpha», порождённая из заблудившихся Теней и связывающая судьбы героев и реальностей.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 12</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Фантазмы</span>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Стёртые</span>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Огоньки</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тени</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ПСР</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Кванк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катапульта</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">ЦСР и Комитет</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Глушилка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Локи</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Герк</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Дрищ</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мажор</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник (Тоник)</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="yulya" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-characters">Персонажи</a>
+      <span class="crumb-sep">/</span>
+      <span>Юля</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/personazhi.html">Персонажи</a>,         <a href="../category/geroini.html">Героини</a>,         <a href="../category/pograniche.html">Пограничье</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Юля</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Персонаж</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~11 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Кошкодевочка, ЮВАО, Девочка из снов, Проводница, Хранительница Дороги, Мадмазитта Пасижу</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Юля</div>
+        <div class="pi-subtitle">Кошкодевочка · проводница Старой Дороги</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">На пороге</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">В темноте</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/yulya-portrait.jpg" alt="Юля — На пороге" loading="lazy">
+          <figcaption class="pi-caption">Девочка из снов, встречающая путников в переломный миг («Прологи»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/yulya-dreamgirl.jpg" alt="Юля — В темноте" loading="lazy">
+          <figcaption class="pi-caption">Кошачий взгляд и протянутая рука — вопрос «Ты пойдёшь со мной?»</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Настоящее имя</div>
+          <div class="pi-data-value">Отсутствует</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Обращения и прозвища</div>
+          <div class="pi-data-value">Юля, Кошкодевочка, девочка из снов, проводница, Мадмазитта Пасижу</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Природа</div>
+          <div class="pi-data-value">Сущность <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a>, состоящая из <span class="redlink" title="Статья «teni» ещё не создана">Теней</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Сфера обитания</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старая Дорога</a> и сны путников</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Собственный рут</div>
+          <div class="pi-data-value">Отсутствует</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Функции и связи</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Основные функции</div>
+          <div class="pi-data-value">Провожает души в иные миры, удерживает число Теней на минимуме, охраняет Дорогу</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевые ветки</div>
+          <div class="pi-data-value">Прологи, «Семён-7дл», «Семён-Одиночка», «Славя-7дл», «Славя-Классик», «Лена-Френдзона», «Ульяна-7дл», линии Мику, «DLC (1974)»</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанный лор</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>, <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">Моя Мику</a>, <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Я — часть Старой Дороги… Меня породила Старая Дорога. Из теней, которые здесь заблудились.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Юля</strong>, Семён-7дл, День 7 — Там, где всё началось
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#vneshnost-imya-i-kharakter">Внешность, имя и характер</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#priroda-funktsii-i-sposobnosti">Природа, функции и способности</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyaz-s-mazhorom-i-zamykanie-kruga">Связь с Мажором и «замыкание круга»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali">Примечательные детали</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Юля</strong> (в самой новелле чаще обозначается как <strong>Кошкодевочка</strong>, <strong>девочка из снов</strong> или <strong>проводница</strong>, а в сообществе также известна под традиционным именем <strong>ЮВАО</strong>) — одна из центральных метасюжетных фигур «7 Дней Лета: Lost Alpha». Она приходит к героям в пограничных снах на пороге гибели, сопровождает души по <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a> и незримо связывает между собой разные ветки истории<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>В отличие от большинства героинь, собственного романтического рута у Юли нет: её роль шире отдельной смены и охватывает весь <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверс</a> модификации.</p>
+<h2 id="vneshnost-imya-i-kharakter">Внешность, имя и характер<a class="heading-anchor" href="#vneshnost-imya-i-kharakter" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Юля выглядит как невысокая девушка или девочка с длинными каштановыми волосами, заплетаемой сбоку прядью, ярко-жёлтыми глазами (в темноте проявляются вертикальные кошачьи зрачки), парой кошачьих ушей и длинным хвостом<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. Обычно она ходит босиком, в потёртом красно-коричневом платьице и с бинтом на левой голени, хотя в отдельных эпизодах способна менять облик<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<p>Собственного имени у неё нет. В катакомбах 1974 года она прямо говорит Алисе Сидоровой: <em>«У меня нет имени. А было бы — всё равно не назвала бы»</em><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Когда в финале «Слави-7дл» («То ли ещё будет!») <span class="redlink" title="Статья «drishch» ещё не создана">Дрищ</span> всё-таки пытается узнать, как к ней обращаться, проводница сначала отделывается шуткой — <em>«Мадмазитта Пасижу»</em>, а затем предлагает придумать имя самому. На вариант «Юля» она морщит носик и фыркает: <em>«Фффыр? Звучит как «кастрюля». Я тебе это припомню ещё»</em><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</p>
+<p>Языковой барьер для неё не существует: отвечая <span class="redlink" title="Статья «mazhor» ещё не создана">Мажору</span> на чистом испанском, она поясняет, что <em>«для меня вообще не существует такого понятия, как язык»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. На Старой Дороге она также свободно читает мысли собеседников, из-за чего те нередко смущаются или раздражаются<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</p>
+<p>Одной из самых заметных особенностей Юли остаётся резкая перемена характера от сцены к сцене: в одних ветках она насмешлива, ехидна и любит дразнить путников, в других — капризна, а в третьих предстаёт суровой, уставшей или искренне сочувствующей<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup><sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>. Эта многоликость объясняется её истинной природой: внутри неё переплетено множество человеческих душ, чьи отголоски и формируют изменчивое поведение проводницы.</p>
+<h2 id="priroda-funktsii-i-sposobnosti">Природа, функции и способности<a class="heading-anchor" href="#priroda-funktsii-i-sposobnosti" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/yulya-dreamgirl.jpg" alt="Образ девочки из снов, предлагающей сделать выбор между уходом и дорогой в новый мир" loading="lazy"><figcaption>Образ девочки из снов, предлагающей сделать выбор между уходом и дорогой в новый мир</figcaption></figure>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Природа проводницы и правила её вмешательства</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>Юля — не человек и не божество (на прямой вопрос Герка она со смехом отвечает, что до божественного равнодушия ей ещё далеко<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>). По собственному определению, она — порождение <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a>, собранное из множества заблудившихся <strong><span class="redlink" title="Статья «teni» ещё не создана">Теней</span></strong> — душ людей, которые после смерти не нашли себе новый мир и остались бродить в пограничье<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Поскольку Юля состоит из огромного множества человеческих душ, она представляет собой своего рода коллективное сознание: этим и объясняется, почему в разных ситуациях её тон, эмоции и даже отношение к одним и тем же героям меняются до неузнаваемости.</p>
+<p>У проводницы три основные задачи:</p>
+<ol><li><strong>Сопровождение умерших душ.</strong> После гибели человека Юля появляется в его пограничном сне и предлагает перейти на Старую Дорогу вопросом <em>«Ты пойдёшь со мной?»</em>. Переход происходит <strong>только при согласии</strong>; если человек отказывается, Юля не принуждает его и просто зовёт других<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Согласившуюся душу она провожает в подходящий мир к <strong>кванку</strong> <em>(условный термин сообщества: местная версия личности в конкретной реальности)</em>.</li><li><strong>Сдерживание числа Теней.</strong> Направляя умерших к новым мирам, Юля не позволяет душам бесконечно скапливаться на Дороге<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li><li><strong>Охрана Дороги от нарушителей.</strong> Старая Дорога не любит непрошеных живых путников. Тех, кто пробивает барьер в обход правил, Юля встречает резко, предупреждает об опасности или выводит с Дороги; сами же самовольные переходы оборачиваются для нарушителей синдромом <strong>ПСР</strong> и приёмом «гостей»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li></ol>
+<p>В отличие от живых людей, которые могут выбраться на Дорогу лишь вблизи аномальной зоны у <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a>, Юля способна выводить человека на Дорогу <strong>из любой точки мира</strong>. Внутри пограничья для неё не существует линейного времени (<em>«Для меня нет понятия “давно”»</em><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>), поэтому в сцене 1974 года она уже знает Ульяну из будущего<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p>
+<p>При этом у её сил есть строгие пределы и буквальная «кошачья логика»:</p>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Правило / ограничение</th><th style="text-align:left">Как проявляется</th><th style="text-align:left">Ключевые сцены</th></tr></thead><tbody><tr><td style="text-align:left">Нужна душа, а не тело</td><td style="text-align:left">Переход возможен для души (или достигшего человеческого уровня искусственного разума), но не для живой телесной оболочки</td><td style="text-align:left">«Семён-7дл, День 7 — Там, где всё началось»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>; «Мику-7дл — концовка «Искорка» (послесловие)»<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup></td></tr><tr><td style="text-align:left">Невозможность оживить неживое тело</td><td style="text-align:left">Она не может вернуть Семёна-учёного в криозамороженное тело, потому что <em>«там твоё тело больше не дышит»</em></td><td style="text-align:left">«Мику-7дл — концовка «Искорка» (послесловие)»<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup></td></tr><tr><td style="text-align:left">Переход в вариацию, а не отмена прошлого</td><td style="text-align:left">«Возврат к нужной минуте» не стирает произошедшие события в старом мире, а переносит сознание в новую вариацию <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a></td><td style="text-align:left">«Семён-Одиночка, День 6. Ответы — Желание. Герк»<sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>; «Конфликт. Дрищ»<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>; «Старая Дорога. Локи»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup></td></tr><tr><td style="text-align:left">Требование согласия</td><td style="text-align:left">Проводница не тащит душу насильно: в пограничном сне человек сам соглашается или отказывается идти с ней</td><td style="text-align:left">Прологи<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>; «Семён-7дл, День 7 — Там, где всё началось»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td></tr></tbody></table></div></div></div>
+<h2 id="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам<a class="heading-anchor" href="#rol-v-syuzhete-po-rutam" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-tabs" id="tabs-1"><div class="wiki-tab-buttons" role="tablist"><button type="button" class="wiki-tab-btn is-active" id="tabs-1-btn-0" role="tab" aria-selected="true" aria-controls="tabs-1-panel-0" data-tab-target="tabs-1-panel-0">Прологи и Семён-Одиночка</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-1" role="tab" aria-selected="false" aria-controls="tabs-1-panel-1" data-tab-target="tabs-1-panel-1">Семён-7дл и DLC (1974)</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-2" role="tab" aria-selected="false" aria-controls="tabs-1-panel-2" data-tab-target="tabs-1-panel-2">Славя-7дл и Славя-Классик</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-3" role="tab" aria-selected="false" aria-controls="tabs-1-panel-3" data-tab-target="tabs-1-panel-3">Лена-Френдзона, Ульяна-7дл и Алиса-Диджей</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-4" role="tab" aria-selected="false" aria-controls="tabs-1-panel-4" data-tab-target="tabs-1-panel-4">Линии Мику («Моя Мику» и «Искорка»)</button></div><div class="wiki-tab-panels"><div class="wiki-tab-panel is-active" id="tabs-1-panel-0" role="tabpanel" aria-labelledby="tabs-1-btn-0"><p>Во всех трёх прологах — за <span class="redlink" title="Статья «loki» ещё не создана">Локи</span>, <span class="redlink" title="Статья «gerk» ещё не создана">Герка</span> и <span class="redlink" title="Статья «drishch» ещё не создана">Дрища</span> — Юля является главному герою в момент гибели и зовёт его за собой, открывая путь в «Совёнок»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>В ветке «Ответов» <strong>«Семёна-Одиночки»</strong> она напрямую вмешивается в судьбы всех троих кванков-«гостей», уже отделившихся или готовых отделиться от <strong>хоста</strong> <em>(условный термин сообщества: принимающий носитель)</em>:</p>
+<ul><li><strong>Герку</strong> в подземных шахтах она предлагает альтернативу <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджу</a>, сердито уточняя: <em>«Я же сказала: не заберу твою душу! У меня и своих полно»</em>, знакомит его с тенью Семёна Персунова и переносит на заснеженную остановку к Насте<sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>.</li><li><strong>Дрищу</strong> на ночном пляже она напоминает, что <em>«для меня нет понятия “давно”»</em>, разделяет его с душой хозяина тела со словами <em>«Я тебе не нянька!»</em> и отправляет в точку за десять минут до аварии с <span class="redlink" title="Статья «lena» ещё не создана">Леной</span><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong>Локи</strong> на Старой Дороге она останавливает перед угрозой навсегда застрять среди Теней и возвращает в переломный день с Ксаной<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li></ul>
+<p>Во всех трёх сценах на вопрос, зачем она это делает, Юля даёт один и тот же ответ о «замыкании круга»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup><sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-1" role="tabpanel" aria-labelledby="tabs-1-btn-1" hidden><p>В <strong>«Семёне-7дл»</strong> происходит один из важнейших мета-разговоров всей модификации. Юля спорит с <span class="redlink" title="Статья «mazhor» ещё не создана">Мажором</span>, упрекая его в том, что он пробил барьер в обход правил, «ломал кораблики, а не запускал их», и невольно притягивает её подопечных в свою голову<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Именно здесь она раскрывает своё происхождение из Теней, объясняет, что ей нужна душа, а не тело, и предлагает Мажору мирный уход в другую вариацию 1986 года. В ходе спора она неосторожно упоминает первовещество — и тем самым подталкивает отчаявшегося подростка к роковому решению<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>В вышедшей сцене <strong>«DLC (1974), Алиса — Цена Счастья»</strong> Юля встречает Алису Сидорову в глубине катакомб под старым лагерем<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Поскольку для Дороги нет времени, проводница уже знает <span class="redlink" title="Статья «ulyana» ещё не создана">Ульяну</span> и тихо замечает: <em>«Так вот откуда она начинается…»</em>. На вопрос о своём имени она честно отвечает, что имени у неё нет<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-2" role="tabpanel" aria-labelledby="tabs-1-btn-2" hidden><p>В <strong>«Славе-7дл»</strong> Юля играет важную роль сразу в нескольких финалах:</p>
+<ul><li>На Дороге с Дрищем она резко отчитывает героев за попытку сунуться сюда без приглашения (<em>«Сказано же было, единственный шанс. Куда ты лезешь?»</em>), но всё же даёт <span class="redlink" title="Статья «lena» ещё не создана">Лене</span> и <span class="redlink" title="Статья «slavya» ещё не создана">Славе</span> минуту на прощание у подошедшего автобуса<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>.</li><li>В концовке <strong>«Тьма и неон»</strong> Юля произносит одну из самых личных исповедей в игре: признаётся Герку, что считает его своей ответственностью, отвергает роль всемогущего божества и бежит вместе с ним по Дороге до предела растянутого пространства, выводя за его границу в нужный мир<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</li><li>В концовке <strong>«То ли ещё будет!»</strong> она в шутливой, слегка капризной манере требует идти с ней под руку и в ногу, возвращает героя к воротам «Совёнка» и именно здесь получает от Семёна имя «Юля»<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li></ul>
+<p>В <strong>«Славе-Классик»</strong> проводница вновь ведёт героя по Дороге в финале «Зови меня «Дорогой»», требуя идти строго шаг в шаг и иронично называя себя «бедным Хароном»<sup class="footnote-ref" id="fnref-16"><a href="#fn-16" title="Примечание 16">[16]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-3" role="tabpanel" aria-labelledby="tabs-1-btn-3" hidden><p>В послесловии концовки <strong>«Никто никогда...»</strong> («Лена-Френдзона») Юля строго отчитывает Семёна и Лену за вторжение: <em>«Старая Дорога не любит невежливых путников. Поэтому все, кто решил прийти в гости без спроса, сами начинают принимать гостей»</em><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>. В истинной концовке <strong>«Блуждающие огни»</strong> её тон меняется на глубоко скорбный: <em>«Прости. Я сделала всё, что было в моих силах»</em><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>.</p>
+<p>В истинной концовке <strong>«Ульяна-7дл»</strong> («Так не бывает») Юля, напротив, откровенно ехидна: обзывает обоих путников «двумя идиотами», дразнит Ульяну за любопытство к её ушам и уходит, оставив подсказку о том, что путь лежит через Старую Дорогу<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>.</p>
+<p>В <strong>«Алисе-Диджее»</strong> Юля появляется лишь в воспоминании <span class="redlink" title="Статья «alisa» ещё не создана">Алисы</span> о собственной смерти: та приняла звавший её из темноты голос проводницы за «ангела, который пришёл забрать меня в рай»<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-4" role="tabpanel" aria-labelledby="tabs-1-btn-4" hidden><p>В истинной концовке <strong>«Мику-Диджея»</strong> («Моя Мику») Юля встречает Семёна на пороге нового шанса, поддевает его (<em>«Ты растратил свой единственный шанс. На что теперь рас[с]читывать собрался?»</em>), но всё-таки помогает перенестись в «нулевую» реальность в момент приезда в лагерь, где его ждёт <span class="redlink" title="Статья «miku» ещё не создана">Мику</span><sup class="footnote-ref" id="fnref-18"><a href="#fn-18" title="Примечание 18">[18]</a></sup>.</p>
+<p>В послесловии концовки <strong>«Искорка»</strong> («Мику-7дл») Юля сталкивается с редким случаем — оцифрованным разумом, достигшим человеческой полноты. Она помогает перенести ИскРу-Мику в мир, где для неё готово кибертело, однако самому Семёну-учёному отказывает в возвращении в криозамороженное тело, поскольку то «больше не дышит»<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>. Подробнее эта связка разобрана в статье <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>.</p></div></div></div>
+<h2 id="svyaz-s-mazhorom-i-zamykanie-kruga">Связь с Мажором и «замыкание круга»<a class="heading-anchor" href="#svyaz-s-mazhorom-i-zamykanie-kruga" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/yulya-road-lights.jpg" alt="Переход по Старой Дороге среди золотых огней — Юля ведёт героя через границу миров" loading="lazy"><figcaption>Переход по Старой Дороге среди золотых огней — Юля ведёт героя через границу миров</figcaption></figure>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Вина за роковой выбор и смысл замыкания круга</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><p>Главный внутренний узел биографии Юли в «7 Дней Лета: Lost Alpha» — её косвенная вина перед <span class="redlink" title="Статья «mazhor» ещё не создана">Мажором</span> и порождённым им миром. В «Семёне-7дл» она пытается отговорить подростка от контакта с аномалией и предлагает мирный уход в другую вариацию 1986 года, однако в споре невольно упоминает «первовещество» — и именно эта подсказка толкает его к стиранию личности, после которого в 1989 году возникает реальность <strong>ГЛД</strong> <em>(принятое в сообществе сокращение для фантазма, образованного в результате стирания Мажора)</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-19"><a href="#fn-19" title="Примечание 19">[19]</a></sup>.</p>
+<p>В концовке «Тьма и неон» Юля сама подводит итог той давней ошибки:</p>
+<blockquote class="wiki-blockquote"><p>«Ты — моя ответственность. Давным-давно я помогла одному мальчику по своей собственной глупости. Помогла ему стать счастливым… Я решила попытаться не допустить самого худшего. Но я не могу предвидеть всё… Я всего лишь проводник, который решил взвалить на себя непосильную ношу»<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</p></blockquote>
+<p>Поскольку восприятие времени у Юли нелинейно, она проживает эту историю словно с разных точек одновременно: с одной стороны, пытается помочь кванкам Мажора в отдельных финалах, а с другой — приходит к выводу о необходимости замкнуть саму петлю. Это и объясняет загадочную фразу <em>«Я всего лишь замыкаю круг»</em> в ветке «Ответов» «Семёна-Одиночки»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup><sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>. Возвращая кванков Герка, Дрища и Локи к их исходным развилкам и отделяя их от тела Мажора, Юля не просто даёт им второй шанс: она создаёт вариацию, в которой в Мажора никто не подселяется и его смена проходит без «гостей».</p></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../:::card src=&quot;assets/img/art/yulya-silhouette.jpg&quot; caption=&quot;Силуэт кошкодевочки на фоне закатного леса — знаковый образ пограничья «7 Дней Лета: Lost Alpha»&quot;" alt="Иллюстрация" loading="lazy"></figure><figure class="wiki-gallery-item"><img src="../:::card src=&quot;assets/img/art/doroga-yulya-trip.jpg&quot; caption=&quot;Юля ведёт путника по Старой Дороге сквозь пограничное пространство&quot;" alt="Иллюстрация" loading="lazy"></figure><figure class="wiki-gallery-item"><img src="../:::card src=&quot;assets/img/art/yulya-dlc-alice.jpg&quot; caption=&quot;Алиса Сидорова в катакомбах 1974 года идёт навстречу свету, где её встречает проводница («DLC (1974), Алиса — Цена Счастья»)&quot;" alt="Иллюстрация" loading="lazy"></figure><figure class="wiki-gallery-item"><img src="../:::card src=&quot;assets/img/art/yulya-road-lights.jpg&quot; caption=&quot;Путь среди огней — один из финальных переходов, в которых Юля переносит сознание за грань миров&quot;" alt="Иллюстрация" loading="lazy"></figure></div>
+<h2 id="primechatelnye-detali">Примечательные детали<a class="heading-anchor" href="#primechatelnye-detali" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Детали образа и традиции</div><div class="wiki-callout-body"><ul><li><strong>«Мадмазитта Пасижу» и «кастрюля».</strong> Единственная сцена в игре, где героиня получает привычное игрокам имя «Юля», — концовка «То ли ещё будет!» в «Славе-7дл». Своё отношение к нему она выражает немедленно: <em>«Звучит как «кастрюля»»</em><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>«ЮВАО».</strong> Условное прозвище-аббревиатура, укоренившееся в фанатской традиции и визуальных новеллах этого круга; в самих диалогах «7 Дней Лета: Lost Alpha» оно не употребляется.</li><li><strong>Нет собственного рута.</strong> В отличие от ряда других историй о «Совёнке», в «7 Дней Лета: Lost Alpha» Юля остаётся мета-персонажем над отдельными линиями и не имеет собственной романтической ветки.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> — пограничное пространство, породившее Юлю и ставшее местом её работы.</li><li><a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a> — устройство нулевой реальности, фантазмов и вариаций, между которыми она переносит души.</li><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> — первовещество, рядом с которым истончается граница со Старой Дорогой.</li><li><a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">Эпилог «Мёрзну без тебя», «Моя Мику» и «С новым счастьем»</a> — подробный разбор линии Мику-Диджея с участием Юли.</li><li><a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a> — перенос ИскРы-Мику и причина отказа вернуть Семёна-учёного в замороженное тело.</li><li><a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a> — хранитель подземного Объекта в «Совёнке», знающий цену контактов с аномалией.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Прологи (Локи, Герк, Дрищ) — пограничный сон с вопросом «Ты пойдёшь со мной?». <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-7дл, День 7 — Там, где всё началось; Прологи (облик проводницы на Старой Дороге и в снах). <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Славя-Классик — концовка «Зови меня «Дорогой»». <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">DLC (1974), Алиса — Цена Счастья. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Славя-7дл — концовка «То ли ещё будет!». <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Семён-Одиночка, День 6. Ответы — Старая Дорога. Локи. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Семён-Одиночка, День 6. Ответы — Конфликт. Дрищ. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Ульяна-7дл — Истинная концовка («Так не бывает»). <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Лена-Френдзона — концовка «Никто никогда...» (послесловие). <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Лена-Френдзона — концовка «Блуждающие огни». <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Славя-7дл — концовка «Тьма и неон». <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Мику-7дл — концовка «Искорка» (послесловие). <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li><li id="fn-14">Семён-Одиночка, День 6. Ответы — Желание. Герк. <a class="footnote-backref" href="#fnref-14" title="Назад к тексту">↩</a></li><li id="fn-15">Славя-7дл, День 6 — Вечер. Дрищ. Дорога. <a class="footnote-backref" href="#fnref-15" title="Назад к тексту">↩</a></li><li id="fn-16">Славя-Классик, День 6 — Сон. Выбор; Славя-Классик — концовка «Зови меня «Дорогой»». <a class="footnote-backref" href="#fnref-16" title="Назад к тексту">↩</a></li><li id="fn-17">Алиса-Диджей, День 7 — Алиса. Истина. <a class="footnote-backref" href="#fnref-17" title="Назад к тексту">↩</a></li><li id="fn-18">Мику-Диджей — Истинная концовка («Моя Мику»). <a class="footnote-backref" href="#fnref-18" title="Назад к тексту">↩</a></li><li id="fn-19">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-19" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Персонажи «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и его роли</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Локи» ещё не создана">Локи</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Герк» ещё не создана">Герк</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Дрищ» ещё не создана">Дрищ</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Мажор» ещё не создана">Мажор</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Героини</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «Алиса» ещё не создана">Алиса</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Лена» ещё не создана">Лена</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Мику» ещё не создана">Мику</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Славя» ещё не создана">Славя</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ульяна» ещё не создана">Ульяна</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Ольга Дмитриевна» ещё не создана">Ольга Дмитриевна</span>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Юля</strong>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Обитатели лагеря и ЦСР</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Виола» ещё не создана">Виола</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Шурик» ещё не создана">Шурик</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Электроник (Тоник)» ещё не создана">Электроник (Тоник)</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Катушка» ещё не создана">Катушка</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Женя» ещё не создана">Женя</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Фантазмы» ещё не создана">Фантазмы</span>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Стёртые» ещё не создана">Стёртые</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Огоньки» ещё не создана">Огоньки</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Тени» ещё не создана">Тени</span>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Юля</strong>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ПСР» ещё не создана">ПСР</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Кванк» ещё не создана">Кванк</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Катапульта» ещё не создана">Катапульта</span>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <span class="redlink" title="Статья «ЦСР и Комитет» ещё не создана">ЦСР и Комитет</span>
+<span class="navbox-dot"> • </span>                <span class="redlink" title="Статья «Глушилка» ещё не создана">Глушилка</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/personazhi.html">Персонажи</a></li>
+      <li><a class="cat-pill" href="../category/geroini.html">Героини</a></li>
+      <li><a class="cat-pill" href="../category/pograniche.html">Пограничье</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">2</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/personazhi.html">
+              Персонажи <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/pograniche.html">
+              Пограничье <span>(2)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#vneshnost-imya-i-kharakter" data-toc-target="vneshnost-imya-i-kharakter">Внешность, имя и характер</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#priroda-funktsii-i-sposobnosti" data-toc-target="priroda-funktsii-i-sposobnosti">Природа, функции и способности</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#rol-v-syuzhete-po-rutam" data-toc-target="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyaz-s-mazhorom-i-zamykanie-kruga" data-toc-target="svyaz-s-mazhorom-i-zamykanie-kruga">Связь с Мажором и «замыкание круга»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali" data-toc-target="primechatelnye-detali">Примечательные детали</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (12)</a>
+        <span>•</span>
+        <span>Категорий: 14</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>
