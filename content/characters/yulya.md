@@ -153,10 +153,10 @@ infobox:
 ## Ключевые кадры
 
 :::gallery
-:::card src="assets/img/art/yulya-silhouette.jpg" caption="Силуэт кошкодевочки на фоне закатного леса — знаковый образ пограничья «7 Дней Лета: Lost Alpha»"
-:::card src="assets/img/art/doroga-yulya-trip.jpg" caption="Юля ведёт путника по Старой Дороге сквозь пограничное пространство"
-:::card src="assets/img/art/yulya-dlc-alice.jpg" caption="Алиса Сидорова в катакомбах 1974 года идёт навстречу свету, где её встречает проводница («DLC (1974), Алиса — Цена Счастья»)"
-:::card src="assets/img/art/yulya-road-lights.jpg" caption="Путь среди огней — один из финальных переходов, в которых Юля переносит сознание за грань миров"
+assets/img/art/yulya-silhouette.jpg | Силуэт кошкодевочки на фоне закатного леса — знаковый образ пограничья «7 Дней Лета: Lost Alpha»
+assets/img/art/doroga-yulya-trip.jpg | Юля ведёт путника по Старой Дороге сквозь пограничное пространство
+assets/img/art/yulya-dlc-alice.jpg | Алиса Сидорова в катакомбах 1974 года идёт навстречу свету, где её встречает проводница («DLC (1974), Алиса — Цена Счастья»)
+assets/img/art/yulya-road-lights.jpg | Путь среди огней — один из финальных переходов, в которых Юля переносит сознание за грань миров
 :::endgallery
 
 ## Примечательные детали
