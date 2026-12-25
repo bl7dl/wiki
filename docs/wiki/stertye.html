@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стёртые — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Люди, чью личность и память полностью поглотил порридж взамен на создание фантазма: необратимость распада, феномен остановки старения, реабилитация в ЦСР, свидетельство о вторичном рождении и известные стёртые в сюжете 7DL.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 23</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тоник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="stertye" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Стёртые</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/realnosti-i-materiya.html">Реальности и материя</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Стёртые</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~7 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Стёртый, Стирание, Стирание личности, Вторичное свидетельство о рождении, Вторичная личность</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Стёртые</div>
+        <div class="pi-subtitle">Последствие контакта с порриджем</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Стирание</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">1974 год</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Реабилитация</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/stertye-major-knees.jpg" alt="Стёртые — Стирание" loading="lazy">
+          <figcaption class="pi-caption">Тело Семёна Персунова сразу после стирания в шахтах («Семён-7дл — концовка «7 Дней Лета»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/stertye-old-photo.jpg" alt="Стёртые — 1974 год" loading="lazy">
+          <figcaption class="pi-caption">Фотография Алисы Сидоровой из старого лагеря («Лена-Френдзона, День 5 — Старый лагерь»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/stertye-senya-miku.jpg" alt="Стёртые — Реабилитация" loading="lazy">
+          <figcaption class="pi-caption">Волонтёрка Мику занимается со стёртым Сеней в ЦСР («Мику-7дл — Осколок памяти»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Причина</div>
+          <div class="pi-data-value">Прямой контакт с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Физический эффект</div>
+          <div class="pi-data-value">Остановка возрастных изменений до достижения исходного возраста</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Восстановление и учёт</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Реабилитация</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a> (обучение заново с уровня младенца)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Документы</div>
+          <div class="pi-data-value">Свидетельство о вторичном рождении, часто новое имя</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные понятия</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>, <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>, <span class="redlink" title="Статья «ulyana» ещё не создана">Ульяна</span>, <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«“Стёртый” – это не про меня. Я – всего лишь неизбежное последствие.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Арсений Персунов</strong>, Семён-Одиночка — Осколок памяти
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#mekhanizm-stiraniya-i-neobratimost">Механизм стирания и необратимость</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#fenomen-ostanovki-stareniya">Феномен остановки старения</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#reabilitatsiya-v-tssr-dokumenty-i-obshchestvo">Реабилитация в ЦСР, документы и общество</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#izvestnye-styortye-v-syuzhete">Известные стёртые в сюжете</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy">Ключевые образы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali-i-raskhozhdeniya">Примечательные детали и расхождения</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Стёртые</strong> <em>(внутриигровой термин; также «люди, подвергшиеся полному стиранию личности»)</em> — жертвы прямого контакта с <strong><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a></strong>, чью память, эмоции и прежнюю личность первовещество полностью извлекло, чтобы построить из них новый <strong><a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазм</a></strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Физическое тело стёртого остаётся биологически живым, однако его разум обнуляется до уровня новорождённого младенца — «пустой оболочки» со «стеклянными глазами»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p>
+<h2 id="mekhanizm-stiraniya-i-neobratimost">Механизм стирания и необратимость<a class="heading-anchor" href="#mekhanizm-stiraniya-i-neobratimost" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Извлечение нейронных связей.</strong> При непосредственном контакте с активной фазой <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> субстанция считывает глубинное желание человека (<em>психоприказ</em>) и извлекает все нейронные связи, оставляя тело без личности, речи и базовых навыков жизнеобеспечения<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong>Необратимость процесса.</strong> После проникновения влияния в сознание оттаскивание жертвы от тумана уже не спасает: в предсмертной кассетной записи Анны Трофимовой (1974 год) прямо говорится о стеклянных глазах и постепенной утрате чувств — запущенный распад идёт до полного обнуления<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li><strong>Кто не стирается обычным образом.</strong><ul><li><strong>Пришелец-<a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a></strong> практически неуязвим к прямому стиранию (<em>«потому что вас двое»</em>)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>Носитель-<a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">хост</a></strong> с повреждёнными нейронными связями после нескольких подселений резко теряет способность активировать порридж — вероятность снижается уже после второго гостя у взрослых и после первого у детей<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li></ul></li><li><strong>Частичное стирание.</strong> Известен редкий случай, когда субъект успевает оборвать процесс ценой собственной гибели — <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванк</a> <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span> («Слепой») в <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">техносновом фантазме</a> подрывает себя гранатой, уже утратив почти все воспоминания, но сохранив знание о противодействии внушению порриджа.</li></ul>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/stertye-certificate.jpg" alt="Свидетельство о вторичном рождении с исправленным от руки именем («Славя-Классик — концовка «Мы будем… счастливы»»)" loading="lazy"><figcaption>Свидетельство о вторичном рождении с исправленным от руки именем («Славя-Классик — концовка «Мы будем… счастливы»»)</figcaption></figure>
+<h2 id="fenomen-ostanovki-stareniya">Феномен остановки старения<a class="heading-anchor" href="#fenomen-ostanovki-stareniya" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Одной из самых известных особенностей стёртых является <strong>полная остановка возрастных изменений</strong> на длительный срок (в библиотеке ЦСР этой теме посвящена отдельная брошюра <em>«Стирание и старение»</em>)<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p>
+<ul><li><strong>«Заморозка» до исходного возраста.</strong> Организм остаётся в биологическом возрасте, в котором произошло стирание, и не взрослеет и не стареет до тех пор, пока <strong>вторичная личность</strong> хронологически вновь не достигнет этого возраста<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong>Подтверждённые примеры в игре:</strong><ul><li><strong><span class="redlink" title="Статья «ulyana» ещё не создана">Ульяна</span></strong> (первичная личность Алиса Сидорова, 1974 год) пятнадцать лет не менялась ростом и возрастом (к 1989 году оставаясь в теле подростка, хотя хронологически была старше вожатой Ольги)<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup><sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>. Позднее она действительно возобновляет нормальное взросление и к тридцати годам становится взрослой женщиной с собственными детьми<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li><li><strong>Арсений Персунов («Сеня»)</strong>, вторичная личность стёртого <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажора</a> (1989 год), шестнадцать лет наблюдал в отражении неизменное лицо семнадцатилетнего юноши<sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>.</li></ul></li><li><strong>Долгосрочное наблюдение.</strong> Даже после освоения всех бытовых навыков стёртые продолжают посещать <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР</a>, поскольку обычная медицина не полностью закрывает потребности организма, переставшего взрослеть<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</li></ul>
+<h2 id="reabilitatsiya-v-tssr-dokumenty-i-obshchestvo">Реабилитация в ЦСР, документы и общество<a class="heading-anchor" href="#reabilitatsiya-v-tssr-dokumenty-i-obshchestvo" aria-label="Ссылка на раздел">¶</a></h2>
+<ol><li><strong>Обучение с чистого листа.</strong> Стёртых не держат в обычных психиатрических больницах<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>: первые годы они проводят в <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">Центре социальной реабилитации (ЦСР)</a>, где под руководством врачей и волонтёров заново учатся ходить, есть, говорить и читать (брошюра <em>«Вторые первые шаги: реабилитация стёртых»</em>)<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. По словам <span class="redlink" title="Статья «viola» ещё не создана">Виолы</span>, при постоянных занятиях стёртые развиваются значительно быстрее обычных детей: так, Сеня под присмотром волонтёрки <span class="redlink" title="Статья «miku» ещё не создана">Мику</span> всего за полгода доходит до уровня любознательного дошкольника<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong>Особенности взрослых стёртых.</strong> Главная сложность реабилитации взрослых — они не осознают реальную физическую силу собственного тела и могут случайно травмировать персонал или волонтёров<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li><li><strong>Семья и новое имя.</strong> Как правило, стёртых оставляют в родной семье и лишь в исключительных случаях передают в новую<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>. Чтобы помочь близким принять нового человека в знакомом теле, стёртым нередко <strong>дают новые имена</strong><sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup> и оформляют официальное <strong>«свидетельство о вторичном рождении»</strong> (в биографических справках указываются две строки — <em>«Первич.»</em> и <em>«вторич.»</em>)<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>.</li><li><strong>Отношение в СССР и в иных мирах.</strong> В советской нулевой реальности статус стёртого не считается позорным — отчасти потому, что стёртым является сам действующий генсек Ульян Игоревич Генда<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. В то же время для самих вторичных личностей знание о цене собственного рождения становится тяжёлым внутренним грузом<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>. Для контраста, в Реальности-1 концовки «Искорка» людей, опустошённых «Завесой», не реабилитируют, а помещают в криокапсулы<sup class="footnote-ref" id="fnref-16"><a href="#fn-16" title="Примечание 16">[16]</a></sup>.</li></ol>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/stertye-arseny.jpg" alt="Повзрослевший Арсений Персунов («Сеня») — вторичная личность, воспитанная после стирания Мажора («Семён-Одиночка — Осколок памяти»)" loading="lazy"><figcaption>Повзрослевший Арсений Персунов («Сеня») — вторичная личность, воспитанная после стирания Мажора («Семён-Одиночка — Осколок памяти»)</figcaption></figure>
+<h2 id="izvestnye-styortye-v-syuzhete">Известные стёртые в сюжете<a class="heading-anchor" href="#izvestnye-styortye-v-syuzhete" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Подтверждённые случаи стирания в вышедших сценах игры</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Первичная личность</th><th style="text-align:left">Вторичная личность</th><th style="text-align:left">Дата / контекст стирания</th><th style="text-align:left">Источник</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Гендо Икари</strong> <em>(1899 г. р.)</em></td><td style="text-align:left"><strong>Ульян Игоревич Генда</strong></td><td style="text-align:left">1946 или 1947 год — неудачный советско-японский эксперимент по ускоренному восстановлению разрушений; впоследствии стал генсеком СССР</td><td style="text-align:left">Семён-Одиночка, День 4 — Вечер. Администрация<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>; День 5 — Свечка. Ответы. Локи</td></tr><tr><td style="text-align:left"><strong>Алиса Сидорова</strong></td><td style="text-align:left"><strong><span class="redlink" title="Статья «ulyana» ещё не создана">Ульяна</span></strong> <em>(в «Осколке памяти» — Сумарокова)</em></td><td style="text-align:left">Август 1974 года — узнав о гибели брата Антона в Афганистане, ушла к порриджу в старом лагере ради мира без войны</td><td style="text-align:left">Семён-Одиночка, День 6. Ответы — Побег. Герк<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>; Ульяна-7дл — Истинная концовка<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>; Лена-Френдзона, День 5 — Старый лагерь<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup></td></tr><tr><td style="text-align:left"><strong>Мария Трофимова</strong> <em>(мать <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span>)</em></td><td style="text-align:left"><em>(не раскрыта)</em></td><td style="text-align:left">Август 1974 года — бросилась спасать Алису Сидорову в старом лагере и сама подверглась стиранию</td><td style="text-align:left">Семён-Одиночка, День 6. Ответы — Побег. Герк<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>; Славя-Классик, День 6 — История Шурика</td></tr><tr><td style="text-align:left"><strong><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Семён Персунов (Мажор)</a></strong> <em>(1971 г. р.)</em></td><td style="text-align:left"><strong>Арсений Персунов («Сеня»)</strong></td><td style="text-align:left">9 декабря 1989 года — добровольное контролируемое стирание в шахтах под присмотром <span class="redlink" title="Статья «viola» ещё не создана">Виолы</span>, породившее РФ-фантазм</td><td style="text-align:left">Семён-7дл — концовка «7 Дней Лета»<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup>; Мику-7дл — Осколок памяти<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>; Семён-Одиночка — Осколок памяти<sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup></td></tr><tr><td style="text-align:left"><strong><span class="redlink" title="Статья «slavya» ещё не создана">Славя</span></strong> <em>(ветка)</em></td><td style="text-align:left"><strong>Феоктистова Татьяна</strong> <em>(в концовке имя зачёркнуто и вписано «Славя»)</em></td><td style="text-align:left">Июль 1989 года — стирание в шахтах после отключения «Алгоритма»</td><td style="text-align:left">Славя-Классик, День ??? — Порридж<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>; концовка «Мы будем… счастливы»<sup class="footnote-ref" id="fnref-18"><a href="#fn-18" title="Примечание 18">[18]</a></sup></td></tr><tr><td style="text-align:left"><strong>Семён-учёный</strong> <em>(Реальность-1)</em></td><td style="text-align:left"><em>(заморожен в криокапсуле)</em></td><td style="text-align:left">Шагнул в «Завесу», чтобы создать или достичь Реальности-2 с живой ИскРой-Мику</td><td style="text-align:left">Мику-7дл — концовка «Искорка»<sup class="footnote-ref" id="fnref-16"><a href="#fn-16" title="Примечание 16">[16]</a></sup></td></tr></tbody></table></div></div></div>
+<h2 id="klyuchevye-obrazy">Ключевые образы<a class="heading-anchor" href="#klyuchevye-obrazy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-major-knees.jpg" alt="Тело Семёна Персунова в шахтах сразу после стирания («Семён-7дл — концовка «7 Дней Лета»»)" loading="lazy"><figcaption>Тело Семёна Персунова в шахтах сразу после стирания («Семён-7дл — концовка «7 Дней Лета»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-old-photo.jpg" alt="Фотография Алисы Сидоровой из старого лагеря 1974 года («Лена-Френдзона, День 5 — Старый лагерь»)" loading="lazy"><figcaption>Фотография Алисы Сидоровой из старого лагеря 1974 года («Лена-Френдзона, День 5 — Старый лагерь»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-senya-miku.jpg" alt="Реабилитация Сени под опекой волонтёрки Мику («Мику-7дл — Осколок памяти»)" loading="lazy"><figcaption>Реабилитация Сени под опекой волонтёрки Мику («Мику-7дл — Осколок памяти»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-arseny.jpg" alt="Повзрослевший Арсений Персунов («Семён-Одиночка — Осколок памяти»)" loading="lazy"><figcaption>Повзрослевший Арсений Персунов («Семён-Одиночка — Осколок памяти»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-farewell.jpg" alt="Арсений у могилы прежней личности («Семён-Одиночка — Осколок памяти»)" loading="lazy"><figcaption>Арсений у могилы прежней личности («Семён-Одиночка — Осколок памяти»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/stertye-slavya-hospital.jpg" alt="Стёртая Славя в палате («Славя-Классик — концовка «Мы будем… счастливы»»)" loading="lazy"><figcaption>Стёртая Славя в палате («Славя-Классик — концовка «Мы будем… счастливы»»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali-i-raskhozhdeniya">Примечательные детали и расхождения<a class="heading-anchor" href="#primechatelnye-detali-i-raskhozhdeniya" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Уточнения канона и противоречия между сценами</div><div class="wiki-callout-body"><ul><li><strong>Побочное стирание и судьба Анны Трофимовой.</strong> Младшая сестра Марии Трофимовой успела выбраться из катакомб в 1974 году, однако контакт с туманом уже запустил необратимую утрату чувств; не желая оказаться «со стеклянными глазами в центре социальной реабилитации», она покончила с собой, оставив две аудиокассеты<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li><strong>Уточнение об остановке изменений внешности.</strong> В одном разговоре в «Лена-Френдзона» Лена замечает, что у Ульяны не менялась даже причёска<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. Однако в других сценах речь идёт именно об остановке <strong>возрастных изменений</strong> организма до достижения исходного возраста, а не о неизменности стрижки или бытовой внешности<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>.</li><li><strong>Год стирания Гендо Икари.</strong> В справочной сноске учебника указаны годы первичной личности <code>1899 – 1946</code><sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>, а в тексте параграфа днём позже — завершение эксперимента в <code>1947</code> году.</li><li><strong>Символическая судьба первичной личности.</strong> Вторичная личность не хранит памяти о прошлом владельце тела, а подтвердить, продолжает ли стёртый жить в сотворённом <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазме</a>, невозможно: <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> прямо относит утешительные рассказы об этом к <em>«мифологии ЦСР»</em><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> — субстанция, вызывающая стирание личности.</li><li><a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a> — миры, рождающиеся ценой стирания.</li><li><a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a> — взаимодействие синдрома и порриджа (почему гости неуязвимы, а хосты слабеют).</li><li><a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a> — двойник в параллельном мире (не путать со вторичной личностью стёртого).</li><li><span class="redlink" title="Статья «ulyana» ещё не создана">Ульяна</span> и <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — главные сюжетные истории, связанные со стиранием.</li><li><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a> — система реабилитации стёртых и учёта вторичных документов.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Ульяна-7дл — Истинная концовка («Так не бывает»). <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Мику-7дл — Осколок памяти. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-Одиночка, День 6. Ответы — Побег. Герк. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-Одиночка, День 6. Ответы — Желание. Герк. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Лена-Френдзона, День 5 — Старый лагерь. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Ульяна-7дл, День 7 — Отъезд. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Ульяна-7дл — Осколок памяти. <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Семён-Одиночка — Осколок памяти. <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Семён-7дл, День 4 — Завтрак. <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Лена-Френдзона, День 5 — Ужин. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li><li id="fn-14">Ольга-7дл — Осколок памяти. <a class="footnote-backref" href="#fnref-14" title="Назад к тексту">↩</a></li><li id="fn-15">Семён-Одиночка, День 4 — Вечер. Администрация. <a class="footnote-backref" href="#fnref-15" title="Назад к тексту">↩</a></li><li id="fn-16">Мику-7дл — концовка «Искорка» (включая послесловие). <a class="footnote-backref" href="#fnref-16" title="Назад к тексту">↩</a></li><li id="fn-17">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-17" title="Назад к тексту">↩</a></li><li id="fn-18">Славя-Классик — концовка «Мы будем… счастливы». <a class="footnote-backref" href="#fnref-18" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Стёртые</strong>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/realnosti-i-materiya.html">Реальности и материя</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/peremeshchenie-soznaniya.html">
+              Перемещение сознания <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#mekhanizm-stiraniya-i-neobratimost" data-toc-target="mekhanizm-stiraniya-i-neobratimost">Механизм стирания и необратимость</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#fenomen-ostanovki-stareniya" data-toc-target="fenomen-ostanovki-stareniya">Феномен остановки старения</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#reabilitatsiya-v-tssr-dokumenty-i-obshchestvo" data-toc-target="reabilitatsiya-v-tssr-dokumenty-i-obshchestvo">Реабилитация в ЦСР, документы и общество</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#izvestnye-styortye-v-syuzhete" data-toc-target="izvestnye-styortye-v-syuzhete">Известные стёртые в сюжете</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy" data-toc-target="klyuchevye-obrazy">Ключевые образы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali-i-raskhozhdeniya" data-toc-target="primechatelnye-detali-i-raskhozhdeniya">Примечательные детали и расхождения</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (23)</a>
+        <span>•</span>
+        <span>Категорий: 17</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

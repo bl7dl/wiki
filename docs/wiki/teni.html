@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тени — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Заблудившиеся души, навсегда застрявшие на Старой Дороге: как путник становится Тенью, связь с Огоньками у Озера и происхождение Юли из коллективного сознания Теней.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 23</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тоник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="teni" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Тени</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/pograniche.html">Пограничье</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Тени</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~4 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Тень, Потерявшиеся тени, Заблудившиеся души</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Тени</div>
+        <div class="pi-subtitle">Заблудившиеся души Старой Дороги</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Руки Теней</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Пустота</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Юля</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/teni-hands2.jpg" alt="Тени — Руки Теней" loading="lazy">
+          <figcaption class="pi-caption">Руки застрявшей на Дороге Тени с корабликом-Огоньком («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/teni-emptiness.jpg" alt="Тени — Пустота" loading="lazy">
+          <figcaption class="pi-caption">Вневременная пустота пограничья («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/yulya-silhouette.jpg" alt="Тени — Юля" loading="lazy">
+          <figcaption class="pi-caption">Силуэт Юли — проводницы, порождённой Дорогой из множества Теней</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Место обитания</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старая Дорога</a> (пограничье)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Точка контакта с миром</div>
+          <div class="pi-data-value">«Вестибюль» аномальной зоны у скрытого Озера</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Связи с другими понятиями</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Коллективное порождение</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> (проводница душ)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанный ритуал</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a> (зажигают свечи и собирают кораблики)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные понятия</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>, <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>, <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Поэтому тебе не место на Старой Дороге. Она тебя никуда не приведёт, ведь у тебя нет конечной цели. Такие, как ты, застревают тут навечно, становясь Тенями.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Юля</strong>, Семён-Одиночка, День 6. Ответы — Старая Дорога. Локи
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#kak-putnik-stanovitsya-tenyu">Как путник становится Тенью</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#vzaimodeystvie-s-materialnym-mirom-i-ogonkami">Взаимодействие с материальным миром и Огоньками</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#proiskhozhdenie-yuli-iz-teney">Происхождение Юли из Теней</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy">Ключевые образы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali">Примечательные детали</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Тени</strong> <em>(внутриигровой термин)</em> — заблудившиеся души умерших людей или самовольных путников, которые не нашли себе нового мира (<a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазма</a> или <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванка</a>) и <strong>навсегда застряли на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a></strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="kak-putnik-stanovitsya-tenyu">Как путник становится Тенью<a class="heading-anchor" href="#kak-putnik-stanovitsya-tenyu" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Отсутствие конечной цели.</strong> <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старая Дорога</a> устроена так, что выводит человека туда, куда он всем сердцем желает прийти. Если же путник не имеет цели или колеблется между жизнью и смертью, Дорога раз за разом возвращает его в исходную точку, пока он не застревает в пограничье навсегда<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Утрата времени, памяти и вопросов.</strong> В концовке <code>Лена-Френдзона — концовка «Потерявшиеся тени»</code> превращение в Тень показано изнутри<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>:<ul><li>пропадает ощущение расстояния, скорости и времени;</li><li>размываются воспоминания о прошлом и о собственных желаниях;</li><li>любые вопросы начинают пугать и вытесняются простым автоматическим действием — заботой о корабликах-<a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньках</a> (<em>«Зажечь свечу. Отнести кораблик. Зажечь. Отнести»</em>)<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li></ul></li></ul>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/teni-hands1.jpg" alt="Ещё живые руки путника, подхватывающие погасший кораблик до окончательного превращения в Тень («Лена-Френдзона — концовка «Потерявшиеся тени»»)" loading="lazy"><figcaption>Ещё живые руки путника, подхватывающие погасший кораблик до окончательного превращения в Тень («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption></figure>
+<h2 id="vzaimodeystvie-s-materialnym-mirom-i-ogonkami">Взаимодействие с материальным миром и Огоньками<a class="heading-anchor" href="#vzaimodeystvie-s-materialnym-mirom-i-ogonkami" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Несмотря на бесплотность, Тени способны соприкасаться с реальностью в единственной особой области — в <strong>«вестибюле»</strong> <em>(условное обозначение сообщества)</em> аномальной зоны у скрытого лесного Озера под «Совёнком»<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p>
+<ul><li><strong>Перенос корабликов.</strong> Запущенные людьми откуда угодно кораблики-<a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a> Тени подсознательно перемещают к <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a> и собирают в общую флотилию у Озера<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li><strong>Зажигание свечей.</strong> Именно Тени зажигают свечу на каждом кораблике — независимо от того, поджигал ли её сам человек, — пытаясь помочь заблудившимся путникам отыскать путь (<em>«Я хочу, чтобы ни один кораблик не был одинок»</em>)<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li></ul>
+<h2 id="proiskhozhdenie-yuli-iz-teney">Происхождение Юли из Теней<a class="heading-anchor" href="#proiskhozhdenie-yuli-iz-teney" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Связь Теней с Юлей и её главная задача</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>В ветке <span class="redlink" title="Статья «semen-7dl» ещё не создана">Семён-7дл</span> хранительница пограничья <strong><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a></strong> прямо отвечает на вопрос <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажора</a> о собственной природе<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>:</p>
+<blockquote class="wiki-blockquote"><p><em>«— Кто ты такая?</em> <em>— Я – часть Старой Дороги.</em> <em>— Ты что-то вроде её разума?</em> <em>— Нет же! Меня породила Старая Дорога.</em> <em>— Породила?</em> <em>— Из теней, которые здесь заблудились».</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></p></blockquote>
+<ul><li><strong>Природа коллективного сознания.</strong> Поскольку Юля сложена из множества человеческих душ-Теней, она способна вести себя совершенно по-разному в разных рутах — от сочувствующей и спокойной проводницы до ехидной или холодной стражницы.</li><li><strong>Сведение числа Теней к минимуму.</strong> Одна из ключевых задач Юли — своевременно провожать души умерших в подходящие миры к их <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванкам</a> и <strong>удерживать число Теней как можно меньшим</strong>, не позволяя новым путникам надолго задерживаться на Дороге без цели (именно поэтому она вмешивается в судьбу <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a> в <code>Семён-Одиночка</code> и предлагает ему второй шанс)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li></ul></div></div>
+<h2 id="klyuchevye-obrazy">Ключевые образы<a class="heading-anchor" href="#klyuchevye-obrazy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/teni-hands1.jpg" alt="Живой путник находит кораблик на Дороге («Лена-Френдзона — концовка «Потерявшиеся тени»»)" loading="lazy"><figcaption>Живой путник находит кораблик на Дороге («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/teni-hands2.jpg" alt="Превращение в Тень: вечная работа с Огоньками («Лена-Френдзона — концовка «Потерявшиеся тени»»)" loading="lazy"><figcaption>Превращение в Тень: вечная работа с Огоньками («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/teni-emptiness.jpg" alt="Вневременная пустота пограничья («Лена-Френдзона — концовка «Потерявшиеся тени»»)" loading="lazy"><figcaption>Вневременная пустота пограничья («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/teni-seashore.jpg" alt="Сумрачное побережье, где собираются Тени («Лена-Френдзона — концовка «Потерявшиеся тени»»)" loading="lazy"><figcaption>Сумрачное побережье, где собираются Тени («Лена-Френдзона — концовка «Потерявшиеся тени»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-road.jpg" alt="Пустынное шоссе Старой Дороги («Семён-7дл, День 7 — Там, где всё началось»)" loading="lazy"><figcaption>Пустынное шоссе Старой Дороги («Семён-7дл, День 7 — Там, где всё началось»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/yulya-silhouette.jpg" alt="Силуэт Юли — проводницы, сложенной из Теней" loading="lazy"><figcaption>Силуэт Юли — проводницы, сложенной из Теней</figcaption></figure></div>
+<h2 id="primechatelnye-detali">Примечательные детали<a class="heading-anchor" href="#primechatelnye-detali" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Не путать Теней со стёртыми</div><div class="wiki-callout-body"><ul><li><strong><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртый</a></strong> остаётся физически живым телом в материальном мире, чью личность полностью извлёк <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>. <strong>Тень</strong> — бесплотная душа, застрявшая именно на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a> без цели.</li><li>В отдельных легендах и сказках рутов (например, упоминание «призраков тех, кто однажды забрался слишком далеко во владения Тени» в <span class="redlink" title="Статья «miku-7dl» ещё не создана">Мику-7дл</span>)<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup> слово «Тень» звучит как фольклорный образ, однако к самим обитателям Старой Дороги это упоминание относится лишь метафорически.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> — пограничное пространство, в котором застревают Тени.</li><li><a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> — хранительница Дороги, порождённая из заблудившихся Теней.</li><li><a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a> — кораблики, свечи на которых зажигают Тени.</li><li><a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a> — цель посмертного перехода, до которой Тени так и не добрались.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Семён-Одиночка, День 6. Ответы — Старая Дорога. Локи. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Лена-Френдзона — концовка «Потерявшиеся тени». <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Ульяна-7дл, День 6 — Огоньки. Карьер. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Мику-7дл, День 7 — Сон. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Тени</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/pograniche.html">Пограничье</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/peremeshchenie-soznaniya.html">
+              Перемещение сознания <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#kak-putnik-stanovitsya-tenyu" data-toc-target="kak-putnik-stanovitsya-tenyu">Как путник становится Тенью</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#vzaimodeystvie-s-materialnym-mirom-i-ogonkami" data-toc-target="vzaimodeystvie-s-materialnym-mirom-i-ogonkami">Взаимодействие с материальным миром и Огоньками</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#proiskhozhdenie-yuli-iz-teney" data-toc-target="proiskhozhdenie-yuli-iz-teney">Происхождение Юли из Теней</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy" data-toc-target="klyuchevye-obrazy">Ключевые образы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali" data-toc-target="primechatelnye-detali">Примечательные детали</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (23)</a>
+        <span>•</span>
+        <span>Категорий: 17</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

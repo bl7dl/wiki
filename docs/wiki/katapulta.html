@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Катапульта — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Механизм досрочного отторжения (вылета) ПСР-гостя из тела носителя до окончания лагерной смены: почему в начале недели катапульта опасна для хоста, прецедент лета 1988 года, роль Слави на 6-й день и отличие от отлёта в 7-й день.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 23</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тоник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="katapulta" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Катапульта</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/peremeshchenie-soznaniya.html">Перемещение сознания</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Катапульта</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~5 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Катапультная концовка, Досрочный выход, Выброс гостя</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Катапульта</div>
+        <div class="pi-subtitle">Досрочный выход ПСР-гостя</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Побег</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Лодочная</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Возврат</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/katapulta-backdoor.jpg" alt="Катапульта — Побег" loading="lazy">
+          <figcaption class="pi-caption">Открытые ворота лагеря в ночь 6-го дня («Ольга-7дл, День 6 — Катапульта»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/katapulta-boathouse.jpg" alt="Катапульта — Лодочная" loading="lazy">
+          <figcaption class="pi-caption">Закатная лодочная станция — место ряда сцен катапульты («Ульяна-7дл / Славя-7дл, День 6 — Катапульта»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/katapulta-winter-park.jpg" alt="Катапульта — Возврат" loading="lazy">
+          <figcaption class="pi-caption">Возвращение сознания к исходной точке пролога («Ольга-7дл, День 6 — Катапульта»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой (название ивентов «День 6 — Катапульта»)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Суть явления</div>
+          <div class="pi-data-value">Выход <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР-гостя</a> из тела хоста до истечения смены</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Безопасное окно</div>
+          <div class="pi-data-value">Ближе к концу недели (6-й день смены)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Связи с другими понятиями</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевой прецедент</div>
+          <div class="pi-data-value">Досрочный вылет гостя на 6-й день летом 1988 года</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Посредница в рутах</div>
+          <div class="pi-data-value"><span class="redlink" title="Статья «slavya» ещё не создана">Славя</span> (большинство сцен 6-го дня)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные понятия</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>, <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>, <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>, <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Выкидывать их сразу же при появлении, рискуя остаться овощем?»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Семён Персунов (Мажор)</strong>, Семён-7дл, День 7 — День
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#zakon-tyazhesti-chem-dalshe-v-smenu-tem-legche">Закон тяжести: «чем дальше в смену, тем легче»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#pretsedent-leta-1988-goda">Прецедент лета 1988 года</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#katapulta-v-syuzhete-i-otlichie-ot-otlyota-v-7-y-den">Катапульта в сюжете и отличие от отлёта в 7-й день</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy">Ключевые образы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali">Примечательные детали</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Катапульта</strong> <em>(внутриигровое название серии ивентов <code>День 6 — Катапульта</code> в разных рутах)</em> — досрочный выход (или принудительное отторжение) <strong><a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР-гостя</a></strong> из тела носителя <em>(условный термин сообщества — <strong>хост</strong>)</em> раньше естественного завершения лагерной смены<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>В отличие от штатного отлёта в конце 7-го дня, катапульта представляет собой преждевременный разрыв связи между сознанием пришельца и разумом хозяина тела, возвращающий гостя к исходной точке его пролога<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<h2 id="zakon-tyazhesti-chem-dalshe-v-smenu-tem-legche">Закон тяжести: «чем дальше в смену, тем легче»<a class="heading-anchor" href="#zakon-tyazhesti-chem-dalshe-v-smenu-tem-legche" aria-label="Ссылка на раздел">¶</a></h2>
+<p>В основе механики катапульты лежит постепенная адаптация нервной системы носителя к новому гостю:</p>
+<ul><li><strong>Первые дни смены — смертельный риск.</strong> Когда новый гость только занимает тело, нервная система <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажора</a> переживает тяжёлую перестройку и совмещение с чужим сознанием. Попытка принудительно выбросить пришельца в начале недели грозит хозяину необратимым распадом рассудка — Мажор прямо формулирует это в мыслях: <em>«Выкидывать их сразу же при появлении, рискуя остаться овощем?»</em><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup></li><li><strong>Ближе к концу смены — минимальные последствия.</strong> По мере привыкания сопротивление падает, и чем ближе к штатному дню отлёта, тем легче хост переносит досрочный уход гостя.</li></ul>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/katapulta-bus-night.jpg" alt="Ночной автобус маршрута «410» — образ ухода между мирами («Коммон-рут»)" loading="lazy"><figcaption>Ночной автобус маршрута «410» — образ ухода между мирами («Коммон-рут»)</figcaption></figure>
+<h2 id="pretsedent-leta-1988-goda">Прецедент лета 1988 года<a class="heading-anchor" href="#pretsedent-leta-1988-goda" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Ключевое открытие <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> сделал во время пятой смены — летом <strong>1988 года</strong><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>:</p>
+<ul><li>Увидев, что гость 1988 года сблизился с <span class="redlink" title="Статья «lena» ещё не создана">Леной</span>, Мажор нарушил собственный запрет и в ночь на 6-й день насильно обрушил на пришельца поток воспоминаний об <span class="redlink" title="Статья «olga» ещё не создана">Ольге Дмитриевне</span><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li>Столкнувшись с чужой памятью и давлением хозяина, гость вылетел досрочно — на <strong>6-й день</strong> (позднее Ольга с тревогой вспоминает этот эпизод в <code>Семён-Одиночка, День 5 — Отбой. Ответы. Дрищ</code>: <em>«Только второго досрочного выхода нам не хватало…»</em>)<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li>Сам Мажор при этом <strong>не испытал тяжёлых последствий</strong> для рассудка. Из этого опыта он вынес правило: к шестому дню катапульта относительно безопасна для него, поэтому в новых сменах он не видит особой угрозы в том, чтобы отпустить гостя на 6-й день, если тот сам решится уйти (в том числе после разговора со <span class="redlink" title="Статья «slavya» ещё не создана">Славей</span>).</li></ul>
+<h2 id="katapulta-v-syuzhete-i-otlichie-ot-otlyota-v-7-y-den">Катапульта в сюжете и отличие от отлёта в 7-й день<a class="heading-anchor" href="#katapulta-v-syuzhete-i-otlichie-ot-otlyota-v-7-y-den" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Сцены катапульты на 6-й день и разница между катапультой и финалом смены</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><ol><li><strong>Сцены <code>День 6 — Катапульта</code>.</strong> Во многих ветках (<code>Мику-7дл</code>, <code>Мику-Диджей</code>, <code>Алиса-7дл</code>, <code>Славя-7дл</code>, <code>Лена-7дл</code>, <code>Ольга-7дл</code>) на 6-й день происходит разговор со <span class="redlink" title="Статья «slavya» ещё не создана">Славей</span>, открывающий развилку: остаться до конца смены или попытаться вернуться домой раньше срока.<ul><li>В обновлённой сцене <code>Ольга-7дл, День 6 — Катапульта</code> Славя не читает лекций о диагнозе, а лишь даёт понять, что знает, кто Семён на самом деле, и пытается удержать его от бегства (<em>«Ты хороший человек. Но убежав от неё, лучше тебе не станет»</em>)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Если герой всё же срывается в лес с умирающим щенком Пиратом, связь обрывается, и сознание отбрасывает его обратно к зимнему парку (или иной исходной точке пролога)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li>В ветке <span class="redlink" title="Статья «semen-odinochka» ещё не создана">Семён-Одиночка</span> (линия <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a>) Мажор и гость вступают в открытый спор, где хозяин угрожает выбросить пришельца (<em>«Я просто выкину тебя из головы, как прошлогоднего придурка!»</em>), пока конфликт не прерывает <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> и не разделяет их прямо на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li></ul></li><li><strong>Принципиальное отличие от отлёта в 7-й день.</strong> Когда истекает полная неделя (7-й день) и гость уходит естественным образом — это <strong>не катапульта</strong>, а штатное завершение визита с выходом на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старую Дорогу</a> и последующим переходом в <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванка</a> или <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазм</a>.</li></ol></div></div>
+<h2 id="klyuchevye-obrazy">Ключевые образы<a class="heading-anchor" href="#klyuchevye-obrazy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/katapulta-backdoor.jpg" alt="Ночные ворота за территорией лагеря («Ольга-7дл, День 6 — Катапульта»)" loading="lazy"><figcaption>Ночные ворота за территорией лагеря («Ольга-7дл, День 6 — Катапульта»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/katapulta-boathouse.jpg" alt="Закатная лодочная станция («Ульяна-7дл / Славя-7дл, День 6 — Катапульта»)" loading="lazy"><figcaption>Закатная лодочная станция («Ульяна-7дл / Славя-7дл, День 6 — Катапульта»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/katapulta-bus-night.jpg" alt="Ночной автобус «410» («Коммон-рут»)" loading="lazy"><figcaption>Ночной автобус «410» («Коммон-рут»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/katapulta-winter-park.jpg" alt="Возвращение к зимнему парку после обрыва связи («Ольга-7дл, День 6 — Катапульта»)" loading="lazy"><figcaption>Возвращение к зимнему парку после обрыва связи («Ольга-7дл, День 6 — Катапульта»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali">Примечательные детали<a class="heading-anchor" href="#primechatelnye-detali" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Различия между редакциями сцен катапульты</div><div class="wiki-callout-body"><ul><li>В разных рутах сцены <code>День 6 — Катапульта</code> заметно различаются по объёму объяснений. В более старых редакциях (<code>Алиса-7дл</code>, <code>Мику-7дл</code>, <code>Мику-Диджей</code>) <span class="redlink" title="Статья «slavya» ещё не создана">Славя</span> напрямую показывает брошюру В. Ц. Коллайдер о <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдроме ПСР</a> и предлагает герою <em>«просто захотеть»</em> проснуться в своём мире<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup><sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li><li>В переписанных сценах (<code>Ольга-7дл</code>, <code>Лена-7дл</code>) акцент смещён на эмоциональный выбор героя: механика не разжёвывается, а сам уход показан как попытка бегства от ответственности и отношений.</li><li>В отдельных ранних эпизодах <code>Коммон-рута</code> встречаются также комические «катапультные» развилки, работающие как художественная условность и пасхалка для давних читателей.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a> — природа подселения и причина перегрузки нервной системы носителя.</li><li><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — хост, открывший безопасное окно катапульты летом 1988 года.</li><li><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> — пространство, через которое сознание покидает тело при завершении смены.</li><li><a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a> — полный контекст смены 1988 года.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Ольга-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Славя-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Лена-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-7дл, День 7 — День. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-7дл, День 6 — Воспоминание. 1988. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-Одиночка, День 5 — Отбой. Ответы. Дрищ. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Семён-Одиночка, День 6. Ответы — Конфликт. Дрищ. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Алиса-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Мику-7дл, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Мику-Диджей, День 6 — Катапульта. <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Катапульта</strong>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/peremeshchenie-soznaniya.html">Перемещение сознания</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/peremeshchenie-soznaniya.html">
+              Перемещение сознания <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#zakon-tyazhesti-chem-dalshe-v-smenu-tem-legche" data-toc-target="zakon-tyazhesti-chem-dalshe-v-smenu-tem-legche">Закон тяжести: «чем дальше в смену, тем легче»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#pretsedent-leta-1988-goda" data-toc-target="pretsedent-leta-1988-goda">Прецедент лета 1988 года</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#katapulta-v-syuzhete-i-otlichie-ot-otlyota-v-7-y-den" data-toc-target="katapulta-v-syuzhete-i-otlichie-ot-otlyota-v-7-y-den">Катапульта в сюжете и отличие от отлёта в 7-й день</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy" data-toc-target="klyuchevye-obrazy">Ключевые образы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali" data-toc-target="primechatelnye-detali">Примечательные детали</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (23)</a>
+        <span>•</span>
+        <span>Категорий: 17</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

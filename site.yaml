@@ -15,7 +15,7 @@ sections:
     name: "Персонажи"
     short: "Персонажи"
     icon: "☺"
-    description: "Семён и его роли (Локи, Герк, Дрищ, Мажор), главные героини, а также Саныч, Виола, Шурик, Тоник и другие обитатели лагеря."
+    description: "Семён и его роли (Локи, Герк, Дрищ, Мажор), главные героини, а также Саныч, Виола, Шурик, Электроник, Тоник и другие обитатели лагеря."
   - id: routes
     name: "Сюжет, руты и разборы"
     short: "Руты и разборы"
@@ -82,12 +82,8 @@ nav:
   - label: "Персонажи"
     section: characters
     items:
-      - slug: loki
-        text: "Локи"
-      - slug: gerk
-        text: "Герк"
-      - slug: drishch
-        text: "Дрищ"
+      - slug: gld
+        text: "ГЛД (Герк, Локи, Дрищ)"
       - slug: mazhor
         text: "Мажор"
       - slug: alisa
@@ -111,7 +107,9 @@ nav:
       - slug: shurik
         text: "Шурик"
       - slug: elektronik
-        text: "Электроник (Тоник)"
+        text: "Электроник"
+      - slug: tonik
+        text: "Тоник"
       - slug: katushka
         text: "Катушка"
   - label: "Сюжет и разборы"
@@ -212,12 +210,8 @@ navboxes:
     groups:
       - label: "Семён и его роли"
         items:
-          - slug: loki
-            text: "Локи"
-          - slug: gerk
-            text: "Герк"
-          - slug: drishch
-            text: "Дрищ"
+          - slug: gld
+            text: "ГЛД (Герк, Локи, Дрищ)"
           - slug: mazhor
             text: "Мажор"
       - label: "Героини"
@@ -245,7 +239,9 @@ navboxes:
           - slug: shurik
             text: "Шурик"
           - slug: elektronik
-            text: "Электроник (Тоник)"
+            text: "Электроник"
+          - slug: tonik
+            text: "Тоник"
           - slug: katushka
             text: "Катушка"
           - slug: zhenya

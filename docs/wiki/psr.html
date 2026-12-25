@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПСР — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Феномен Представителей сопряжённой реальности и синдром ПСР: истинная причина через выход на Старую Дорогу, механика подселений, разрушение нейронных связей носителя, возрастные риски и известные случаи в «7 Дней Лета: Lost Alpha».">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 23</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тоник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="psr" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>ПСР</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/peremeshchenie-soznaniya.html">Перемещение сознания</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">ПСР</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~9 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Синдром ПСР, Представитель сопряжённой реальности, Хост, Гость, Подселенец</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">ПСР</div>
+        <div class="pi-subtitle">Представитель сопряжённой реальности / синдром ПСР</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">ЦСР</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Носитель</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Замещение</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/psr-corridor.jpg" alt="ПСР — ЦСР" loading="lazy">
+          <figcaption class="pi-caption">Отделение коррекции в Центре социальной реабилитации («Коммон-рут, День 0»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/psr-beach-lena.jpg" alt="ПСР — Носитель" loading="lazy">
+          <figcaption class="pi-caption">Мажор признаётся Лене в своём диагнозе («Семён-7дл, День 6 — Смирение»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/psr-alisa-family.jpg" alt="ПСР — Замещение" loading="lazy">
+          <figcaption class="pi-caption">Удочерение Алисы после полного детского замещения («Алиса-Диджей — Истинная концовка («По ту сторону»)»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой (расшифровка: «Представитель сопряжённой реальности»)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Условные обозначения</div>
+          <div class="pi-data-value">«Хост» (носитель синдрома), «гость» (пришелец)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Причина синдрома</div>
+          <div class="pi-data-value">Проход через «Чёрный ход» <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Последствия и связи</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Наблюдение и учёт</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>, <span class="redlink" title="Статья «viola» ещё не создана">Виола</span></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Эффект для носителя</div>
+          <div class="pi-data-value">Необратимая гибель нейронных связей при каждом визите гостя</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные понятия</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>, <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>, <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Синдром ПСР – отвратительная вещь. От первого лица наблюдать, как кто-то управляет твоим телом, не слишком-то весело.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Семён Персунов (Мажор)</strong>, Семён-7дл, День 2 — Цена жизни
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#status-yavleniya-v-sssr-i-v-rf-fantazme">Статус явления в СССР и в РФ-фантазме</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#prichiny-vozniknoveniya-sindroma">Причины возникновения синдрома</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#mekhanika-podseleniya-prebyvaniya-i-degradatsii">Механика подселения, пребывания и деградации</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#izvestnye-nositeli-sindroma-psr">Известные носители синдрома ПСР</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy">Ключевые образы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>ПСР</strong> (<em>внутриигровая аббревиатура — <strong>«Представитель сопряжённой реальности»</strong></em>) — термин вселенной <strong>«7 Дней Лета: Lost Alpha»</strong>, имеющий сразу два значения:</p>
+<ol><li><strong>Пришелец (гость)</strong> — сознание умершего человека из другой реальности <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a>, временно (а в редких случаях — постоянно) занимающее тело живого двойника в этом мире<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Синдром ПСР</strong> — редкое и неизлечимое состояние человека-носителя <em>(в сообществе также используется условный термин <strong>«хост»</strong>)</em>, при котором его разум превращается в «приёмник», перехватывающий чужие души со <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a> и постепенно разрушающийся от череды подселений<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li></ol>
+<h2 id="status-yavleniya-v-sssr-i-v-rf-fantazme">Статус явления в СССР и в РФ-фантазме<a class="heading-anchor" href="#status-yavleniya-v-sssr-i-v-rf-fantazme" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Открытое медицинское явление в нулевой реальности.</strong> В СССР <em>(нулевой реальности — условное обозначение сообщества)</em> синдром ПСР редок, но совершенно не секретен<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Им занимается <strong><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">Центр социальной реабилитации (ЦСР)</a></strong>, издаются учебные и памятные брошюры — в частности, <em>«Что делать, если у вашего ребёнка синдром ПСР»</em> за авторством В. Ц. Коллайдер<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>. В народе таких людей называют «бесноватыми» или «одержимыми»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li><li><strong>Обмен технологиями и идеями.</strong> Поскольку гости приходят из параллельных миров с иным путём развития, советские специалисты внимательно отслеживают и копируют попадающие к ним образцы техники<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. Так, в учебнике описывается случай 1980 года, когда советские учёные восстановили схему электронного устройства, полученного при контакте с ПСР — оно оказалось простой детской игрушкой наподобие тамагочи<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>.</li><li><strong>В РФ-фантазме.</strong> В <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазме</a>, порождённом <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажором</a> 9 декабря 1989 года, понятия о синдроме ПСР не существует: редким пациентам, всё же столкнувшимся с этим явлением, ставят диагноз <em>диссоциативного расстройства идентичности</em><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li></ul>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/psr-csr-ext.jpg" alt="Здание Центра социальной реабилитации, куда попадают пациенты с синдромом ПСР и стёртые («Коммон-рут, День 0»)" loading="lazy"><figcaption>Здание Центра социальной реабилитации, куда попадают пациенты с синдромом ПСР и стёртые («Коммон-рут, День 0»)</figcaption></figure>
+<h2 id="prichiny-vozniknoveniya-sindroma">Причины возникновения синдрома<a class="heading-anchor" href="#prichiny-vozniknoveniya-sindroma" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Официальная гипотеза врачей.</strong> Медицина в «Совёнке» знает о синдроме лишь частично. По словам <span class="redlink" title="Статья «viola» ещё не создана">Виолы</span>, ключевыми факторами считаются <strong>детский возраст</strong>, <strong>сильный стресс</strong> (всплески синдрома наблюдаются во время войн) и возможная <strong>генетическая предрасположенность</strong>, однако истинная первопричина врачам неясна<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Истинная причина.</strong> В действительности существует <strong>единственный способ</strong> стать хостом: <strong>выйти на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старую Дорогу</a> неправильным путём</strong> — через <strong><a class="wikilink" href="../wiki/doroga.html#chyornyy-khod" data-preview-slug="doroga">«Чёрный ход»</a></strong> внутри аномальной зоны у <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a>, пробив невидимый <strong><a class="wikilink" href="../wiki/doroga.html#barer" data-preview-slug="doroga">Барьер</a></strong> на сильном эмоциональном всплеске<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>. Штатный выход через «вестибюль» у Озера по <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огонькам</a> гарантированно <strong>не</strong> даёт синдрома ПСР; «невежливый» же проход в обход правил обращает путника в приёмник чужих душ<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</li></ul>
+<blockquote class="wiki-blockquote"><p><em>«Старая Дорога не любит невежливых путников. Поэтому все, кто решил прийти в гости без спроса, сами начинают принимать гостей».</em> — <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> (<code>Лена-Френдзона — концовка «Никто никогда...»</code>)</p></blockquote>
+<h2 id="mekhanika-podseleniya-prebyvaniya-i-degradatsii">Механика подселения, пребывания и деградации<a class="heading-anchor" href="#mekhanika-podseleniya-prebyvaniya-i-degradatsii" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Как работают визиты гостей и почему разрушается разум хоста</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><ol><li><strong>Перехват умерших душ.</strong> Все ПСР-гости погибают в своём исходном мире прежде, чем попасть в тело носителя<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>. Когда <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> ведёт душу умершего по <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a> к его постоянному <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванку</a>, открытый приёмник-хост способен «утащить» её в собственное сознание раньше срока<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. При этом <strong>каждый новый гость — это другой человек</strong>: гости никогда не повторяются<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>.</li><li><strong>Положение хозяина во время визита.</strong> Носитель не исчезает бесследно: он вынужден от первого лица наблюдать, как кто-то чужой управляет его телом, и даже <strong>ощущать чужие эмоции</strong><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. В зависимости от ситуации хост может оставаться немым наблюдателем, подавать сигналы в качестве «внутреннего голоса», делиться обрывками воспоминаний или — при достаточном напряжении и опыте — провоцировать досрочное отторжение гостя (<strong><a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">катапульту</a></strong>).</li><li><strong>Длительность пребывания.</strong> Стандартный визит длится не дольше <strong>недели</strong> (одна лагерная смена), после чего гость уходит обратно на Дорогу — либо возвращается домой в рамках отката, либо продолжает путь к собственному <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванку</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. В единичных случаях ПСР остаётся в теле навсегда: при добровольной уступке хозяина или полном подавлении детской психики<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>.</li><li><strong>Разрушение нейронных связей.</strong> Каждое новое подселение необратимо <strong>убивает часть нейронных связей</strong> носителя<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>. Со временем мозг хоста деградирует вплоть до полного распада личности («разжижения мозга» / состояния «овоща»): в разговоре с <span class="redlink" title="Статья «ulyana» ещё не создана">Ульяной</span> <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> отводит себе не больше полутора лет жизни<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. Именно поэтому в «Совёнке» персонал старается <strong>не раскрывать гостю правду с порога</strong> и постоянно занимает его лагерной рутиной: <em>«Если запереть гостя наедине с самим собой, он от скуки начнёт копаться в голове. В голове носителя»</em>, ускоряя гибель хозяина<sup class="footnote-ref" id="fnref-16"><a href="#fn-16" title="Примечание 16">[16]</a></sup>.</li><li><strong>Возрастной фактор.</strong> По данным ЦСР, тяжелее всего синдром переносят маленькие дети — они чаще всего не выдерживают уже <strong>первого</strong> посещения (происходит либо полное замещение личности, либо гибель рассудка)<sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>. Подростки способны пережить несколько смен (как <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — шесть визитов к лету 1989 года). Взрослые переносят болезнь значительно легче<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup>.</li><li><strong>Особое взаимодействие с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a>.</strong><ul><li>Пришедший <strong>ПСР-гость</strong> практически неуязвим для прямого <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стирания</a> (<em>«потому что вас двое»</em> — объясняет <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герку</a> в шахтах), но побочные эффекты — притяжение и затягивание в чужие <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазмы</a> — действуют на него в несколько раз сильнее<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li>У самого <strong>хоста</strong> после нескольких подселений из-за погибших нейронных связей резко падает шанс активировать порридж: согласно старым отчётам времён Второй мировой войны, вероятность снижается уже после <strong>второго</strong> гостя у взрослых и после <strong>первого</strong> — у детей<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>. А если активация всё же удаётся, созданный <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазм</a> оказывается тяжело искажён<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</li></ul></li></ol></div></div>
+<h2 id="izvestnye-nositeli-sindroma-psr">Известные носители синдрома ПСР<a class="heading-anchor" href="#izvestnye-nositeli-sindroma-psr" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Персонаж</th><th style="text-align:left">Как получил синдром / особенности</th><th style="text-align:left">Итог в сюжете</th><th style="text-align:left">Источник</th></tr></thead><tbody><tr><td style="text-align:left"><strong><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Семён Персунов (Мажор)</a></strong></td><td style="text-align:left">Прорвал Барьер у карьера летом 1986 года после драки с Мирей</td><td style="text-align:left">Пережил 6 подселений (включая <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a>, <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a> и <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a> в разных вариациях); 9 декабря 1989 года добровольно стёрся, породив РФ-фантазм</td><td style="text-align:left">Семён-7дл, День 2 — Цена жизни<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>; День 7 — Там, где всё началось<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>; концовка «7 Дней Лета»<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup></td></tr><tr><td style="text-align:left"><strong><span class="redlink" title="Статья «alisa» ещё не создана">Алиса Двачевская</span></strong></td><td style="text-align:left">Детское замещение: 10-летняя девочка из РФ-фантазма, загадавшая маму и папу, попала в тело 7-летней пионерки</td><td style="text-align:left">Произошло <strong>полное замещение</strong>. Родные родители отказались от «чужого ребёнка» и оставили её в больнице; позже девочку удочерили Викентий и Олеся</td><td style="text-align:left">Алиса-Диджей — Истинная концовка («По ту сторону»)<sup class="footnote-ref" id="fnref-18"><a href="#fn-18" title="Примечание 18">[18]</a></sup>; Коммон-рут, День 0<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup></td></tr><tr><td style="text-align:left"><strong><span class="redlink" title="Статья «shurik» ещё не создана">Шурик</span> (Александр Трофимов)</strong></td><td style="text-align:left">Ребёнок-савант, не обладавший полноценной личностью; принял в себя полустёртого <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванка</a> из <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">техноснов</a></td><td style="text-align:left"><span class="redlink" title="Статья «viola» ещё не создана">Виола</span> стабилизировала гостя, заполнив пробелы в личности Шурика; обе половины слились в одного здорового человека с подсознательным знанием защиты от порриджа</td><td style="text-align:left"><a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a></td></tr><tr><td style="text-align:left"><strong>Сорокалетний пациент ЦСР</strong></td><td style="text-align:left">Уникальный случай: получил синдром в сорок с лишним лет</td><td style="text-align:left">Проходил регулярные осмотры в ЦСР, имел благоприятный прогноз благодаря взрослому возрасту</td><td style="text-align:left">Коммон-рут, День 0<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup></td></tr><tr><td style="text-align:left"><strong><span class="redlink" title="Статья «lena» ещё не создана">Лена</span></strong></td><td style="text-align:left">Попытка выйти на Дорогу летом 1988 года оставила сны о других мирах; в одной из веток проходит через «Чёрный ход» вслед за <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герком</a></td><td style="text-align:left">Расплата за «невежливый» вход на Старую Дорогу</td><td style="text-align:left">Лена-Френдзона — концовка «Никто никогда...»<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup></td></tr><tr><td style="text-align:left"><strong>Мальчик-кванк (ветка Мику)</strong></td><td style="text-align:left">В <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя»</a> кванк Семёна, ранее уже выходивший на Дорогу, за кадром повторно вышел на неё неправильно</td><td style="text-align:left">Повзрослев, стал хостом и принял сознание Семёна после гибели последнего в чужом теле</td><td style="text-align:left">Мику-Диджей, День 7 — Мёрзну без тебя</td></tr></tbody></table></div>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/psr-mirror-pioneer.jpg" alt="Чужое тело пионера Семёна Персунова в отражении зеркала — начало осознания подмены («Коммон-рут, День 3 — Дискотека. Мейкап»)" loading="lazy"><figcaption>Чужое тело пионера Семёна Персунова в отражении зеркала — начало осознания подмены («Коммон-рут, День 3 — Дискотека. Мейкап»)</figcaption></figure>
+<h2 id="klyuchevye-obrazy">Ключевые образы<a class="heading-anchor" href="#klyuchevye-obrazy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/psr-csr-ext.jpg" alt="Здание Центра социальной реабилитации («Коммон-рут, День 0»)" loading="lazy"><figcaption>Здание Центра социальной реабилитации («Коммон-рут, День 0»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/psr-corridor.jpg" alt="Коридор отделения коррекции ЦСР («Коммон-рут, День 0»)" loading="lazy"><figcaption>Коридор отделения коррекции ЦСР («Коммон-рут, День 0»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/psr-mirror-pioneer.jpg" alt="Семён смотрит на отражение чужого тела в зеркале («Коммон-рут, День 3 — Дискотека. Мейкап»)" loading="lazy"><figcaption>Семён смотрит на отражение чужого тела в зеркале («Коммон-рут, День 3 — Дискотека. Мейкап»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/psr-beach-lena.jpg" alt="Мажор открывает Лене правду о своём синдроме («Семён-7дл, День 6 — Смирение»)" loading="lazy"><figcaption>Мажор открывает Лене правду о своём синдроме («Семён-7дл, День 6 — Смирение»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/psr-alisa-family.jpg" alt="Викентий знакомится с Алисой после детского замещения («Алиса-Диджей — Истинная концовка («По ту сторону»)»)" loading="lazy"><figcaption>Викентий знакомится с Алисой после детского замещения («Алиса-Диджей — Истинная концовка («По ту сторону»)»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/doroga-sandpit.jpg" alt="Карьер за лагерем, рядом с которым Мажор прорвал Барьер («Лена-Френдзона, День 6 — Старая Дорога»)" loading="lazy"><figcaption>Карьер за лагерем, рядом с которым Мажор прорвал Барьер («Лена-Френдзона, День 6 — Старая Дорога»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы<a class="heading-anchor" href="#primechatelnye-detali-i-otkrytye-voprosy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Условности и важные уточнения</div><div class="wiki-callout-body"><ul><li><strong>Перенос личных вещей гостя.</strong> Гость способен оказаться в лагере вместе с отдельными предметами из своей реальности (например, телефоном или рюкзаком). Даже <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> прямо признаёт, что <em>«этот механизм до конца не изучен»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>: строгого внутримирового правила для переноса предметов гостя и судьбы вещей на теле хоста не установлено.</li><li><strong>Иллюзия «одного попаданца».</strong> Персонал и знакомые <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажора</a> нередко воспринимают разные смены так, будто возвращается один и тот же человек. В действительности сам <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> прямо формулирует правило: <em>«Каждый новый гость – это другой человек. Они никогда не повторяются»</em><sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>.</li><li><strong>Был ли Семён из техноснов «подселён» Виолой?</strong> В разговоре с Семёном в «Семён-Одиночка» Виола описывает случай ребёнка с аутизмом как пример проявления синдрома<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. При этом сама <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> не выводила <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span> на Старую Дорогу — она лишь <strong>стабилизировала</strong> уже случившееся подселение.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> — «Чёрный ход» и Барьер, через которые приобретается синдром ПСР.</li><li><a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a> — параллельный двойник, в отличие от временного перехвата тела хоста.</li><li><a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a> — досрочное отторжение гостя из сознания носителя.</li><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> и <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a> — влияние первовещества на гостей и ослабленных хостов.</li><li><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — главный носитель синдрома в сюжете 7DL.</li><li><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a> и <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> — институты наблюдения и лечения носителей.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Семён-Одиночка, День 6. Ответы — Утро. Локи. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-7дл, День 2 — Цена жизни. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Лена-Френдзона, День 6 — Поиски. Старый лагерь. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Ольга-7дл — Истинная концовка («По праву памяти»); Мику-7дл — Осколок памяти. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Славя-7дл, День 6 — Лес Памяти. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Славя-Классик, День 7 — Спасательная операция. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Семён-Одиночка, День 5 — Свечка. Ответы. Локи. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Славя-7дл, День 6 — Вечер. Дрищ. Дорога. <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Лена-Френдзона — концовка «Никто никогда...» (послесловие). <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Семён-7дл, День 6 — Смирение. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li><li id="fn-14">Мику-7дл — Осколок памяти. <a class="footnote-backref" href="#fnref-14" title="Назад к тексту">↩</a></li><li id="fn-15">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-15" title="Назад к тексту">↩</a></li><li id="fn-16">Семён-Одиночка, День 6. Ответы — День. Локи. <a class="footnote-backref" href="#fnref-16" title="Назад к тексту">↩</a></li><li id="fn-17">Коммон-рут, День 0. <a class="footnote-backref" href="#fnref-17" title="Назад к тексту">↩</a></li><li id="fn-18">Алиса-Диджей — Истинная концовка («По ту сторону»). <a class="footnote-backref" href="#fnref-18" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД (Герк, Локи, Дрищ)</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <strong class="navbox-self">ПСР</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/peremeshchenie-soznaniya.html">Перемещение сознания</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/peremeshchenie-soznaniya.html">
+              Перемещение сознания <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#status-yavleniya-v-sssr-i-v-rf-fantazme" data-toc-target="status-yavleniya-v-sssr-i-v-rf-fantazme">Статус явления в СССР и в РФ-фантазме</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#prichiny-vozniknoveniya-sindroma" data-toc-target="prichiny-vozniknoveniya-sindroma">Причины возникновения синдрома</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#mekhanika-podseleniya-prebyvaniya-i-degradatsii" data-toc-target="mekhanika-podseleniya-prebyvaniya-i-degradatsii">Механика подселения, пребывания и деградации</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#izvestnye-nositeli-sindroma-psr" data-toc-target="izvestnye-nositeli-sindroma-psr">Известные носители синдрома ПСР</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy" data-toc-target="klyuchevye-obrazy">Ключевые образы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali-i-otkrytye-voprosy" data-toc-target="primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (23)</a>
+        <span>•</span>
+        <span>Категорий: 17</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

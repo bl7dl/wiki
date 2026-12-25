@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фантазмы — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Параллельные полноценные вселенные, порождаемые порриджем ценой стирания личности носителя сознания: механизм психоприказа, отличие от нулевой реальности и вариаций, искажения при повреждении нейронов и память героинь в РФ-концовках.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 23</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга Дмитриевна</span>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Виола</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Шурик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Электроник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Тоник</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Катушка</span>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Коммон-рут</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Мику-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Алиса-Диджей</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Славя-Классик</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Лена-Френдзона</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ольга-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Ульяна-7дл</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-Одиночка</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Семён-7дл</span>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Треугольник: Ольга — Мажор — Лена</span>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="fantazmy" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-world">Устройство мира</a>
+      <span class="crumb-sep">/</span>
+      <span>Фантазмы</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/ustroystvo-mira.html">Устройство мира</a>,         <a href="../category/realnosti-i-materiya.html">Реальности и материя</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Фантазмы</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Термин / Мир</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны новеллы.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~8 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Фантазм, Производный мир, Производная реальность</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Фантазмы</div>
+        <div class="pi-subtitle">Производные миры вселенной 7DL</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Рождение</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">РФ-фантазм</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Искорка</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/fantazmy-creation.jpg" alt="Фантазмы — Рождение" loading="lazy">
+          <figcaption class="pi-caption">Момент стирания Мажора и создания РФ-фантазма («Семён-7дл — концовка «7 Дней Лета»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/fantazmy-rf-city.jpg" alt="Фантазмы — РФ-фантазм" loading="lazy">
+          <figcaption class="pi-caption">Холодный ночной город РФ-фантазма, порождённого 9 декабря 1989 года («Семён-7дл — концовка «7 Дней Лета»»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/fantazmy-sparkle.jpg" alt="Фантазмы — Искорка" loading="lazy">
+          <figcaption class="pi-caption">Реальность-2 с живым искусственным разумом ИскРы-Мику («Мику-7дл — концовка «Искорка»»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус термина</div>
+          <div class="pi-data-value">Внутриигровой</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Источник</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> (контакт с носителем сознания)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Цена создания</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стирание</a> исходной личности</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Уровень спойлеров</div>
+          <div class="pi-data-value">🔴 Глубокий лор</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Ключевые свойства</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Скопления порриджа</div>
+          <div class="pi-data-value">Ровно одно (в точке стирания)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ход времени</div>
+          <div class="pi-data-value">Независим от других миров</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ветвление</div>
+          <div class="pi-data-value">Каскадное (фантазмы могут порождать новые фантазмы и имеют собственные вариации)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанные понятия</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>, <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>, <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>, <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Принцип работы довольно несложный — порридж читает твой психоприказ и на основе его делает новую вселенную, своего рода фантазм, где этот приказ уже воплощён в реальность.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Саныч (Борис Александрович)</strong>, Славя-Классик, День ??? — Порридж
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#priroda-i-klyuchevye-svoystva">Природа и ключевые свойства</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#fantazmy-i-variatsii-v-chyom-raznitsa">Фантазмы и вариации: в чём разница</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#psikhoprikaz-iskazheniya-i-pobochnye-effekty">Психоприказ, искажения и побочные эффекты</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#izvestnye-fantazmy-v-syuzhete">Известные фантазмы в сюжете</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#nulevaya-realnost-ili-fantazm-v-kontsovkakh">Нулевая реальность или фантазм в концовках</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-obrazy">Ключевые образы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Фантазм</strong> <em>(внутриигровой термин; также описывается как «производный мир» или «новая вселенная»)</em> — полноценный параллельный мир <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a> <strong>«7 Дней Лета: Lost Alpha»</strong>, который образуется при контакте <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> с носителем сознания (человеком или искусственным интеллектом) ценой полного <strong><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стирания</a></strong> его личности<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>Фантазм не является «декорацией» или замкнутым сном: с момента своего возникновения он обладает собственной непрерывной историей от Большого взрыва и физически ничем не уступает исходному миру — <strong>нулевой реальности</strong> <em>(принятое в сообществе условное обозначение)</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<h2 id="priroda-i-klyuchevye-svoystva">Природа и ключевые свойства<a class="heading-anchor" href="#priroda-i-klyuchevye-svoystva" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong>Порождение волей через порридж.</strong> В основе фантазма лежит глубинное желание (<em>психоприказ</em>) жертвы, считанное <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Достаточно первичного контакта с активной фазой вещества, чтобы запуск мира стал необратимым<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>; дальнейшая судьба тела (оттащат ли человека от тумана, погибнет ли он) на уже запущенное создание вселенной не влияет.</li><li><strong>Полноценность и каскадность.</strong> Как и нулевая реальность, любой фантазм может содержать собственный <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>, а значит — порождать фантазмы второго и следующих порядков<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. При этом принципиальное различие заключается в количестве скоплений: в нулевой реальности их <strong>несколько</strong>, тогда как в каждом фантазме существует <strong>ровно одно</strong> скопление порриджа — строго в той географической точке, где произошло стирание, породившее этот мир.</li><li><strong>Собственное течение времени.</strong> Время внутри фантазма идёт независимо от времени в породившем его мире и других реальностях<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Например, события РФ-фантазма разворачиваются спустя годы после 1989 года, однако сознание погибших в нём героев может попасть в июль 1989 года нулевой реальности<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>Отсутствие «исключительности» оригинала.</strong> По законам <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a> нет фундаментальной разницы в «настоящести» между нулевой реальностью и фантазмами — сама нулевая реальность в словах <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a> также допускает мысль о том, что <em>«первый творец заплатил за наше существование собственной сутью»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li></ul>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/fantazmy-lost-city.jpg" alt="Образ разрушенного альтернативного мира, мелькающий в видении Семёна («Лена-Френдзона, День 6 — Карта. Спортплощадка»)" loading="lazy"><figcaption>Образ разрушенного альтернативного мира, мелькающий в видении Семёна («Лена-Френдзона, День 6 — Карта. Спортплощадка»)</figcaption></figure>
+<h2 id="fantazmy-i-variatsii-v-chyom-raznitsa">Фантазмы и вариации: в чём разница<a class="heading-anchor" href="#fantazmy-i-variatsii-v-chyom-raznitsa" aria-label="Ссылка на раздел">¶</a></h2>
+<p>В описании устройства <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a> важно не смешивать <strong>фантазмы</strong> с <strong>вариациями</strong> <em>(оба уровня образуют двухуровневую систему; термин «вариация» — условное обозначение сообщества)</em>.</p>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Признак</th><th style="text-align:left">Фантазм</th><th style="text-align:left">Вариация</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Механика возникновения</strong></td><td style="text-align:left">Создаётся <strong>волей носителя сознания</strong> при взаимодействии с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a> ценой <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стирания</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td><td style="text-align:left">Возникает естественно, без чьего-то намерения, из-за расхождения событий и решений</td></tr><tr><td style="text-align:left"><strong>Степень отличия от корня</strong></td><td style="text-align:left">Способен радикально менять историю и законы мира (мир без СССР и без <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дороги</a><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>, технофантазм, мир живого ИИ<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>)</td><td style="text-align:left">Всегда фундаментально похожа на соседние вариации того же мира-корня</td></tr><tr><td style="text-align:left"><strong>Наличие других версий</strong></td><td style="text-align:left">Сам ветвится на множество собственных вариаций</td><td style="text-align:left">Является одной из параллельных линий своего мира-корня</td></tr><tr><td style="text-align:left"><strong>Пример в сюжете</strong></td><td style="text-align:left">РФ-фантазм, порождённый 9 декабря 1989 года<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>; Реальность-2 в «Искорке»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td><td style="text-align:left">Разные линии <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a>, <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a> и <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a> внутри РФ-фантазма<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>; разные руты одного лета в нулевой реальности</td></tr></tbody></table></div>
+<p>Так, выбор <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a> в начале игры не уничтожает существование <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a> и <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a> — все трое живут в параллельных вариациях одного и того же РФ-фантазма, порождённого <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажором</a><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</p>
+<h2 id="psikhoprikaz-iskazheniya-i-pobochnye-effekty">Психоприказ, искажения и побочные эффекты<a class="heading-anchor" href="#psikhoprikaz-iskazheniya-i-pobochnye-effekty" aria-label="Ссылка на раздел">¶</a></h2>
+<ol><li><strong>Точность формулировки желания.</strong> По объяснению <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a>, если желающий формулирует абстрактную цель (<em>«пусть мир изменится»</em>), не закладывая в неё самого себя как живого свидетеля, в новом мире для него попросту не оказывается места. Эгоистичное желание, напротив, способно встроить носителя в новую реальность — однако и тогда прежнее тело в исходном мире всё равно <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стирается</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Искажение мира при повреждённом сознании.</strong> Поскольку <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">подселения ПСР</a> разрушают нейронные связи носителя, контакт ослабленного разума с порриджем даёт искажённый результат<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>. 9 декабря 1989 года <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> мечтал о тепле, закатах и счастье, но из-за отмерших нейронов и отпечатков чужих личностей вместо «мира мечты» возник холодный, серый мир без СССР, без <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a> и без сказок — РФ-фантазм<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>Побочное затягивание наблюдателей.</strong> Пока только что созданный фантазм и исходный мир ещё не разошлись окончательно, оказавшиеся рядом люди могут ненадолго «провалиться» в новую реальность, но затем способны «проснуться» и вернуться обратно<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Для <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР-гостя</a> это затягивание действует в несколько раз сильнее, чем для обычного человека<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li><li><strong>Отголоски свежего фантазма во сне.</strong> Спустя короткое время после появления нового мира носитель <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдрома ПСР</a> может улавливать его отголоски во снах — так в <span class="redlink" title="Статья «slavya-klassik» ещё не создана">Славя-Классик</span> Семён видит <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">техносны</a>, являющиеся эхом свежесозданного технофантазма <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span>.</li></ol>
+<h2 id="izvestnye-fantazmy-v-syuzhete">Известные фантазмы в сюжете<a class="heading-anchor" href="#izvestnye-fantazmy-v-syuzhete" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Реестр фантазмов, подтверждённых в «7 Дней Лета: Lost Alpha»</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Фантазм</th><th style="text-align:left">Кто и когда создал</th><th style="text-align:left">Особенности мира</th><th style="text-align:left">Источник</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Мир Гендо Икари</strong> <em>(содержание не раскрыто)</em></td><td style="text-align:left">Гендо Икари (1946 или 1947 год)</td><td style="text-align:left">Неудачный советско-японский эксперимент по ускоренному восстановлению разрушений</td><td style="text-align:left">Семён-Одиночка, День 4 — Вечер. Администрация; День 5 — Свечка. Ответы. Локи</td></tr><tr><td style="text-align:left"><strong>Мир без войны</strong></td><td style="text-align:left">Алиса Сидорова (август 1974 года)</td><td style="text-align:left">Мир, в котором её брат Антон не погиб в Афганистане и они оба вернулись домой; в нулевой реальности породил <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стёртую</a> Ульяну</td><td style="text-align:left">Семён-7дл, День 2 — Цена жизни<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>; Ульяна-7дл — Истинная концовка<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup></td></tr><tr><td style="text-align:left"><strong>Фантазм <span class="redlink" title="Статья «slavya» ещё не создана">Слави</span></strong></td><td style="text-align:left">Славя (июль 1989 года)</td><td style="text-align:left">Производный мир, куда ненадолго затянуло Семёна после отключения «Алгоритма» в шахтах</td><td style="text-align:left">Славя-Классик, День ??? — Порридж<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup></td></tr><tr><td style="text-align:left"><strong>Технофантазм</strong></td><td style="text-align:left">Часть сознания <span class="redlink" title="Статья «shurik» ещё не создана">Шурика</span></td><td style="text-align:left">Постапокалиптический мир войны за <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порридж</a>, где действует <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванк</a> Шурика (Слепой); его эхо доходит до Семёна в виде снов</td><td style="text-align:left"><a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a></td></tr><tr><td style="text-align:left"><strong>РФ-фантазм (мир ГЛД)</strong></td><td style="text-align:left"><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Семён Персунов (Мажор)</a> (9 декабря 1989 года)</td><td style="text-align:left">Холодный мир без СССР и без <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a>; место рождения <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a>, <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a> и <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a></td><td style="text-align:left">Семён-7дл — концовка «7 Дней Лета»<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup></td></tr><tr><td style="text-align:left"><strong>Реальность-1 и Реальность-2</strong></td><td style="text-align:left">Цепочка миров в <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">«Искорке»</a> (Семён-учёный в Реальности-1 шагает в Завесу)</td><td style="text-align:left">Реальность-1 с криокапсулами и ядерным конфликтом за Завесу; Реальность-2 с живым ИИ — ИскРой-Мику</td><td style="text-align:left">Мику-7дл — концовка «Искорка»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td></tr></tbody></table></div></div></div>
+<h2 id="nulevaya-realnost-ili-fantazm-v-kontsovkakh">Нулевая реальность или фантазм в концовках<a class="heading-anchor" href="#nulevaya-realnost-ili-fantazm-v-kontsovkakh" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Как различать тип мира и почему героини помнят лагерь в РФ-финалах</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><ul><li><strong>СССР-концовки.</strong> Если в самой сцене нет прямых указаний на иное, в советских концовках обычно фигурирует вариация <strong>нулевой реальности</strong>. Такое возможно в двух случаях:<ol><li><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> добровольно уступает собственное тело гостю (что читается из их разговора перед финалом).</li><li>Напрямую вмешивается <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> — как в концовке «Тьма и неон» рута <span class="redlink" title="Статья «slavya-7dl» ещё не создана">Славя-7дл</span>.</li></ol></li><li><strong>РФ-концовки.</strong> В большинстве постсоветских финалов герой попадает в вариацию родного РФ-фантазма либо в иной фантазм.</li><li><strong>Почему героини помнят лагерь в фантазменных РФ-концовках.</strong> Поскольку в <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверсе</a> существует бесконечное число параллельных вариаций, после окончания лагерной смены у любой героини есть бесчисленное множество линий судьбы. В одной из них девушка погибает, и по принципу <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">квантового бессмертия</a> её душа проходит по <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороге</a> в собственного <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванка</a> в РФ-фантазме. Позднее, когда Семён сам выходит на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорогу</a>, она переносит его не в случайный мир, а в загаданный — именно туда, где уже находится помнящая лагерь героиня.</li></ul></div></div>
+<h2 id="klyuchevye-obrazy">Ключевые образы<a class="heading-anchor" href="#klyuchevye-obrazy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/fantazmy-creation.jpg" alt="Стирание Мажора в шахтах — точка рождения РФ-фантазма («Семён-7дл — концовка «7 Дней Лета»»)" loading="lazy"><figcaption>Стирание Мажора в шахтах — точка рождения РФ-фантазма («Семён-7дл — концовка «7 Дней Лета»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/fantazmy-rf-city.jpg" alt="Холодный ночной город без СССР («Семён-7дл — концовка «7 Дней Лета»»)" loading="lazy"><figcaption>Холодный ночной город без СССР («Семён-7дл — концовка «7 Дней Лета»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/multivers-rf-winter.jpg" alt="Зимний двор декабря 1989 года — корень вариаций Локи, Герка и Дрища («Семён-7дл — концовка «7 Дней Лета»»)" loading="lazy"><figcaption>Зимний двор декабря 1989 года — корень вариаций Локи, Герка и Дрища («Семён-7дл — концовка «7 Дней Лета»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/fantazmy-sparkle.jpg" alt="Реальность-2 с живым искусственным разумом Мику («Мику-7дл — концовка «Искорка»»)" loading="lazy"><figcaption>Реальность-2 с живым искусственным разумом Мику («Мику-7дл — концовка «Искорка»»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/tekhnosny-digi.jpg" alt="Отголосок технофантазма в снах Семёна («Славя-Классик, День 4 — Техносон»)" loading="lazy"><figcaption>Отголосок технофантазма в снах Семёна («Славя-Классик, День 4 — Техносон»)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/fantazmy-lost-city.jpg" alt="Образ разрушенного альтернативного мира («Лена-Френдзона, День 6 — Карта. Спортплощадка»)" loading="lazy"><figcaption>Образ разрушенного альтернативного мира («Лена-Френдзона, День 6 — Карта. Спортплощадка»)</figcaption></figure></div>
+<h2 id="primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы<a class="heading-anchor" href="#primechatelnye-detali-i-otkrytye-voprosy" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Мифология ЦСР и самосогласованный круг РФ-фантазма</div><div class="wiki-callout-body"><ul><li><strong>Оказывается ли сам стёртый в созданном фантазме?</strong> Ни один наблюдатель из исходного мира не способен проверить, действительно ли сознание жертвы продолжает жить в новой вселенной или же оно окончательно гибнет, а фантазм возникает независимо. Сама <span class="redlink" title="Статья «viola» ещё не создана">Виола</span> прямо называет истории о счастье прежних владельцев тела <em>«частью мифологии ЦСР»</em>, помогающей утешать близких<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li><li><strong>Самосогласованный круг ГЛД.</strong> РФ-фантазм, рождённый 9 декабря 1989 года, является одновременно следствием <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдрома ПСР</a> у <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажора</a> и источником его будущих гостей (<a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a>, <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a>, <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Дрища</a>). В логике <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">мультиверса</a> это образует замкнутый, но непротиворечивый круг, в котором все финалы равноправно существуют в своих вариациях — включая отдельную линию <span class="redlink" title="Статья «semen-7dl» ещё не создана">Семён-7дл</span>, где гость не прилетает вовсе<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>РФ-фантазм и «переписывание» правил мира.</strong> Даже в мире, созданном ради забвения сказок и <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a>, в отдельных случаях вновь проявляются редкие носители <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдрома ПСР</a>, но местная медицина списывает это явление на диссоциативное расстройство идентичности<sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li></ul></div></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a> — общая схема нулевой реальности, фантазмов и вариаций.</li><li><a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a> — реликтовая субстанция, создающая фантазмы по психоприказу.</li><li><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a> — люди, лишившиеся личности в обмен на создание нового мира.</li><li><a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> — пограничье, через которое души переходят в уже существующие миры и фантазмы.</li><li><a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a> — двойник человека в параллельном мире или фантазме.</li><li><a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a> и <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a> — подробные разборы конкретных фантазмов.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Мику-7дл — концовка «Искорка» (включая послесловие). <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-Одиночка, День 6. Ответы — Побег. Герк. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Мику-Диджей, День 7 — Мёрзну без тебя. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Семён-7дл, День 2 — Цена жизни. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Ульяна-7дл — Истинная концовка («Так не бывает»). <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД (Герк, Локи, Дрищ)</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор концовки «Искорка»</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Фантазмы</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/ustroystvo-mira.html">Устройство мира</a></li>
+      <li><a class="cat-pill" href="../category/realnosti-i-materiya.html">Реальности и материя</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">4</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/olga-dmitrievna.html">
+              Ольга Дмитриевна <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/peremeshchenie-soznaniya.html">
+              Перемещение сознания <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#priroda-i-klyuchevye-svoystva" data-toc-target="priroda-i-klyuchevye-svoystva">Природа и ключевые свойства</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#fantazmy-i-variatsii-v-chyom-raznitsa" data-toc-target="fantazmy-i-variatsii-v-chyom-raznitsa">Фантазмы и вариации: в чём разница</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#psikhoprikaz-iskazheniya-i-pobochnye-effekty" data-toc-target="psikhoprikaz-iskazheniya-i-pobochnye-effekty">Психоприказ, искажения и побочные эффекты</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#izvestnye-fantazmy-v-syuzhete" data-toc-target="izvestnye-fantazmy-v-syuzhete">Известные фантазмы в сюжете</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#nulevaya-realnost-ili-fantazm-v-kontsovkakh" data-toc-target="nulevaya-realnost-ili-fantazm-v-kontsovkakh">Нулевая реальность или фантазм в концовках</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-obrazy" data-toc-target="klyuchevye-obrazy">Ключевые образы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#primechatelnye-detali-i-otkrytye-voprosy" data-toc-target="primechatelnye-detali-i-otkrytye-voprosy">Примечательные детали и открытые вопросы</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора визуальной новеллы «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (23)</a>
+        <span>•</span>
+        <span>Категорий: 17</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>
