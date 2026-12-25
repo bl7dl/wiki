@@ -130,11 +130,15 @@ def render_wiki_site(site: WikiSite, root_dir: Path) -> None:
         }
 
     # 1. Home page (docs/index.html)
+    recent_pages = sorted(
+        site.pages,
+        key=lambda p: (-p.created_sort_key[0], -p.created_sort_key[1], p.title.lower()),
+    )
     home_tpl = env.get_template("home.html")
     home_html = home_tpl.render(
         **common_ctx(root_prefix="", active_section="home"),
         page_title=site.config.get("title", "Вики"),
-        recent_pages=site.pages,
+        recent_pages=recent_pages,
     )
     (docs_dir / "index.html").write_text(home_html, encoding="utf-8")
 

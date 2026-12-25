@@ -3,9 +3,12 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+import datetime
 import math
+import os
 from pathlib import Path
 import re
+import subprocess
 from typing import Any
 import yaml
 
@@ -46,6 +49,7 @@ class Page:
     rendered_quote: dict[str, str] | None = None
     rendered_summary_html: str = ""
     warnings: list[str] = field(default_factory=list)
+    created_sort_key: tuple[float, float] = (0.0, 0.0)
 
 
 @dataclass
@@ -65,6 +69,86 @@ class WikiSite:
     categories: dict[str, CategoryInfo]
     missing_links: dict[str, list[Page]]
     warnings: list[str]
+
+
+def _load_git_added_timestamps(root_dir: Path) -> dict[str, float]:
+    """Return mapping of content rel-path (posix) -> earliest git add commit timestamp."""
+    try:
+        proc = subprocess.run(
+            [
+                "git",
+                "-c",
+                "core.quotepath=false",
+                "log",
+                "--diff-filter=A",
+                "--name-only",
+                "--format=COMMIT:%at",
+                "--",
+                "content",
+            ],
+            cwd=root_dir,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+    except OSError:
+        return {}
+    if proc.returncode != 0 or not proc.stdout:
+        return {}
+
+    git_added: dict[str, float] = {}
+    current_ts: float | None = None
+    for raw_line in proc.stdout.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if line.startswith("COMMIT:"):
+            try:
+                current_ts = float(line[7:].strip())
+            except ValueError:
+                current_ts = None
+            continue
+        if current_ts is not None:
+            rel_posix = line.replace("\\", "/")
+            git_added[rel_posix] = current_ts
+    return git_added
+
+
+def _parse_created_meta(value: Any) -> float | None:
+    """Parse optional frontmatter 'created' value into a Unix timestamp."""
+    if value is None:
+        return None
+    if isinstance(value, datetime.datetime):
+        return value.timestamp()
+    if isinstance(value, datetime.date):
+        return datetime.datetime(value.year, value.month, value.day).timestamp()
+    if isinstance(value, str):
+        text = value.strip()
+        if not text:
+            return None
+        try:
+            dt = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            try:
+                d = datetime.date.fromisoformat(text)
+            except ValueError:
+                return None
+            dt = datetime.datetime(d.year, d.month, d.day)
+        return dt.timestamp()
+    return None
+
+
+def _fs_created_ts(path: Path) -> float:
+    """Best-effort filesystem creation timestamp for tie-breaking and uncommitted files."""
+    st = path.stat()
+    birth = getattr(st, "st_birthtime", None)
+    if birth is not None:
+        return float(birth)
+    if os.name == "nt":
+        return float(st.st_ctime)
+    return float(st.st_mtime)
 
 
 def _split_frontmatter(raw: str, path: Path) -> tuple[dict[str, Any], str]:
@@ -103,6 +187,7 @@ def load_wiki_site(root_dir: Path, strict: bool = False) -> WikiSite:
 
     content_dir = root_dir / "content"
     md_files = sorted(content_dir.rglob("*.md")) if content_dir.exists() else []
+    git_added = _load_git_added_timestamps(root_dir)
 
     pages: list[Page] = []
     pages_by_slug: dict[str, Page] = {}
@@ -152,6 +237,16 @@ def load_wiki_site(root_dir: Path, strict: bool = False) -> WikiSite:
         plain_words = len(strip_markdown_plain(body_md).split())
         reading_minutes = max(1, math.ceil(plain_words / 180))
 
+        rel_posix = md_path.relative_to(root_dir).as_posix()
+        fs_ts = _fs_created_ts(md_path)
+        explicit_ts = _parse_created_meta(meta.get("created"))
+        if explicit_ts is not None:
+            created_sort_key = (explicit_ts, explicit_ts)
+        elif rel_posix in git_added:
+            created_sort_key = (git_added[rel_posix], fs_ts)
+        else:
+            created_sort_key = (fs_ts, fs_ts)
+
         page = Page(
             slug=slug,
             title=title,
@@ -168,6 +263,7 @@ def load_wiki_site(root_dir: Path, strict: bool = False) -> WikiSite:
             body_md=body_md,
             source_path=md_path,
             reading_minutes=reading_minutes,
+            created_sort_key=created_sort_key,
         )
         pages.append(page)
         pages_by_slug[slug] = page
