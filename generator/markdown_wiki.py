@@ -80,6 +80,7 @@ def strip_markdown_plain(text: str) -> str:
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = re.sub(r"\[\^[^\]]+\]", "", text)
     text = re.sub(r":::[a-z]+[^\n]*", "", text)
+    text = re.sub(r"<br\s*/?>", " ", text, flags=re.IGNORECASE)
     text = re.sub(r"[`*_~#>]", "", text)
     return re.sub(r"\s+", " ", text).strip()
 
@@ -203,6 +204,11 @@ class WikiMarkdownParser:
             return hold(f"<code>{html.escape(match.group(1), quote=False)}</code>")
 
         working = re.sub(r"`([^`\n]+)`", _code_repl, text)
+
+        # 1b. Allow safe inline line breaks (<br>, <br/>) inside table cells and prose.
+        working = re.sub(
+            r"<br\s*/?>", lambda _: hold("<br>"), working, flags=re.IGNORECASE
+        )
 
         # 2. Escape remaining raw HTML characters.
         working = html.escape(working, quote=False)
