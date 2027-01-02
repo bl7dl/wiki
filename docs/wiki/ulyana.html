@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ульяна — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Ульяна — младшая пионерка «Совёнка», подруга Алисы и душа «Боевой звезды» («Гвардии»). Стёртая, чьей первичной личностью была Алиса Сидорова из 1974 года, пятнадцать лет не взрослела, хранила тайну старого лагеря и искала Старую Дорогу через Огоньки.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 50</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa.html">Алиса</a>
+                <a class="nav-dropdown-link" href="../wiki/lena.html">Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/miku.html">Мику</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya.html">Славя</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana.html">Ульяна</a>
+                <a class="nav-dropdown-link" href="../wiki/olga.html">Ольга Дмитриевна</a>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <a class="nav-dropdown-link" href="../wiki/viola.html">Виола</a>
+                <a class="nav-dropdown-link" href="../wiki/shurik.html">Шурик</a>
+                <a class="nav-dropdown-link" href="../wiki/elektronik.html">Электроник</a>
+                <a class="nav-dropdown-link" href="../wiki/tonik.html">Тоник</a>
+                <a class="nav-dropdown-link" href="../wiki/katushka.html">Катушка</a>
+                <a class="nav-dropdown-link" href="../wiki/zhenya.html">Женя</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/kommon-rut.html">Коммон-рут</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-7dl.html">Мику-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-dj.html">Мику-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-7dl.html">Алиса-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-dj.html">Алиса-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-7dl.html">Славя-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-klassik.html">Славя-Классик</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-7dl.html">Лена-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-frendzona.html">Лена-Френдзона</a>
+                <a class="nav-dropdown-link" href="../wiki/olga-7dl.html">Ольга-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana-7dl.html">Ульяна-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-odinochka.html">Семён-Одиночка</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-7dl.html">Семён-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/dlc-1974.html">DLC (1974)</a>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <a class="nav-dropdown-link" href="../wiki/treugolnik-olga-mazhor-lena.html">Треугольник: Ольга — Мажор — Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="ulyana" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-characters">Персонажи</a>
+      <span class="crumb-sep">/</span>
+      <span>Ульяна</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/personazhi.html">Персонажи</a>,         <a href="../category/geroini.html">Героини</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Ульяна</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Персонаж</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны мода.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~6 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Ульяна Сумарокова, Уля, Ульянка, Мелкая, Алиса Сидорова</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Ульяна</div>
+        <div class="pi-subtitle">Младшая пионерка · героиня «7 Дней Лета: Lost Alpha»</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">В лагере</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Зима</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="2">Снимок</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/ulyana-boat.jpg" alt="Ульяна — В лагере" loading="lazy">
+          <figcaption class="pi-caption">Прогулка на лодке с плюшевым медведем (Коммон-рут, День 2)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/us7dl-pixie-winter.jpg" alt="Ульяна — Зима" loading="lazy">
+          <figcaption class="pi-caption">Ульяна с бумажным корабликом (Ульяна-7дл — концовка «Тай-тай…»)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="2">
+          <img src="../assets/img/art/us7dl-oldphoto.jpg" alt="Ульяна — Снимок" loading="lazy">
+          <figcaption class="pi-caption">Старое фото из архива старого лагеря (Лена-Френдзона, День 5 — Старый лагерь)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Имя в 1989 году</div>
+          <div class="pi-data-value">Ульяна <em>(в «Осколке памяти» замужем — Сумарокова)</em></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Первичная личность</div>
+          <div class="pi-data-value">Алиса Сидорова <em>(август 1974 года)</em></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Статус</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртая</a>; хранительница традиции <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньков</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Собственный рут</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/ulyana-7dl.html" data-preview-slug="ulyana-7dl">Ульяна-7дл</a></div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Ключевые связи</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Друзья и «звезда»</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>, Данька <em>(Даниил Сумароков)</em>, Алька <em>(Саша)</em>, <a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связанный лор</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>, <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>, <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>, <a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Таких, как мы, называют «стёртыми», Семён. Люди, подвергшиеся полному стиранию личности.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Ульяна</strong>, Ульяна-7дл — концовка «Так не бывает»
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#biografiya-i-status-styortoy">Биография и статус стёртой</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#kharakter-druzhba-i-boevaya-zvezda">Характер, дружба и «Боевая звезда»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Ульяна</strong> <em>(прозвища: Уля, Ульянка, «Мелкая»; в замужестве в будущем — <strong>Ульяна Сумарокова</strong>)</em> — одна из ключевых героинь «7 Дней Лета: Lost Alpha». Неуёмная рыжеволосая проказница, неизменная напарница <a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алисы</a> и предводительница детских поисков <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a>. За образом самой младшей пионерки смены скрывается <strong><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стёртая</a></strong>, чьей первичной личностью была <strong>Алиса Сидорова</strong>, закрывшая старый лагерь своим контактом с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a> в августе 1974 года<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="biografiya-i-status-styortoy">Биография и статус стёртой<a class="heading-anchor" href="#biografiya-i-status-styortoy" aria-label="Ссылка на раздел">¶</a></h2>
+<p>В «Совёнок» Ульяна впервые приехала за четыре года до событий лета 1989 года, а через год встретила вожатую <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольгу Дмитриевну</a> и её подопечного — <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Семёна Персунова (Мажора)</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Несмотря на внешний вид четырнадцатилетней школьницы, хронологически она старше самой вожатой<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Тайна «вторички» и семьи</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>В истинной концовке <strong>«Так не бывает»</strong> Ульяна рассказывает Семёну, что обнаружила дома <em>«свидетельство о вторичном рождении»</em>. Приёмный отец-военнослужащий сжёг почти все семейные архивы, но не смог уничтожить два документа: старую фотографию семьи из пяти человек (отец, мать и трое детей, среди которых девочка, поразительно похожая на Ульяну, с подписью «Алиса») и пожелтевшее письмо с похоронкой из Афганистана<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Сопоставив дату «вторички» и дату гибели брата Антона, Ульяна поняла, что именно из-за неё закрыли старый лагерь в 1974 году, а «отец» и «дед» в её семье фактически сместились на целое поколение<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. По её словам, к лету 1989 года пауза в возрастных изменениях подходит к концу (<em>«Ещё неделя-две, и начнётся»</em>), после чего она должна вновь начать расти и стареть как обычный человек<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p><em>Примечание:</em> в одной из бесед <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лены-Френдзоны</a> Лена замечает, что у Ульяны якобы не менялась даже причёска<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>, однако в основном тексте «Ульяны-7дл» и «Осколка памяти» речь идёт именно об остановке <strong>возрастного взросления</strong> организма<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p></div></div>
+<h2 id="kharakter-druzhba-i-boevaya-zvezda">Характер, дружба и «Боевая звезда»<a class="heading-anchor" href="#kharakter-druzhba-i-boevaya-zvezda" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Ульяна остроумна, упряма и не терпит фальшивой снисходительности — её особенно раздражает взрослая присказка <em>«вырастешь — поймёшь»</em><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>. При всей любви к розыгрышам она рано повзрослела внутренне и преданно бережёт своих друзей:</p>
+<ul><li><strong><a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>.</strong> Лучшая подруга со времён зимней смены 1988 года: <strong>9 января 1988 года</strong> Ольга Дмитриевна пересадила Ульяну в своём автобусе на единственное свободное место рядом с Алисой, и вместо ожидаемой драки девочки всю дорогу прохохотали<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li><strong>«Боевая звезда» (второй отряд).</strong> Вместе с <strong>Даней (Даниилом Сумароковым)</strong>, детдомовским <strong>Алькой (Сашей)</strong> и <strong><a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоником</a></strong> Ульяна составляет неразлучную четвёрку, которая хранит и продолжает традицию запуска <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньков</a>, перенятую у помощника вожатой Димы Миронова (<strong>Мири</strong>), которого летом 1986 года обучил первый ПСР-гость Мажора<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li><strong>Отношение к Дане.</strong> На протяжении лагерной смены Ульяна воспринимает Даньку как верного товарища и лидера «звезды», не догадываясь о его глубокой симпатии к себе — это подчёркнуто и в послесловии хорошей концовки «Ульяны-7дл»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>. Однако в зрелые годы именно за него она выходит замуж, рожает двух рыжих сыновей — <strong>Антона (Антошу)</strong> и <strong>Сеню</strong> — и честно рассказывает детям о своей природе стёртой<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>.</strong> Физрук по-отечески подтрунивает над проказницей, но бережно снимает и хранит для неё десятки лагерных фотографий<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>.</strong> В <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">«нулевой реальности»</a> <em>(принятое в сообществе обозначение исходного мира лагеря)</em> Ульяна с самого лета 1986 года видит, как меняется Семён Персунов, и прямо говорит ему, что на зимней смене в нём уже был <em>другой</em> гость<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>. На ночном пляже она обещает Мажору не тратить жизнь на поиски Дороги ради чужих целей — и в <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семёне-7дл</a> сдерживает слово<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>.</li></ul>
+<h2 id="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам<a class="heading-anchor" href="#rol-v-syuzhete-po-rutam" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-tabs" id="tabs-1"><div class="wiki-tab-buttons" role="tablist"><button type="button" class="wiki-tab-btn is-active" id="tabs-1-btn-0" role="tab" aria-selected="true" aria-controls="tabs-1-panel-0" data-tab-target="tabs-1-panel-0">Ульяна-7дл</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-1" role="tab" aria-selected="false" aria-controls="tabs-1-panel-1" data-tab-target="tabs-1-panel-1">Семён-7дл и Ольга-7дл</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-2" role="tab" aria-selected="false" aria-controls="tabs-1-panel-2" data-tab-target="tabs-1-panel-2">Другие руты</button></div><div class="wiki-tab-panels"><div class="wiki-tab-panel is-active" id="tabs-1-panel-0" role="tabpanel" aria-labelledby="tabs-1-btn-0"><p>Собственный рут героини, открывающийся из <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семёна-Одиночки</a>, объединяет две тесно связанные ветки: обычную (вокруг фотокарточек, шалаша и прощального обещания) и сказочную линию <strong><a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньков</a></strong>, в которой Семён и ребята отправляются к лесному Озеру и на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старую Дорогу</a><sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</p>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Обещание и письмо из будущего</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><p>В осколке памяти <strong>«С наилучшими пожеланиями»</strong> Ульяна вспоминает, как ждала вестей от исчезнувшего Мажора. К тридцати годам она уже взрослая женщина, воспитывающая с Даней Антона и Сеню. Когда на пороге наконец появляется очередной «Вечный Новичок» и передаёт ей конверт, внутри оказывается прощальное письмо: <em>«Привет, мелкая!»</em> — с размышлениями о тех, кто решился стереться. Впервые за всю жизнь с её души спадает многолетний груз<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p></div></div></div><div class="wiki-tab-panel" id="tabs-1-panel-1" role="tabpanel" aria-labelledby="tabs-1-btn-1" hidden><p>В <strong><a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семёне-7дл</a></strong> именно Ульяна выступает голосом послесловия концовки <strong>«Чьё-то прошлое»</strong>: она описывает, как после исчезновения Мажора сорвалась третья смена, лагерь закрыли навсегда, а она сама выполнила обещание не искать Дорогу<sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>. В <strong><a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольге-7дл</a></strong> <em>(«Лик прошлого»)</em> вожатая с теплом вспоминает семь приездов Ульяны — последние три вместе с Данькой — и последнюю встречу с ней, ведущей за руки двух рыжих мальчишек<sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-2" role="tabpanel" aria-labelledby="tabs-1-btn-2" hidden><p>В <strong><a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-руте</a></strong> и <strong><a class="wikilink" href="../wiki/alisa-7dl.html" data-preview-slug="alisa-7dl">Алисе-7дл</a></strong> Ульяна — главный источник проделок, динамики и юмора. В <strong><a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лене-Френдзоне</a></strong> она с друзьями помогает Семёну и Лене в поисках Старой Дороги и привозит их к старому лагерю<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. В <strong><a class="wikilink" href="../wiki/slavya-7dl.html" data-preview-slug="slavya-7dl">Славе-7дл</a></strong> она с жёлтым фонарём ведёт отряд сквозь дождь<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>, а в <strong><a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a></strong> раскрывается предыстория её первичной личности — Алисы Сидоровой, при встрече с которой <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a> произносит: <em>«Так вот откуда она начинается…»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p></div></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/ulyana-boat.jpg" alt="Прогулка на лодке с медведем (Коммон-рут, День 2)" loading="lazy"><figcaption>Прогулка на лодке с медведем (Коммон-рут, День 2)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/ulyana-hideout.jpg" alt="Тайное убежище (Коммон-рут, День 2)" loading="lazy"><figcaption>Тайное убежище (Коммон-рут, День 2)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/us7dl-lead.jpg" alt="С фонарём во главе отряда в дождь (Славя-7дл, День 5 — Свечка)" loading="lazy"><figcaption>С фонарём во главе отряда в дождь (Славя-7дл, День 5 — Свечка)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/us7dl-ghost.jpg" alt="Костюм «привидения» на площади (Ульяна-7дл, День 6 — Привидение)" loading="lazy"><figcaption>Костюм «привидения» на площади (Ульяна-7дл, День 6 — Привидение)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/us7dl-moon-sea.jpg" alt="У ночного моря под луной (Лена-Френдзона, День 5 — Поиски)" loading="lazy"><figcaption>У ночного моря под луной (Лена-Френдзона, День 5 — Поиски)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/us7dl-pixie-winter.jpg" alt="С бумажным корабликом зимой (Ульяна-7дл — концовка «Тай-тай…»)" loading="lazy"><figcaption>С бумажным корабликом зимой (Ульяна-7дл — концовка «Тай-тай…»)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/ulyana-7dl.html" data-preview-slug="ulyana-7dl">Ульяна-7дл</a> — полный разбор рута и всех восьми концовок.</li><li><a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a> — вышедшая сцена с первичной личностью (Алисой Сидоровой).</li><li><a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a> — природа остановки взросления и вторичного рождения.</li><li><a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>, <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a> и <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a> — ритуал и путь сквозь пограничье.</li><li><a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a> — участник «Боевой звезды», рисующий сны о других реальностях.</li><li><a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a> и <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — главные спутники Ульяны в «Совёнке».</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Ульяна-7дл — концовка «Так не бывает». <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">DLC (1974), Алиса — Цена Счастья <em>(встреча Алисы Сидоровой с Юлей в катакомбах)</em>. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Лена-Френдзона, День 5 — Старый лагерь. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Ульяна-7дл — концовка «С наилучшими пожеланиями» <em>(Осколок памяти)</em>. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Ольга-7дл, День 6 — Дневник Ольги <em>(запись от 9 января 1988 года)</em>. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-Одиночка, День 5 — Арестанты. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Ульяна-7дл — концовка «Сёмище!!!» <em>(послесловие)</em>. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Ольга-7дл — концовка «Лик прошлого» <em>(Осколок памяти)</em>. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Ульяна-7дл, День 7 — Фотокарточки. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Семён-7дл, День 2 — Цена жизни; День 6 — Смирение. <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Семён-7дл — концовка «Чьё-то прошлое» <em>(послесловие Ульяны)</em>. <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Ульяна-7дл, День 6 — Огоньки. Карьер; День 7 — Огоньки. Поход. <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Славя-7дл, День 5 — Свечка. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-рут</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/ulyana-7dl.html" data-preview-slug="ulyana-7dl">Ульяна-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Персонажи «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и его роли</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД (Герк, Локи, Дрищ)</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Героини</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/miku.html" data-preview-slug="miku">Мику</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Славя</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Ульяна</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Обитатели лагеря и ЦСР</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/zhenya.html" data-preview-slug="zhenya">Женя</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Сюжет, руты и разборы 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Руты героинь</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/miku-7dl.html" data-preview-slug="miku-7dl">Мику-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/miku-dj.html" data-preview-slug="miku-dj">Мику-Диджей</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/alisa-7dl.html" data-preview-slug="alisa-7dl">Алиса-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/alisa-dj.html" data-preview-slug="alisa-dj">Алиса-Диджей</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya-7dl.html" data-preview-slug="slavya-7dl">Славя-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena-7dl.html" data-preview-slug="lena-7dl">Лена-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ulyana-7dl.html" data-preview-slug="ulyana-7dl">Ульяна-7дл</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и общие ветки</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-рут</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Хронологии и разборы</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Дневники ОД и приезды Мажора</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/treugolnik-olga-mazhor-lena.html" data-preview-slug="treugolnik-olga-mazhor-lena">Треугольник: ОД — Мажор — Лена</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор «Искорки»</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/personazhi.html">Персонажи</a></li>
+      <li><a class="cat-pill" href="../category/geroini.html">Героини</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">16</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">19</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(7)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/lena.html">
+              Лена <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya.html">
+              Обитатели лагеря <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#biografiya-i-status-styortoy" data-toc-target="biografiya-i-status-styortoy">Биография и статус стёртой</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#kharakter-druzhba-i-boevaya-zvezda" data-toc-target="kharakter-druzhba-i-boevaya-zvezda">Характер, дружба и «Боевая звезда»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#rol-v-syuzhete-po-rutam" data-toc-target="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора модификации «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (50)</a>
+        <span>•</span>
+        <span>Категорий: 22</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Виола — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Врач медпункта «Совёнка» и исследовательница ЦСР (Виолетта Церновна Коллайдер): ученица Марии Трофимовой, наставница Шурика и Катушки, куратор наблюдения за Мажором и одна из ключевых хранительниц тайн ПСР.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 50</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa.html">Алиса</a>
+                <a class="nav-dropdown-link" href="../wiki/lena.html">Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/miku.html">Мику</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya.html">Славя</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana.html">Ульяна</a>
+                <a class="nav-dropdown-link" href="../wiki/olga.html">Ольга Дмитриевна</a>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <a class="nav-dropdown-link" href="../wiki/viola.html">Виола</a>
+                <a class="nav-dropdown-link" href="../wiki/shurik.html">Шурик</a>
+                <a class="nav-dropdown-link" href="../wiki/elektronik.html">Электроник</a>
+                <a class="nav-dropdown-link" href="../wiki/tonik.html">Тоник</a>
+                <a class="nav-dropdown-link" href="../wiki/katushka.html">Катушка</a>
+                <a class="nav-dropdown-link" href="../wiki/zhenya.html">Женя</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/kommon-rut.html">Коммон-рут</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-7dl.html">Мику-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-dj.html">Мику-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-7dl.html">Алиса-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-dj.html">Алиса-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-7dl.html">Славя-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-klassik.html">Славя-Классик</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-7dl.html">Лена-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-frendzona.html">Лена-Френдзона</a>
+                <a class="nav-dropdown-link" href="../wiki/olga-7dl.html">Ольга-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana-7dl.html">Ульяна-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-odinochka.html">Семён-Одиночка</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-7dl.html">Семён-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/dlc-1974.html">DLC (1974)</a>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <a class="nav-dropdown-link" href="../wiki/treugolnik-olga-mazhor-lena.html">Треугольник: Ольга — Мажор — Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="viola" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-characters">Персонажи</a>
+      <span class="crumb-sep">/</span>
+      <span>Виола</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/personazhi.html">Персонажи</a>,         <a href="../category/obitateli-lagerya-i-tssr.html">Обитатели лагеря и ЦСР</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Виола</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Персонаж</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны мода.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~8 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Виолетта Церновна Коллайдер, Виолетта Церновна, В. Ц. Коллайдер, Коллайдер, Доктор Коллайдер</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Виола</div>
+        <div class="pi-subtitle">Врач медпункта «Совёнка» · исследовательница ЦСР</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">В дороге</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Зима 1989</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/viola-car-day.jpg" alt="Виола — В дороге" loading="lazy">
+          <figcaption class="pi-caption">Виолетта Церновна за рулём «Волги» по пути к «Совёнку» (Славя-Классик)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/viola-winter-car.jpg" alt="Виола — Зима 1989" loading="lazy">
+          <figcaption class="pi-caption">Поездка в заснеженный лагерь в декабре 1989 года (Семён-7дл — концовка «7 Дней Лета»)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Полное имя</div>
+          <div class="pi-data-value">Виолетта Церновна Коллайдер</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Должность и статус</div>
+          <div class="pi-data-value">Врач медпункта «Совёнка», доктор психологии, сотрудница <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Научная школа</div>
+          <div class="pi-data-value">Ученица Марии Трофимовой; наставница <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушки</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Главные подопечные</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> (Семён Персунов), <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a> (Александр Трофимов)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Связь с миром</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>, <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>, <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>, <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a></div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Ключевые ветки</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Основные появления</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>, <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>, <a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>, <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>, <a class="wikilink" href="../wiki/alisa-7dl.html" data-preview-slug="alisa-7dl">Алиса-7дл</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Я скептик до мозга костей, поэтому всю жизнь считала, что это часть мифологии ЦСР.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Виола</strong>, Семён-7дл, День 7 — Визит к Виоле
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#vneshnost-kharakter-i-nauchnaya-deyatelnost">Внешность, характер и научная деятельность</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#podopechnye-i-otnosheniya">Подопечные и отношения</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#znachenie-v-glubokom-lore">Значение в глубоком лоре</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Виола</strong> (полное имя — <strong>Виолетта Церновна Коллайдер</strong>) — врач медпункта пионерского лагеря «Совёнок», доктор психологии и одна из ключевых сотрудниц <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">Центра социальной реабилитации (ЦСР)</a> в «7 Дней Лета: Lost Alpha». За внешней невозмутимостью, колкой иронией и привычкой держаться на дистанции скрывается опытная исследовательница <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдрома ПСР</a> и человек, несущий тяжёлый личный груз ответственности за судьбы своих подопечных<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<h2 id="vneshnost-kharakter-i-nauchnaya-deyatelnost">Внешность, характер и научная деятельность<a class="heading-anchor" href="#vneshnost-kharakter-i-nauchnaya-deyatelnost" aria-label="Ссылка на раздел">¶</a></h2>
+<p>В обычной лагерной обстановке Виола выглядит спокойной, чуть насмешливой женщиной в белом халате и очках; одна из самых запоминающихся её черт — разные по цвету глаза<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. Она нередко шутит с пионерами, но быстро сменяет тон на сухой и жёсткий, как только речь заходит о дисциплине или безопасности<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</p>
+<p>За пределами «Совёнка» её статус куда выше, чем должность обычного лагерного врача. В заметках «Семёна-Одиночки» Семён прямо осознаёт, что добродушная, острая на язык Виола за воротами лагеря — серьёзная и влиятельная фигура научного центра<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>. Она является автором методической брошюры <em>«Что делать, если у вашего ребёнка синдром ПСР»</em>, причём раннюю редакцию пособия впоследствии переиздали в более мягком виде<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</p>
+<p>Виола была горячей поклонницей и протеже выдающегося детского психиатра <strong>Марии Трофимовой</strong> — матери <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурика</a>. После трагического исчезновения Марии в августе 1974 года именно двадцатитрёхлетняя тогда Виолетта Церновна, недавняя выпускница, взяла под опеку маленького Александра Трофимова и стала его лечащим врачом<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>. За успехи в работе с Шуриком ей присвоили степень доктора психологии (<em>doctor honoris causa</em>) без фактической защиты<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</p>
+<h2 id="podopechnye-i-otnosheniya">Подопечные и отношения<a class="heading-anchor" href="#podopechnye-i-otnosheniya" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><strong><a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a> (Александр Трофимов).</strong> Первый и самый дорогой для Виолы пациент. Она годами разрабатывала методики его адаптации, возила его в «Совёнок» и помогала «отогнуть занавеску» в мир из десятилетнего одиночества эйдетического савантизма<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> (Семён Персунов).</strong> В его медицинской карте стоит запись <em>«Находится под личным наблюдением Коллайдер В.Ц.»</em> и диагноз <em>«Синдром ПСР»</em><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>. Виола следит за состоянием подростка с лета 1986 года: именно она остановила скандал с милицией после первого срыва, в конце зимней смены 1986–1987 годов рассказала о синдроме <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольге Дмитриевне</a> и запретила <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Санычу</a> проводить над юношей изнуряющие «эксперименты» с физическими нагрузками<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup><sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup><sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup>. Мажор признаётся, что Виола — единственный человек, которого он действительно побаивается, потому что она слишком хорошо видит людей насквозь<sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a> (Борис Александрович Коломийцев).</strong> Давний соратник по наблюдению за объектом под лагерем, но их методы нередко сталкиваются. При этом именно Виола после инцидента 1974 года тайно сохранила и передала Санычу первую кассету из бункера, чтобы та не пропала во время расследования<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a> (Катерина).</strong> Ученица Виолы, которую после летней трагедии с <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Леной</a> в 1988 году направили в «Совёнок» штатным психиатром<sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>.</li><li><strong><a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>.</strong> Виола держит вожатую в курсе диагноза Мажора, но при этом не раскрывает ей всей полноты тайн <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> и ограничивает доступ к закрытым записям.</li></ul>
+<h2 id="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам<a class="heading-anchor" href="#rol-v-syuzhete-po-rutam" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-tabs" id="tabs-1"><div class="wiki-tab-buttons" role="tablist"><button type="button" class="wiki-tab-btn is-active" id="tabs-1-btn-0" role="tab" aria-selected="true" aria-controls="tabs-1-panel-0" data-tab-target="tabs-1-panel-0">Семён-7дл</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-1" role="tab" aria-selected="false" aria-controls="tabs-1-panel-1" data-tab-target="tabs-1-panel-1">Славя-Классик</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-2" role="tab" aria-selected="false" aria-controls="tabs-1-panel-2" data-tab-target="tabs-1-panel-2">Семён-Одиночка</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-3" role="tab" aria-selected="false" aria-controls="tabs-1-panel-3" data-tab-target="tabs-1-panel-3">Остальные руты</button></div><div class="wiki-tab-panels"><div class="wiki-tab-panel is-active" id="tabs-1-panel-0" role="tabpanel" aria-labelledby="tabs-1-btn-0"><p>В смене 1989 года Виола наблюдает за <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажором</a>, не выдавая, догадывается ли, что в этот раз в лагере оказался сам хозяин тела<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>. Во время похода она осматривает подобранного щенка Пирата и оставляет его в изоляторе «на карантине»<sup class="footnote-ref" id="fnref-16"><a href="#fn-16" title="Примечание 16">[16]</a></sup>.</p>
+<p>Ключевая сцена происходит в день отъезда: в разговоре <strong>«Визит к Виоле»</strong> врач внимательно выслушивает рассказ о том, что «гость» не явился, но не спешит обнадёживать подростка<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. В истинной ветке Мажор неожиданно спрашивает о применении <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> к носителю <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>.</p>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Прогноз Виолы и поездка 9 декабря 1989 года</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>Ссылаясь на дошедшие до СССР отчёты нацистских экспериментов времён Второй мировой войны, Виола предупреждает, что каждое подселение гостя разрушает часть нейронных связей носителя: шансы успешно активировать порридж резко падают уже после второго гостя у взрослых и первого у детей. У Мажора к лету 1989 года было уже шесть гостей (хотя билингвизм давал чуть более благоприятный прогноз), поэтому врач называет процедуру практически эвтаназией и категорически отказывается, подчёркивая, что утешительные истории о счастье <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стёртых</a> — лишь <em>«часть мифологии ЦСР»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>На уступку — попытаться договориться с одной из баз — она идёт лишь потому, что уверена в отказе на каждом из этапов и требует, чтобы Семён сам сообщил родителям о решении<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Тем не менее <strong>9 декабря 1989 года</strong> именно Виола везёт его на машине в пустой заснеженный «Совёнок», сопровождая добровольное стирание, породившее мир <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД</a> <em>(принятое в сообществе сокращение по прозвищам Герка, Локи и Дрища)</em><sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup>. В послесловии глазами <a class="wikilink" href="../wiki/ulyana.html" data-preview-slug="ulyana">Ульяны</a> родители Семёна пытаются засудить Ольгу и Виолу; Виола остаётся работать в ЦСР, но начинает заметно реже покидать свой кабинет<sup class="footnote-ref" id="fnref-17"><a href="#fn-17" title="Примечание 17">[17]</a></sup>.</p></div></div></div><div class="wiki-tab-panel" id="tabs-1-panel-1" role="tabpanel" aria-labelledby="tabs-1-btn-1" hidden><p>В «Славе-Классик» раскрывается самая личная и уязвимая сторона врача. На пятый день она читает пионерам ироничную и лишённую ханжества лекцию, за которую получает официальную благодарность<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup><sup class="footnote-ref" id="fnref-18"><a href="#fn-18" title="Примечание 18">[18]</a></sup>, однако после сбоя <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">«гуделки»</a> и обследования <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурика</a> и <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Слави</a> обстановка резко мрачнеет.</p>
+<div class="wiki-spoiler spoiler-level-route" data-spoiler-level="route" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🟡 Спойлеры рута</span><span class="wiki-spoiler-title">Гибель Шурика и срыв в медпункте</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><p>Вечером шестого дня, после того как <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a> кончает с собой в клубе кибернетиков, Семён застаёт Виолу в медпункте — впервые без привычной маски: в помятом халате, с потёками туши на лице и мензурками спирта<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Именно она читает Семёну предсмертное письмо своего первого пациента, в котором он просит не злиться на него и беречь детей<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</p>
+<p>На предложение успокоительного для самого Семёна Виола срывается, отвечая, почему не пьёт его сама: <em>«Потому что я дура и виновата. Я должна страдать»</em><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. После произошедшего у неё седеют виски — о чём позднее упоминает <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>, предлагая Семёну вернуться в исходный мир, где лагерь ещё не разрушен трагедией<sup class="footnote-ref" id="fnref-19"><a href="#fn-19" title="Примечание 19">[19]</a></sup>.</p></div></div></div><div class="wiki-tab-panel" id="tabs-1-panel-2" role="tabpanel" aria-labelledby="tabs-1-btn-2" hidden><p>В ветке «Ответов» <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a> узнаёт из медицинских журналов в кабинете Виолы о диагнозе <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>, и на утро шестого дня врач проводит с ним закрытый разговор о природе синдрома<sup class="footnote-ref" id="fnref-20"><a href="#fn-20" title="Примечание 20">[20]</a></sup>.</p>
+<p>Виола честно перечисляет то немногое, что известно официальной медицине: стресс как катализатор, детский возраст, возможная наследственность и сходство неизвестных причин с шизофренией<sup class="footnote-ref" id="fnref-20"><a href="#fn-20" title="Примечание 20">[20]</a></sup>. Она приводит в пример историю ребёнка с особенностями развития, спрятавшегося в чулане и пережившего внезапную подмену личности — отсылку к случаю <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурика</a><sup class="footnote-ref" id="fnref-20"><a href="#fn-20" title="Примечание 20">[20]</a></sup>. Также именно здесь Виола впервые предупреждает гостя, что ПСР способен уйти и вернуть контроль над телом хозяину, но никто из врачей не знает, куда именно он при этом попадает<sup class="footnote-ref" id="fnref-20"><a href="#fn-20" title="Примечание 20">[20]</a></sup>.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-3" role="tabpanel" aria-labelledby="tabs-1-btn-3" hidden><p>В других ветках Виола появляется реже, но остаётся важной фигурой фона: даёт лекарства и задания в «Алисе-7дл»<sup class="footnote-ref" id="fnref-21"><a href="#fn-21" title="Примечание 21">[21]</a></sup>, осматривает пострадавших в «Коммон-руте» и «Лене-Френдзоне», а в послесловии хорошей концовки «Ольги-7дл» («Чудо по имени Ольга») именно её объяснения помогают вожатой понять, почему <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> открыл гостю свои воспоминания и ушёл вместе с ним<sup class="footnote-ref" id="fnref-22"><a href="#fn-22" title="Примечание 22">[22]</a></sup>.</p></div></div></div>
+<h2 id="znachenie-v-glubokom-lore">Значение в глубоком лоре<a class="heading-anchor" href="#znachenie-v-glubokom-lore" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/viola-car-night.jpg" alt="Ночная дорога к лагерю — Виола на стыке врачебного долга и закрытых операций ЦСР" loading="lazy"><figcaption>Ночная дорога к лагерю — Виола на стыке врачебного долга и закрытых операций ЦСР</figcaption></figure>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-3"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Пределы знания официальной науки</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-3" hidden><p>Образ Виолы важен для понимания разницы между <strong>знанием учёных ЦСР</strong> и <strong>истинной картиной <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старой Дороги</a></strong>:</p>
+<ol><li><strong>Неизвестная первопричина ПСР.</strong> Виола строит рабочие гипотезы о стрессе, возрасте и генетике и искренне признаёт, что природа синдрома неясна<sup class="footnote-ref" id="fnref-20"><a href="#fn-20" title="Примечание 20">[20]</a></sup>. О том, что ПСР возникает из-за самовольного выхода на Старую Дорогу через «чёрный ход», врачам не известно — это раскрывает <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a><sup class="footnote-ref" id="fnref-23"><a href="#fn-23" title="Примечание 23">[23]</a></sup>.</li><li><strong>Механизм стабилизации Шурика.</strong> Позднее в сюжете показано, что Виола не «выводила» <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурика</a> на Старую Дорогу и не подселяла к нему гостя искусственно: мальчик случайно получил синдром вне лагеря от сильного стресса, а Виола сумела <strong>стабилизировать</strong> уже попавшую в него полустёртую личность и помочь ей восполнить пробелы психики.</li><li><strong>Скепсис к утешениям.</strong> В отличие от ведомственной пропаганды, Виола не верит на слово в «райскую жизнь» <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">стёртых</a> в созданных ими <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">фантазмах</a>. При этом даже она не может предсказать, сколько именно ещё протянет Мажор: неизбежность тяжёлого исхода очевидна, но точного срока врач не называет<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</li></ol></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/viola-car-day.jpg" alt="Дневная поездка в «Волге» Виолетты Церновны (Славя-Классик)" loading="lazy"><figcaption>Дневная поездка в «Волге» Виолетты Церновны (Славя-Классик)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/tsr-car-viola.jpg" alt="Виола — исследовательница ЦСР и лечащий врач носителей ПСР" loading="lazy"><figcaption>Виола — исследовательница ЦСР и лечащий врач носителей ПСР</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/viola-car-night.jpg" alt="Ночное дежурство и дорога (Славя-Классик)" loading="lazy"><figcaption>Ночное дежурство и дорога (Славя-Классик)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/viola-winter-car.jpg" alt="Декабрь 1989 года: дорога на последний спуск Мажора (Семён-7дл — концовка «7 Дней Лета»)" loading="lazy"><figcaption>Декабрь 1989 года: дорога на последний спуск Мажора (Семён-7дл — концовка «7 Дней Лета»)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a> — структура, в которой работает Виола.</li><li><a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a> — первый пациент и подопечный врача.</li><li><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a> — носитель ПСР под личным наблюдением В. Ц. Коллайдер.</li><li><a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a> — ученица Виолы, направленная в «Совёнок» после 1988 года.</li><li><a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a> — напарник по контролю над «Совёнком» и хранитель тайн 1974 года.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Славя-Классик, День 6 — Виола. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Славя-Классик, День 6 — История Шурика. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-7дл, День 7 — Завтрак. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-Одиночка, День 5 — Карта. Медпункт. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-Одиночка, День 5 — Вечер. Ответы. Локи. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Славя-Классик, День 6 — Утро. Вместе. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Семён-Одиночка, День 5 — Вечер. Ответы. Локи. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Ольга-7дл, День 6 — Дневник Ольги (запись от 9 июля 1986). <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Ольга-7дл, День 6 — Дневник Ольги (записи от января 1987). <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Ольга-7дл, День 6 — Дневник Ольги (лето 1987). <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Семён-7дл, День 7 — Завтрак. <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Семён-Одиночка, День 6. Ответы — Побег. Герк. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li><li id="fn-14">Семён-7дл, День 6 — Король и Королева. <a class="footnote-backref" href="#fnref-14" title="Назад к тексту">↩</a></li><li id="fn-15">Семён-7дл, День 1 — Вечерние посиделки. <a class="footnote-backref" href="#fnref-15" title="Назад к тексту">↩</a></li><li id="fn-16">Семён-7дл, День 5 — Поход; День 6 — Ужин. <a class="footnote-backref" href="#fnref-16" title="Назад к тексту">↩</a></li><li id="fn-17">Семён-7дл — концовка «7 Дней Лета». <a class="footnote-backref" href="#fnref-17" title="Назад к тексту">↩</a></li><li id="fn-18">Славя-Классик, День 5 — Лекция Виолы. <a class="footnote-backref" href="#fnref-18" title="Назад к тексту">↩</a></li><li id="fn-19">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-19" title="Назад к тексту">↩</a></li><li id="fn-20">Семён-Одиночка, День 6. Ответы — Утро. Локи. <a class="footnote-backref" href="#fnref-20" title="Назад к тексту">↩</a></li><li id="fn-21">Алиса-7дл, День 4 — Просьба Виолы; День 6 — Поручение Виолы. <a class="footnote-backref" href="#fnref-21" title="Назад к тексту">↩</a></li><li id="fn-22">Ольга-7дл — концовка «Чудо по имени Ольга» (послесловие). <a class="footnote-backref" href="#fnref-22" title="Назад к тексту">↩</a></li><li id="fn-23">Семён-7дл, День 7 — Там, где всё началось. <a class="footnote-backref" href="#fnref-23" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/alisa-7dl.html" data-preview-slug="alisa-7dl">Алиса-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-рут</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/lena-7dl.html" data-preview-slug="lena-7dl">Лена-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/miku.html" data-preview-slug="miku">Мику</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/miku-7dl.html" data-preview-slug="miku-7dl">Мику-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Славя</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Персонажи «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и его роли</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД (Герк, Локи, Дрищ)</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Героини</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/miku.html" data-preview-slug="miku">Мику</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Славя</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ulyana.html" data-preview-slug="ulyana">Ульяна</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Обитатели лагеря и ЦСР</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Виола</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/shurik.html" data-preview-slug="shurik">Шурик</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/zhenya.html" data-preview-slug="zhenya">Женя</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/personazhi.html">Персонажи</a></li>
+      <li><a class="cat-pill" href="../category/obitateli-lagerya-i-tssr.html">Обитатели лагеря и ЦСР</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">16</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">19</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(7)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/lena.html">
+              Лена <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya.html">
+              Обитатели лагеря <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#vneshnost-kharakter-i-nauchnaya-deyatelnost" data-toc-target="vneshnost-kharakter-i-nauchnaya-deyatelnost">Внешность, характер и научная деятельность</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#podopechnye-i-otnosheniya" data-toc-target="podopechnye-i-otnosheniya">Подопечные и отношения</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#rol-v-syuzhete-po-rutam" data-toc-target="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#znachenie-v-glubokom-lore" data-toc-target="znachenie-v-glubokom-lore">Значение в глубоком лоре</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора модификации «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (50)</a>
+        <span>•</span>
+        <span>Категорий: 22</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

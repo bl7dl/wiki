@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Треугольник: Ольга — Мажор — Лена — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Психологический и причинно-следственный разбор самого болезненного узла «7 Дней Лета: Lost Alpha»: как иллюзия «одного забывчивого гостя», обман 24 июля 1988 года и травма Лены свели три судьбы к развязке июля 1989 года.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 50</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa.html">Алиса</a>
+                <a class="nav-dropdown-link" href="../wiki/lena.html">Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/miku.html">Мику</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya.html">Славя</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana.html">Ульяна</a>
+                <a class="nav-dropdown-link" href="../wiki/olga.html">Ольга Дмитриевна</a>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <a class="nav-dropdown-link" href="../wiki/viola.html">Виола</a>
+                <a class="nav-dropdown-link" href="../wiki/shurik.html">Шурик</a>
+                <a class="nav-dropdown-link" href="../wiki/elektronik.html">Электроник</a>
+                <a class="nav-dropdown-link" href="../wiki/tonik.html">Тоник</a>
+                <a class="nav-dropdown-link" href="../wiki/katushka.html">Катушка</a>
+                <a class="nav-dropdown-link" href="../wiki/zhenya.html">Женя</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/kommon-rut.html">Коммон-рут</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-7dl.html">Мику-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-dj.html">Мику-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-7dl.html">Алиса-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-dj.html">Алиса-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-7dl.html">Славя-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-klassik.html">Славя-Классик</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-7dl.html">Лена-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-frendzona.html">Лена-Френдзона</a>
+                <a class="nav-dropdown-link" href="../wiki/olga-7dl.html">Ольга-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana-7dl.html">Ульяна-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-odinochka.html">Семён-Одиночка</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-7dl.html">Семён-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/dlc-1974.html">DLC (1974)</a>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <a class="nav-dropdown-link" href="../wiki/treugolnik-olga-mazhor-lena.html">Треугольник: Ольга — Мажор — Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="treugolnik-olga-mazhor-lena" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-routes">Сюжет, руты и разборы</a>
+      <span class="crumb-sep">/</span>
+      <span>Треугольник: Ольга — Мажор — Лена</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/khronologii-i-razbory.html">Хронологии и разборы</a>,         <a href="../category/olga-dmitrievna.html">Ольга Дмитриевна</a>,         <a href="../category/mazhor.html">Мажор</a>,         <a href="../category/lena.html">Лена</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Треугольник: Ольга — Мажор — Лена</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Хронология / Разбор</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны мода.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~6 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Треугольник ОД — Мажор — Лена, Треугольник Ольги, Мажора и Лены, Конфликт Ольги, Мажора и Лены</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Ольга — Мажор — Лена</div>
+        <div class="pi-subtitle">Сквозной психологический разбор</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Надлом</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Ожидание</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/triangle-fire.jpg" alt="Ольга — Мажор — Лена — Надлом" loading="lazy">
+          <figcaption class="pi-caption">Ольга Дмитриевна на фоне конфликта лета 1989 года (Лена-Френдзона / Ольга-7дл)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/triangle-olga-crying.jpg" alt="Ольга — Мажор — Лена — Ожидание" loading="lazy">
+          <figcaption class="pi-caption">Цена многолетнего самообмана (Ольга-7дл)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Охват материала</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Участники</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>, <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>, <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Затронутые руты</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>, <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>, <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>, <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Временной отрезок</div>
+          <div class="pi-data-value">1986–1989 (развязка — 24 июля 1989)</div>
+        </div>
+      </section>
+    </aside>
+
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#tri-pravdy-i-odna-illyuziya">Три правды и одна иллюзия</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#mekhanizm-razryva-kak-voznik-treugolnik">Механизм разрыва: как возник треугольник</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#1-koren-konflikta-leto-1986-leto-1988">1. Корень конфликта: лето 1986 — лето 1988</a>
+        </li>
+        <li class="toc-level-3">
+          <a href="#2-zima-1988-1989-krakh-durdu">2. Зима 1988–1989: крах «дурду»</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#razvyazka-v-dvukh-realnostyakh-iyulya-1989-goda">Развязка в двух реальностях июля 1989 года</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#pochemu-nikto-ne-byl-zlodeem">Почему никто не был злодеем</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Треугольник «Ольга — Мажор — Лена»</strong> — центральная человеческая драма «7 Дней Лета: Lost Alpha», проходящая скрытой нитью сразу через несколько рутов. В отличие от статьи <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>, которая восстанавливает точные даты записей и приездов, этот разбор сосредоточен на <strong>мотивациях, взаимных ошибках и причинно-следственных связях</strong>, которые столкнули вожатую, носителя <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдрома ПСР</a> и пионерку в тупик.</p>
+<h2 id="tri-pravdy-i-odna-illyuziya">Три правды и одна иллюзия<a class="heading-anchor" href="#tri-pravdy-i-odna-illyuziya" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Трагедия треугольника возникает потому, что к началу смены 1989 года <strong>каждый из троих живёт в собственной картине прошлого</strong>, и все три картины неполны:</p>
+<div class="table-wrap"><table class="wikitable"><thead><tr><th style="text-align:left">Участник</th><th style="text-align:left">Во что верит к лету 1989 года</th><th style="text-align:left">Чего не знает или от чего прячется</th></tr></thead><tbody><tr><td style="text-align:left"><strong><a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a></strong></td><td style="text-align:left">Что до зимы 1989 года встречалась с «одним забывчивым гостем», а <strong>«дурду»</strong> — способ вернуть его память; после разоблачения летом 1989-го решает «поставить точки над и»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup></td><td style="text-align:left">Прячется от мысли, что <strong>каждый гость — отдельный человек</strong>, и тайно готова к слиянию, которое уничтожит личность самого Мажора ради возвращения гостя<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup></td></tr><tr><td style="text-align:left"><strong><a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a></strong></td><td style="text-align:left">Что любит Ольгу ещё с 1986 года и обязан удерживать её внимание — даже ценой лжи 24 июля 1988 года и подселения чужих воспоминаний<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup></td><td style="text-align:left">Не признаётся себе, что присвоил <strong>чужую</strong> близость, а вмешательством 1988 года сломал жизнь не только Ольге, но и Лене<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup></td></tr><tr><td style="text-align:left"><strong><a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a></strong></td><td style="text-align:left">Вычислила диагноз <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a> по справочнику и уже различает настоящего Мажора и гостей; в 1988-м пережила тяжёлый срыв после ухода пятого гостя<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup></td><td style="text-align:left">По собственному признанию, сама долго <em>«притворялась слепой»</em>, не желая признавать, что в 1987 и 1988 годах танцевала с <strong>разными людьми</strong><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup></td></tr></tbody></table></div>
+<h2 id="mekhanizm-razryva-kak-voznik-treugolnik">Механизм разрыва: как возник треугольник<a class="heading-anchor" href="#mekhanizm-razryva-kak-voznik-treugolnik" aria-label="Ссылка на раздел">¶</a></h2>
+<h3 id="1-koren-konflikta-leto-1986-leto-1988">1. Корень конфликта: лето 1986 — лето 1988<a class="heading-anchor" href="#1-koren-konflikta-leto-1986-leto-1988" aria-label="Ссылка на раздел">¶</a></h3>
+<p>Ольга и Мажор формируют основу связи ещё в <strong>1986–1987 годах</strong>, когда подросток влюбляется в вожатую, а та постепенно прикипает к «взрослеющему» новичку<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. <strong>Лена</strong> входит в эту историю на втором плане: летом 1987 года её впервые приглашает на танец третий гость<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p>
+<p>Перелом происходит в <strong>июле 1988 года</strong><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>:</p>
+<ul><li>Пятый гость (<a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Семён Сычёв</a>) влюбляется в Лену, проводит с ней смену и сближается вечером пятого дня.</li><li>Разгневанный и приревновавший Мажор нарушает собственный «протокол лечения» и <strong>насильно передаёт гостю воспоминания об Ольге</strong>.</li><li><strong>24 июля 1988 года</strong> на диком пляже разрывавшийся между двумя женщинами гость получает от Лены пощёчину и досрочно <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">катапультируется</a>.</li><li>Вернув тело, <strong>сам Мажор</strong> идёт на дискотеку, убеждает Ольгу, что он «тот самый» гость (якобы вспомнивший её благодаря «дурду»), и проводит с ней два дня в лагере и неделю в городе<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup>.</li></ul>
+<p>Этот вечер порождает одновременно <strong>все три раны треугольника</strong>:</p>
+<ol><li>Лена переживает внезапное крушение первой любви и в конце смены 1988 года доходит до попытки самоубийства (после чего в лагерь присылают <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушку</a>) и пытается выйти на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старую Дорогу</a><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>.</li><li>Ольга получает иллюзию взаимности, за которую держится всю осень 1988 года.</li><li>Мажор впервые совершает прямой обман, за который вскоре платит потерей доверия.</li></ol>
+<h3 id="2-zima-1988-1989-krakh-durdu">2. Зима 1988–1989: крах «дурду»<a class="heading-anchor" href="#2-zima-1988-1989-krakh-durdu" aria-label="Ссылка на раздел">¶</a></h3>
+<p><strong>1 января 1989 года</strong> прибывает шестой гость — и закономерно <strong>не узнаёт Ольгу</strong>. Ложь Мажора об «исцелившей памяти» рушится мгновенно. Ольга вырывает страницу из дневника между 1 и 9 января и отправляет Мажору на Кубу уничтожающее письмо (<em>«Мне хочется отмыться от этой грязи. Предала его из-за тебя»</em>)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<h2 id="razvyazka-v-dvukh-realnostyakh-iyulya-1989-goda">Развязка в двух реальностях июля 1989 года<a class="heading-anchor" href="#razvyazka-v-dvukh-realnostyakh-iyulya-1989-goda" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Сравнение «Ольги-7дл» и «Семёна-7дл»</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>В июле 1989 года одна и та же накопленная боль разрешается двумя разными путями — в зависимости от того, пришёл ли в тело Мажора седьмой гость:</p>
+<ul><li><strong>С гостем (<a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a> и <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a>).</strong> Ольга вновь отгораживается за служебным статусом, но всё же селит гостя у себя, втайне надеясь на чудо «дурду»<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>. Лена, всё ещё хранящая память о 1988 годе, воспринимает сближение Семёна с вожатой как повторение старого предательства. В послесловии хорошей концовки «Чудо по имени Ольга» слияние сознаний Мажора и гостя всё-таки происходит — но герой выбирает возвращение в свой мир и уводит Мажора с собой<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</li><li><strong>Без гостя (<a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>).</strong> Приехавший в одиночку Мажор сталкивается с обеими женщинами лицом к лицу:<ul><li>На диком пляже (<strong>«Смирение»</strong>) Лена без истерики признаётся, что знает о ПСР и больше не винит самого Мажора, но впервые раскрывает ему правду о гибели сестры Алёны<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li><li>У автобусной остановки <strong>24 июля</strong> (<strong>«Маски сброшены»</strong>) Ольга кладёт перед Мажором синий ежедневник. Оба вслух признают, что врали сами себе — он, присваивая чужие чувства, она, ожидая, что гость «съест» живого подростка, лишь бы вернуть того, кого она любила<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li></ul></li></ul></div></div>
+<h2 id="pochemu-nikto-ne-byl-zlodeem">Почему никто не был злодеем<a class="heading-anchor" href="#pochemu-nikto-ne-byl-zlodeem" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-callout callout-lore"><div class="wiki-callout-title">Узел без однозначного виновного</div><div class="wiki-callout-body"><p>Главная особенность этого треугольника в «7 Дней Лета: Lost Alpha» — <strong>отсутствие простого антагониста</strong>:</p>
+<ul><li><strong>Ольга</strong> любила несуществующий «составной» образ, собранный из нескольких разных гостей, но искренне боялась снова оказаться обманутой и остаться в одиночестве<sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</li><li><strong>Мажор</strong> в 1988 году поступил эгоистично, но сам был семнадцатилетним подростком, запертым в теле, которое раз в полгода занимает чужое сознание, и уже осознавал, что каждый новый гость приближает разрушение его рассудка<sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li><li><strong>Лена</strong> оказалась втянута в чужой роман, не зная о механизме подселений, и к 1989 году нашла в себе силы посмотреть правде в глаза первой — раньше обоих старших участников<sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</li></ul></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/diary-1989-lena-beach.jpg" alt="Разговор Лены и Мажора о гостях 1987–1988 годов (Семён-7дл, День 6 — Смирение)" loading="lazy"><figcaption>Разговор Лены и Мажора о гостях 1987–1988 годов (Семён-7дл, День 6 — Смирение)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/diary-1989-masks-off.jpg" alt="Снятие масок 24 июля 1989 года (Семён-7дл, День 6 — Маски сброшены)" loading="lazy"><figcaption>Снятие масок 24 июля 1989 года (Семён-7дл, День 6 — Маски сброшены)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/triangle-fire.jpg" alt="Ольга Дмитриевна в разгар внутреннего конфликта (Ольга-7дл / Лена-Френдзона)" loading="lazy"><figcaption>Ольга Дмитриевна в разгар внутреннего конфликта (Ольга-7дл / Лена-Френдзона)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/lena-island.jpg" alt="Разрыв между миром желаемого и реальностью (Лена-Френдзона)" loading="lazy"><figcaption>Разрыв между миром желаемого и реальностью (Лена-Френдзона)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a> — полная таблица дат и записей 1986–1989 годов.</li><li><a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>, <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>, <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a> — биографии всех троих участников.</li><li><a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>, <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>, <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a> — руты, в которых разворачивается конфликт.</li><li><a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a> — механизм досрочного ухода пятого гостя 24 июля 1988 года.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Семён-Одиночка, День 4–5 — Дневник Ольги (части 1 и 2). <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Ольга-7дл, День 6 — Дневник ч. 3; Горечь; Прощение. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Семён-7дл, День 6 — Маски сброшены. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-7дл, День 5 — Воспоминание 1988. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-7дл, День 6 — Смирение. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">Семён-7дл, День 6 — Король и Королева <em>(упоминание Катушки и последствий лета 1988 года)</em>. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Ольга-7дл — концовка «Чудо по имени Ольга» <em>(послесловие)</em>. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Семён-7дл, День 7 — Визит к Виоле. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Хронология дневников ОД и приездов Мажора</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Сюжет, руты и разборы 7DL</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Руты героинь</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/miku-7dl.html" data-preview-slug="miku-7dl">Мику-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/miku-dj.html" data-preview-slug="miku-dj">Мику-Диджей</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/alisa-7dl.html" data-preview-slug="alisa-7dl">Алиса-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/alisa-dj.html" data-preview-slug="alisa-dj">Алиса-Диджей</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya-7dl.html" data-preview-slug="slavya-7dl">Славя-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena-7dl.html" data-preview-slug="lena-7dl">Лена-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena-frendzona.html" data-preview-slug="lena-frendzona">Лена-Френдзона</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/olga-7dl.html" data-preview-slug="olga-7dl">Ольга-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ulyana-7dl.html" data-preview-slug="ulyana-7dl">Ульяна-7дл</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и общие ветки</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-рут</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/semen-7dl.html" data-preview-slug="semen-7dl">Семён-7дл</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/dlc-1974.html" data-preview-slug="dlc-1974">DLC (1974)</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Хронологии и разборы</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html" data-preview-slug="khronologiya-dnevnikov-od-i-priezdov-mazhora">Дневники ОД и приезды Мажора</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Треугольник: ОД — Мажор — Лена</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/razbor-iskorki.html" data-preview-slug="razbor-iskorki">Разбор «Искорки»</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/moya-miku.html" data-preview-slug="moya-miku">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/khronologii-i-razbory.html">Хронологии и разборы</a></li>
+      <li><a class="cat-pill" href="../category/olga-dmitrievna.html">Ольга Дмитриевна</a></li>
+      <li><a class="cat-pill" href="../category/mazhor.html">Мажор</a></li>
+      <li><a class="cat-pill" href="../category/lena.html">Лена</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">16</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">19</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(7)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/lena.html">
+              Лена <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya.html">
+              Обитатели лагеря <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#tri-pravdy-i-odna-illyuziya" data-toc-target="tri-pravdy-i-odna-illyuziya">Три правды и одна иллюзия</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#mekhanizm-razryva-kak-voznik-treugolnik" data-toc-target="mekhanizm-razryva-kak-voznik-treugolnik">Механизм разрыва: как возник треугольник</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#1-koren-konflikta-leto-1986-leto-1988" data-toc-target="1-koren-konflikta-leto-1986-leto-1988">1. Корень конфликта: лето 1986 — лето 1988</a>
+      </li>
+      <li class="rail-toc-lvl-3">
+        <a href="#2-zima-1988-1989-krakh-durdu" data-toc-target="2-zima-1988-1989-krakh-durdu">2. Зима 1988–1989: крах «дурду»</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#razvyazka-v-dvukh-realnostyakh-iyulya-1989-goda" data-toc-target="razvyazka-v-dvukh-realnostyakh-iyulya-1989-goda">Развязка в двух реальностях июля 1989 года</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#pochemu-nikto-ne-byl-zlodeem" data-toc-target="pochemu-nikto-ne-byl-zlodeem">Почему никто не был злодеем</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора модификации «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (50)</a>
+        <span>•</span>
+        <span>Категорий: 22</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

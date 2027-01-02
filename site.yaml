@@ -112,6 +112,8 @@ nav:
         text: "Тоник"
       - slug: katushka
         text: "Катушка"
+      - slug: zhenya
+        text: "Женя"
   - label: "Сюжет и разборы"
     section: routes
     items:
@@ -141,6 +143,8 @@ nav:
         text: "Семён-Одиночка"
       - slug: semen-7dl
         text: "Семён-7дл"
+      - slug: dlc-1974
+        text: "DLC (1974)"
       - slug: khronologiya-dnevnikov-od-i-priezdov-mazhora
         text: "Хронология дневников ОД и приездов Мажора"
       - slug: treugolnik-olga-mazhor-lena

@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-spoiler-shield="base" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шурик — 7 Дней Лета: Lost Alpha Вики</title>
+  <meta name="description" content="Александр Трофимов — пионер из клуба кибернетики, сын психиатра Марии Трофимовой и эйдетический савант, которого стабилизировала Виола; автор схемы «Глушилки» («Алгоритма»), унаследованной от полустёртого двойника из технофантазма.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/fandom.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('7dl-wiki-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        var shield = localStorage.getItem('7dl-wiki-spoiler-shield');
+        if (shield === 'base' || shield === 'route' || shield === 'meta') {
+          document.documentElement.setAttribute('data-spoiler-shield', shield);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="fandom-topbar">
+    <div class="fandom-topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">
+          <img class="topbar-logo" src="../assets/img/favicon.svg" alt="7ДЛ" width="24" height="24">
+          <span class="topbar-brand-text">7 Дней Лета: Lost Alpha Вики</span>
+        </a>
+        <a class="topbar-quick-link" href="../all-pages.html">Все статьи</a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <label class="sr-only" for="wiki-search-input">Поиск по вики</label>
+        <input
+          id="wiki-search-input"
+          class="topbar-search-input"
+          type="search"
+          placeholder="Поиск по статьям, псевдонимам, главам… (/)"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="wiki-search-results"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="wiki-search-results" class="search-dropdown" hidden></div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="shield-control" title="Уровень автоматически раскрываемых спойлеров">
+          <span class="shield-label">Щит:</span>
+          <button type="button" class="shield-btn" data-shield-set="base" title="Скрывать спойлеры рутов и глубокого лора">🟢</button>
+          <button type="button" class="shield-btn" data-shield-set="route" title="Показывать спойлеры рутов, скрывать спойлеры глубокого лора">🟡</button>
+          <button type="button" class="shield-btn" data-shield-set="meta" title="Раскрывать все спойлер-блоки">🔴</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" title="Переключить светлую/тёмную тему" aria-label="Переключить тему">
+          <span class="theme-icon-light">☀</span>
+          <span class="theme-icon-dark">☾</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="community-nav" aria-label="Меню">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="community-header-wrap">
+    <div class="community-header">
+      <div class="community-header-top">
+        <a class="community-emblem-link" href="../index.html" aria-label="На главную">
+          <div class="community-emblem">7ДЛ</div>
+        </a>
+        <div class="community-identity">
+          <div class="community-tagline">Lost Alpha • Устройство мира, персонажи, сюжеты и архив</div>
+          <div class="community-title-row">
+            <a class="community-title" href="../index.html">7 Дней Лета: Lost Alpha Вики</a>
+            <span class="community-counter">Статей: 50</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="community-nav" id="community-nav" aria-label="Навигация по разделам">
+        <ul class="community-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Главная</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Устройство мира <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/multivers.html">Мультиверс</a>
+                <a class="nav-dropdown-link" href="../wiki/fantazmy.html">Фантазмы</a>
+                <a class="nav-dropdown-link" href="../wiki/porridzh.html">Порридж</a>
+                <a class="nav-dropdown-link" href="../wiki/stertye.html">Стёртые</a>
+                <a class="nav-dropdown-link" href="../wiki/doroga.html">Дорога</a>
+                <a class="nav-dropdown-link" href="../wiki/ogonki.html">Огоньки</a>
+                <a class="nav-dropdown-link" href="../wiki/teni.html">Тени</a>
+                <a class="nav-dropdown-link" href="../wiki/psr.html">ПСР</a>
+                <a class="nav-dropdown-link" href="../wiki/kvank.html">Кванк</a>
+                <a class="nav-dropdown-link" href="../wiki/katapulta.html">Катапульта</a>
+                <a class="nav-dropdown-link" href="../wiki/tsr-i-komitet.html">ЦСР и Комитет</a>
+                <a class="nav-dropdown-link" href="../wiki/glushilka.html">Глушилка</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn is-active" aria-expanded="false">
+              Персонажи <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/gld.html">ГЛД (Герк, Локи, Дрищ)</a>
+                <a class="nav-dropdown-link" href="../wiki/mazhor.html">Мажор</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa.html">Алиса</a>
+                <a class="nav-dropdown-link" href="../wiki/lena.html">Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/miku.html">Мику</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya.html">Славя</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana.html">Ульяна</a>
+                <a class="nav-dropdown-link" href="../wiki/olga.html">Ольга Дмитриевна</a>
+                <a class="nav-dropdown-link" href="../wiki/yulya.html">Юля</a>
+                <a class="nav-dropdown-link" href="../wiki/sanych.html">Саныч (Борис Александрович)</a>
+                <a class="nav-dropdown-link" href="../wiki/viola.html">Виола</a>
+                <a class="nav-dropdown-link" href="../wiki/shurik.html">Шурик</a>
+                <a class="nav-dropdown-link" href="../wiki/elektronik.html">Электроник</a>
+                <a class="nav-dropdown-link" href="../wiki/tonik.html">Тоник</a>
+                <a class="nav-dropdown-link" href="../wiki/katushka.html">Катушка</a>
+                <a class="nav-dropdown-link" href="../wiki/zhenya.html">Женя</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              Сюжет и разборы <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/kommon-rut.html">Коммон-рут</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-7dl.html">Мику-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/miku-dj.html">Мику-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-7dl.html">Алиса-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/alisa-dj.html">Алиса-Диджей</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-7dl.html">Славя-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/slavya-klassik.html">Славя-Классик</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-7dl.html">Лена-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/lena-frendzona.html">Лена-Френдзона</a>
+                <a class="nav-dropdown-link" href="../wiki/olga-7dl.html">Ольга-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/ulyana-7dl.html">Ульяна-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-odinochka.html">Семён-Одиночка</a>
+                <a class="nav-dropdown-link" href="../wiki/semen-7dl.html">Семён-7дл</a>
+                <a class="nav-dropdown-link" href="../wiki/dlc-1974.html">DLC (1974)</a>
+                <a class="nav-dropdown-link" href="../wiki/khronologiya-dnevnikov-od-i-priezdov-mazhora.html">Хронология дневников ОД и приездов Мажора</a>
+                <a class="nav-dropdown-link" href="../wiki/treugolnik-olga-mazhor-lena.html">Треугольник: Ольга — Мажор — Лена</a>
+                <a class="nav-dropdown-link" href="../wiki/razbor-iskorki.html">Разбор концовки «Искорка»</a>
+                <a class="nav-dropdown-link" href="../wiki/moya-miku.html">«Мёрзну без тебя», «Моя Мику» и «С новым счастьем!»</a>
+                <a class="nav-dropdown-link" href="../wiki/tekhnosny-i-shurik.html">Техносны и Шурик</a>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              История и архив <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+                <a class="nav-dropdown-link" href="../wiki/rannyaya-istoriya-7dl.html">Ранняя история 7ДЛ</a>
+                <a class="nav-dropdown-link" href="../wiki/poslednyaya-kaplya.html">Последняя капля</a>
+                <a class="nav-dropdown-link" href="../wiki/kratkaya-istoriya-piva.html">Краткая история 7дл</a>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Хронология выхода рутов и обновлений</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Изменения сюжета и старые арты</span>
+                <span class="nav-dropdown-missing" title="Статья ещё не написана">Архив: Старая дорога и концовки Септима</span>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../all-pages.html">Индекс и категории</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="fandom-shell">
+    <div class="page-container">
+      <main class="page-main">
+<article class="wiki-article" data-page-slug="shurik" data-page-spoiler="meta">
+  <div class="article-top-bar">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a>
+      <span class="crumb-sep">/</span>
+      <a href="../index.html#sec-characters">Персонажи</a>
+      <span class="crumb-sep">/</span>
+      <span>Шурик</span>
+    </nav>
+    <div class="top-categories">
+      в категории:
+        <a href="../category/personazhi.html">Персонажи</a>,         <a href="../category/obitateli-lagerya-i-tssr.html">Обитатели лагеря и ЦСР</a>    </div>
+  </div>
+
+  <header class="article-header">
+    <h1 class="article-title">Шурик</h1>
+    <div class="article-meta-pills">
+      <span class="meta-pill type-pill">Персонаж</span>
+      <span class="meta-pill spoiler-pill spoiler-pill-meta" title="Устройство мультиверса, порридж, стёртые, хронология Мажора и сквозные тайны мода.">
+        🔴 Глубокий лор
+      </span>
+      <span class="meta-pill time-pill">~6 мин. чтения</span>
+      <span class="meta-pill alias-pill">Также: Александр Трофимов, Саша Трофимов, Трофимов Александр</span>
+    </div>
+  </header>
+
+
+  <div class="article-notice notice-meta-spoiler">
+    <strong>Внимание: спойлеры глубокого лора.</strong> Статья раскрывает устройство вселенной «7 Дней Лета: Lost Alpha», природу аномалий и сквозные тайны сюжета.
+  </div>
+
+  <div class="article-body-wrap">
+    <aside class="portable-infobox" aria-label="Инфобокс статьи">
+      <div class="pi-header">
+        <div class="pi-title">Шурик</div>
+        <div class="pi-subtitle">Глава клуба кибернетики · подопечный Виолы</div>
+      </div>
+
+      <div class="pi-media-tabs">
+        <div class="pi-image-tabs-bar">
+          <button type="button" class="pi-image-tab-btn is-active" data-pi-img-idx="0">Знакомство</button>
+          <button type="button" class="pi-image-tab-btn" data-pi-img-idx="1">Портрет</button>
+        </div>
+        <figure class="pi-media" data-pi-img-panel="0">
+          <img src="../assets/img/art/shurik-meeting.jpg" alt="Шурик — Знакомство" loading="lazy">
+          <figcaption class="pi-caption">Встреча с Шуриком в подземных катакомбах (Славя-Классик, День 4 — Катакомбы)</figcaption>
+        </figure>
+        <figure class="pi-media is-hidden" data-pi-img-panel="1">
+          <img src="../assets/img/art/tekhnosny-shurik.jpg" alt="Шурик — Портрет" loading="lazy">
+          <figcaption class="pi-caption">Шурик — сборщик технической завесы «Алгоритм» (Славя-Классик)</figcaption>
+        </figure>
+      </div>
+
+      <section class="pi-group">
+        <h3 class="pi-group-header">Общие сведения</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Полное имя</div>
+          <div class="pi-data-value">Александр Трофимов</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Роль в лагере</div>
+          <div class="pi-data-value">Участник / руководитель клуба кибернетики</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Семья</div>
+          <div class="pi-data-value">Мать — Мария Трофимова; тётя — Анна Трофимова; отец — А. М. Трофимов (директор лагеря)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Опекун и врач</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a> (Виолетта Церновна Коллайдер)</div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевое изобретение</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a> («Алгоритм»)</div>
+        </div>
+      </section>
+      <section class="pi-group">
+        <h3 class="pi-group-header">Связь с лором</h3>
+        <div class="pi-data">
+          <div class="pi-data-label">Особенности</div>
+          <div class="pi-data-value">Эйдетический савантизм, <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдром ПСР</a>, <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">технофантазм</a></div>
+        </div>
+        <div class="pi-data">
+          <div class="pi-data-label">Ключевые ветки</div>
+          <div class="pi-data-value"><a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>, <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a></div>
+        </div>
+      </section>
+    </aside>
+
+    <figure class="wiki-quote wiki-epigraph">
+      <blockquote>«Я с трёх лет жил в сверкающей чёрной пустоте, полной математических формул, расчётов и интуитивно понятных правил.»</blockquote>
+      <figcaption class="wiki-quote-cite">
+        — <strong>Шурик</strong>, Славя-Классик, День 6 — История Шурика
+      </figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc-header">
+        <span class="toc-title">Содержание</span>
+        <button type="button" class="toc-toggle" aria-expanded="true">[скрыть]</button>
+      </div>
+      <ol class="toc-list">
+        <li class="toc-level-2">
+          <a href="#proiskhozhdenie-i-detstvo">Происхождение и детство</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#sliyanie-s-slepym-i-tekhnofantazm">Слияние с «Слепым» и технофантазм</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#klyuchevye-kadry">Ключевые кадры</a>
+        </li>
+        <li class="toc-level-2">
+          <a href="#svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="article-content">
+      <p><strong>Шурик</strong> (полное имя — <strong>Александр Трофимов</strong>) — пионер в очках из кружка кибернетики, напарник <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроника</a> и один из самых трагических второстепенных героев «7 Дней Лета: Lost Alpha». На первый взгляд он кажется обычным рассеянным отличником и любителем техники, однако в глубинных ветках мода именно с его биографией связаны происхождение <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилки</a> («Алгоритма»), природа <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">техноснов</a> и последствия катастрофы 1974 года<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-3"><a href="#fn-3" title="Примечание 3">[3]</a></sup>.</p>
+<h2 id="proiskhozhdenie-i-detstvo">Происхождение и детство<a class="heading-anchor" href="#proiskhozhdenie-i-detstvo" aria-label="Ссылка на раздел">¶</a></h2>
+<p>Александр — сын выдающегося детского психиатра <strong>Марии Трофимовой</strong> и племянник медсестры <strong>Анны Трофимовой</strong>; на табличке кабинета директора в «Семёне-Одиночке» значится фамилия и инициалы <strong>А. М. Трофимов</strong>, что указывает на связь семьи с руководством лагеря<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-4"><a href="#fn-4" title="Примечание 4">[4]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup>.</p>
+<p>В августе 1974 года в старом лагере произошла трагедия: мать Шурика бросилась спасать Алису Сидорову от подземного <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджа</a> и сама подверглась стиранию, а её сестра Анна не выдержала произошедшего и покончила с собой<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-5"><a href="#fn-5" title="Примечание 5">[5]</a></sup><sup class="footnote-ref" id="fnref-6"><a href="#fn-6" title="Примечание 6">[6]</a></sup>. На столе в клубе кибернетиков сохранились две фотографии: на первой четырёхлетний Шурик стоит между матерью и тётей и смотрит мимо объектива; на второй ему около тринадцати, справа вместо тёти стоит <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a>, а взгляд матери кажется неуловимо изменившимся<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>С раннего детства у Александра диагностировали тяжёлые особенности психики — лунатизм, рассеянность, эпилепсию и <strong>эйдетический савантизм</strong> («человек-калькулятор»)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Сам он вспоминал первые десять лет своей жизни как пребывание в замкнутой пустоте из чисел и формул, откуда он «просыпался» лишь тогда, когда его просили что-нибудь сосчитать или запомнить<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>После исчезновения матери опеку над мальчиком взяла на себя её протеже <strong><a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виолетта Церновна Коллайдер</a></strong><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Шурик стал её главным пациентом: за годы работы он научился обслуживать себя, ходить в обычную школу, разговаривать с людьми и воспринимать окружающий мир, оставив прежний мир чисел лишь небольшим «островком», куда можно спрятаться от тревог<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Позднее Виола стала регулярно брать его с собой в «Совёнок»<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<h2 id="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам<a class="heading-anchor" href="#rol-v-syuzhete-po-rutam" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-tabs" id="tabs-1"><div class="wiki-tab-buttons" role="tablist"><button type="button" class="wiki-tab-btn is-active" id="tabs-1-btn-0" role="tab" aria-selected="true" aria-controls="tabs-1-panel-0" data-tab-target="tabs-1-panel-0">Славя-Классик</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-1" role="tab" aria-selected="false" aria-controls="tabs-1-panel-1" data-tab-target="tabs-1-panel-1">Семён-Одиночка</button><button type="button" class="wiki-tab-btn" id="tabs-1-btn-2" role="tab" aria-selected="false" aria-controls="tabs-1-panel-2" data-tab-target="tabs-1-panel-2">Остальные руты</button></div><div class="wiki-tab-panels"><div class="wiki-tab-panel is-active" id="tabs-1-panel-0" role="tabpanel" aria-labelledby="tabs-1-btn-0"><p>Именно в «Славе-Классик» раскрываются истинная биография Шурика и его связь с <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилкой</a>. На четвёртый день юноша жалуется на тошноту и недомогание рядом с клубом кибернетиков, где на чердаке работает странный низкочастотный прибор — «гуделка»<sup class="footnote-ref" id="fnref-7"><a href="#fn-7" title="Примечание 7">[7]</a></sup>.</p>
+<p>После сбоя устройства Шурик, стремясь понять природу угрозы и не допустить новых жертв, сам спускается в подземные шахты и сталкивается с <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">порриджем</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</p>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-1"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">История Шурика, предсмертное письмо и трагедия 6-го дня</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-1" hidden><p>Вечером шестого дня в сцене <strong>«История Шурика»</strong> он впервые почти без заиканий рассказывает Семёну о своём детстве, двух фотографиях и опеке Виолы<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Его пугает не только то, что он вдруг не смог перемножить в уме четырёхзначные числа, но и новая, пустая тишина внутри: он ясно отличает прежний савантизм от наступающего стирания — <em>«Настоящее небытие, хуже смерти»</em><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. В этот же миг он впервые сам поражается странному вопросу: откуда вообще у него в голове взялись чертежи «гуделки» (<em>«Не в „технике“ же „молодёжи“ напечатали схему устройства?»</em>)<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>.</p>
+<p>Попросив Семёна подождать четверть часа у крыльца, Шурик заходит в клуб и кончает с собой, повесившись над рабочим столом; на его лице застывает безмятежная улыбка<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. Первой его находит <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a><sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup>. В предсмертном письме <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виоле</a> он связывает подземную аномалию с гибелью матери и тёти и пишет, что <em>«больше никто не должен встречаться с ней»</em>, надеясь, что на этот раз лагерь не перенесут, а закроют<sup class="footnote-ref" id="fnref-9"><a href="#fn-9" title="Примечание 9">[9]</a></sup>.</p></div></div></div><div class="wiki-tab-panel" id="tabs-1-panel-1" role="tabpanel" aria-labelledby="tabs-1-btn-1" hidden><p>В «Семёне-Одиночке» Шурик остаётся замкнутым, погружённым в книги подростком: во время помощи кибернетикам он почти не участвует в возне со стеклом и не реагирует на угрозы Виолы<sup class="footnote-ref" id="fnref-10"><a href="#fn-10" title="Примечание 10">[10]</a></sup>.</p>
+<p>На пятый день в ветке «Ответов» <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Герка</a> именно следы Шурика приводят Семёна и <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроника</a> к пыльному люку в подземный ход; сам же Шурик оказывается у Виолы в изоляторе (Электроник уклоняется от подробностей, называя случившееся «несчастным случаем на производстве», а Ольга говорит, что он упал, чиня антенну)<sup class="footnote-ref" id="fnref-11"><a href="#fn-11" title="Примечание 11">[11]</a></sup><sup class="footnote-ref" id="fnref-12"><a href="#fn-12" title="Примечание 12">[12]</a></sup>.</p>
+<p>А в ветке «Ответов» <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">Локи</a> <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a> — не называя имени вслух — описывает случай мальчика с аутизмом, который на важном собрании спрятался в чулан и после резкого стресса, когда его силой выволок завхоз, вдруг заговорил как совершенно другой человек<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>. Это прямое подтверждение, что синдром <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a> Шурик приобрёл <strong>не в «Совёнке»</strong>, а за его пределами из-за сильного стресса.</p></div><div class="wiki-tab-panel" id="tabs-1-panel-2" role="tabpanel" aria-labelledby="tabs-1-btn-2" hidden><p>В «Коммон-руте» и большинстве романтических веток Шурик выступает напарником <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроника</a> по кружку кибернетики и участником карточного турнира<sup class="footnote-ref" id="fnref-14"><a href="#fn-14" title="Примечание 14">[14]</a></sup>. На отъезде в «Славе-Классик» (в сцене «Отъезд. Опоздал») именно его отсутствие среди собравшихся пионеров молча напоминает о произошедшей накануне трагедии<sup class="footnote-ref" id="fnref-15"><a href="#fn-15" title="Примечание 15">[15]</a></sup>.</p></div></div></div>
+<h2 id="sliyanie-s-slepym-i-tekhnofantazm">Слияние с «Слепым» и технофантазм<a class="heading-anchor" href="#sliyanie-s-slepym-i-tekhnofantazm" aria-label="Ссылка на раздел">¶</a></h2>
+<figure class="wiki-figure wiki-figure-right"><img src="../assets/img/art/shurik-leaving.jpg" alt="Отряд без Шурика перед отъездом (Славя-Классик, День 7 — Отъезд. Опоздал)" loading="lazy"><figcaption>Отряд без Шурика перед отъездом (Славя-Классик, День 7 — Отъезд. Опоздал)</figcaption></figure>
+<div class="wiki-spoiler spoiler-level-meta" data-spoiler-level="meta" data-spoiler-open="false"><button type="button" class="wiki-spoiler-toggle" aria-expanded="false" aria-controls="spoiler-body-2"><span class="wiki-spoiler-badge">🔴 Глубокий лор</span><span class="wiki-spoiler-title">Замкнутая петля и происхождение «Алгоритма»</span><span class="wiki-spoiler-state">Показать</span></button><div class="wiki-spoiler-body" id="spoiler-body-2" hidden><p>Полную картину судьбы Александра складывают воедино <strong><a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">техносны</a></strong> из «Слави-Классик» и рассказ <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныча</a><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>:</p>
+<ol><li><strong>Контакт с порриджем.</strong> Спустившись в шахты после сбоя «гуделки», Шурик подвергается воздействию аномалии; из части его сознания возникает <strong>технофантазм</strong> — мрачный мир будущего, где идёт война за первовещество<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Жертва «Слепого».</strong> В этом технофантазме двойник Шурика (в сообществе — <strong><a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">кванк</a></strong>) с позывным <strong>«Слепой»</strong> прорывается к порриджу, расшифровывает принцип подавления его внушения («Алгоритм»), передаёт схему и успевает подорвать себя гранатой до окончательного стирания — утратив почти все воспоминания и цельность личности<sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup>.</li><li><strong>Стабилизация у Виолы.</strong> Полустёртое сознание «Слепого» через <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">синдром ПСР</a> (случайно активированный у мальчика сильным стрессом вне лагеря) сливается с юным савантом Александром Трофимовым, не обладавшим полноценным собственным «я»<sup class="footnote-ref" id="fnref-13"><a href="#fn-13" title="Примечание 13">[13]</a></sup>. Виола <strong>не подселяла</strong> гостя намеренно и не выводила Шурика на <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Старую Дорогу</a> — она сумела <strong>стабилизировать</strong> слияние, благодаря чему две неполные личности образовали одну цельную.</li><li><strong>Сборка «Глушилки».</strong> Единственным ясным осадком, сохранившимся от «Слепого», оказалось подсознательное знание принципа подавления аномалии — по нему Шурик и собрал на чердаке кружка <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">«Алгоритм»</a> («Глушилку»), решив задачу, над которой десятилетиями бились учёные<sup class="footnote-ref" id="fnref-1"><a href="#fn-1" title="Примечание 1">[1]</a></sup><sup class="footnote-ref" id="fnref-2"><a href="#fn-2" title="Примечание 2">[2]</a></sup><sup class="footnote-ref" id="fnref-8"><a href="#fn-8" title="Примечание 8">[8]</a></sup>.</li></ol>
+<p>Подробнее хронология трёх снов и структура этой петли разобраны в статье <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>.</p></div></div>
+<h2 id="klyuchevye-kadry">Ключевые кадры<a class="heading-anchor" href="#klyuchevye-kadry" aria-label="Ссылка на раздел">¶</a></h2>
+<div class="wiki-gallery"><figure class="wiki-gallery-item"><img src="../assets/img/art/shurik-meeting.jpg" alt="Встреча с Шуриком под лагерем (Славя-Классик, День 4 — Катакомбы)" loading="lazy"><figcaption>Встреча с Шуриком под лагерем (Славя-Классик, День 4 — Катакомбы)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/tekhnosny-shurik.jpg" alt="Шурик в полумраке подземных ходов (Славя-Классик)" loading="lazy"><figcaption>Шурик в полумраке подземных ходов (Славя-Классик)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/glushilka-club-candle.jpg" alt="Клуб кибернетиков — место работы и гибели Шурика (Славя-Классик, День 6 — История Шурика)" loading="lazy"><figcaption>Клуб кибернетиков — место работы и гибели Шурика (Славя-Классик, День 6 — История Шурика)</figcaption></figure><figure class="wiki-gallery-item"><img src="../assets/img/art/shurik-leaving.jpg" alt="Опустевшее место в отряде после трагедии (Славя-Классик, День 7 — Отъезд. Опоздал)" loading="lazy"><figcaption>Опустевшее место в отряде после трагедии (Славя-Классик, День 7 — Отъезд. Опоздал)</figcaption></figure></div>
+<h2 id="svyazi-s-drugimi-statyami">Связи с другими статьями<a class="heading-anchor" href="#svyazi-s-drugimi-statyami" aria-label="Ссылка на раздел">¶</a></h2>
+<ul><li><a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a> — подробный разбор трёх снов и замкнутого цикла.</li><li><a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a> — устройство, собранное Шуриком по подсознательной схеме «Слепого».</li><li><a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a> — лечащий врач и опекун Александра.</li><li><a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a> — напарник по кружку кибернетики.</li><li><a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a> — основной рут, раскрывающий историю Шурика.</li></ul>
+    </div>
+
+    <section class="article-footnotes" id="footnotes">
+      <h2>Примечания и источники</h2>
+      <ol class="footnotes-list"><li id="fn-1">Славя-Классик, День 6 — История Шурика. <a class="footnote-backref" href="#fnref-1" title="Назад к тексту">↩</a></li><li id="fn-2">Славя-Классик, День 4 — Техносон; День 6 — Утро. Техносон; День 7 — Техносон. <a class="footnote-backref" href="#fnref-2" title="Назад к тексту">↩</a></li><li id="fn-3">Славя-Классик, День 4 — Гуделка. <a class="footnote-backref" href="#fnref-3" title="Назад к тексту">↩</a></li><li id="fn-4">Семён-Одиночка, День 4 — Вечер. Администрация. <a class="footnote-backref" href="#fnref-4" title="Назад к тексту">↩</a></li><li id="fn-5">Семён-Одиночка, День 6. Ответы — Побег. Герк. <a class="footnote-backref" href="#fnref-5" title="Назад к тексту">↩</a></li><li id="fn-6">DLC (1974), Алиса — Цена Счастья <em>(упоминание тёти Ани)</em>. <a class="footnote-backref" href="#fnref-6" title="Назад к тексту">↩</a></li><li id="fn-7">Славя-Классик, День 4 — Гуделка; День 6 — Проблемы Шурика. <a class="footnote-backref" href="#fnref-7" title="Назад к тексту">↩</a></li><li id="fn-8">Славя-Классик, День ??? — Порридж. <a class="footnote-backref" href="#fnref-8" title="Назад к тексту">↩</a></li><li id="fn-9">Славя-Классик, День 6 — Виола. <a class="footnote-backref" href="#fnref-9" title="Назад к тексту">↩</a></li><li id="fn-10">Семён-Одиночка, День 4 — Помощь Кибернетикам. <a class="footnote-backref" href="#fnref-10" title="Назад к тексту">↩</a></li><li id="fn-11">Семён-Одиночка, День 5 — Игротека; День 5 — Свечка. Ответы. Герк. <a class="footnote-backref" href="#fnref-11" title="Назад к тексту">↩</a></li><li id="fn-12">Семён-Одиночка, День 5 — Свечка. <a class="footnote-backref" href="#fnref-12" title="Назад к тексту">↩</a></li><li id="fn-13">Семён-Одиночка, День 6. Ответы — Утро. Локи. <a class="footnote-backref" href="#fnref-13" title="Назад к тексту">↩</a></li><li id="fn-14">Коммон-рут, День 3 — Турнир <em>(и дневные сцены кружка)</em>. <a class="footnote-backref" href="#fnref-14" title="Назад к тексту">↩</a></li><li id="fn-15">Славя-Классик, День 7 — Отъезд. Опоздал. <a class="footnote-backref" href="#fnref-15" title="Назад к тексту">↩</a></li></ol>
+    </section>
+  </div>
+
+  <section class="article-backlinks">
+    <h2>Ссылки сюда</h2>
+    <p class="backlinks-desc">На эту статью ссылаются следующие страницы вики:</p>
+    <ul class="backlinks-list">
+      <li>
+        <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/zhenya.html" data-preview-slug="zhenya">Женя</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/kommon-rut.html" data-preview-slug="kommon-rut">Коммон-рут</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/semen-odinochka.html" data-preview-slug="semen-odinochka">Семён-Одиночка</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Славя</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/slavya-klassik.html" data-preview-slug="slavya-klassik">Славя-Классик</a>
+        <span class="backlink-type">(Рут)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tekhnosny-i-shurik.html" data-preview-slug="tekhnosny-i-shurik">Техносны и Шурик</a>
+        <span class="backlink-type">(Хронология / Разбор)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+        <span class="backlink-type">(Термин / Мир)</span>
+      </li>
+      <li>
+        <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+        <span class="backlink-type">(Персонаж)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="article-navboxes" aria-label="Навигационные таблицы">
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Персонажи «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Семён и его роли</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/gld.html" data-preview-slug="gld">ГЛД (Герк, Локи, Дрищ)</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/mazhor.html" data-preview-slug="mazhor">Мажор</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Героини</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/alisa.html" data-preview-slug="alisa">Алиса</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/lena.html" data-preview-slug="lena">Лена</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/miku.html" data-preview-slug="miku">Мику</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/slavya.html" data-preview-slug="slavya">Славя</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ulyana.html" data-preview-slug="ulyana">Ульяна</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/olga.html" data-preview-slug="olga">Ольга Дмитриевна</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Обитатели лагеря и ЦСР</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/sanych.html" data-preview-slug="sanych">Саныч</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/viola.html" data-preview-slug="viola">Виола</a>
+<span class="navbox-dot"> • </span>                <strong class="navbox-self">Шурик</strong>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/elektronik.html" data-preview-slug="elektronik">Электроник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/tonik.html" data-preview-slug="tonik">Тоник</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katushka.html" data-preview-slug="katushka">Катушка</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/zhenya.html" data-preview-slug="zhenya">Женя</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wiki-navbox">
+      <div class="navbox-header">
+        <span class="navbox-title">Устройство мира «7 Дней Лета: Lost Alpha»</span>
+        <button type="button" class="navbox-toggle" aria-expanded="true">[свернуть]</button>
+      </div>
+      <div class="navbox-body">
+        <div class="navbox-row">
+          <div class="navbox-group-label">Реальности и материя</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/multivers.html" data-preview-slug="multivers">Мультиверс</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/fantazmy.html" data-preview-slug="fantazmy">Фантазмы</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/porridzh.html" data-preview-slug="porridzh">Порридж</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/stertye.html" data-preview-slug="stertye">Стёртые</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Пограничье</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/doroga.html" data-preview-slug="doroga">Дорога</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/ogonki.html" data-preview-slug="ogonki">Огоньки</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/teni.html" data-preview-slug="teni">Тени</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/yulya.html" data-preview-slug="yulya">Юля</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Перемещение сознания</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/psr.html" data-preview-slug="psr">ПСР</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/kvank.html" data-preview-slug="kvank">Кванк</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/katapulta.html" data-preview-slug="katapulta">Катапульта</a>
+          </div>
+        </div>
+        <div class="navbox-row">
+          <div class="navbox-group-label">Контроль и защита</div>
+          <div class="navbox-group-items">
+                <a class="wikilink" href="../wiki/tsr-i-komitet.html" data-preview-slug="tsr-i-komitet">ЦСР и Комитет</a>
+<span class="navbox-dot"> • </span>                <a class="wikilink" href="../wiki/glushilka.html" data-preview-slug="glushilka">Глушилка</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="article-categories-bar">
+    <span class="cat-bar-label">Категории:</span>
+    <ul class="category-list">
+      <li><a class="cat-pill" href="../category/personazhi.html">Персонажи</a></li>
+      <li><a class="cat-pill" href="../category/obitateli-lagerya-i-tssr.html">Обитатели лагеря и ЦСР</a></li>
+    </ul>
+  </footer>
+</article>
+      </main>
+
+      <aside class="page-rail" aria-label="Боковая панель вики">
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Разделы вики</h2>
+          <ul class="rail-sections-list">
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-world">
+                <span class="rail-sec-icon">◈</span>
+                <span class="rail-sec-name">Устройство мира</span>
+                <span class="rail-sec-count">12</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link is-active" href="../index.html#sec-characters">
+                <span class="rail-sec-icon">☺</span>
+                <span class="rail-sec-name">Персонажи</span>
+                <span class="rail-sec-count">16</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-routes">
+                <span class="rail-sec-icon">⇄</span>
+                <span class="rail-sec-name">Сюжет, руты и разборы</span>
+                <span class="rail-sec-count">19</span>
+              </a>
+            </li>
+            <li>
+              <a class="rail-section-link" href="../index.html#sec-history">
+                <span class="rail-sec-icon">◷</span>
+                <span class="rail-sec-name">История мода и архив</span>
+                <span class="rail-sec-count">3</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Щит от спойлеров</h2>
+          <p class="rail-note">Переключатель в верхней панели управляет тем, какие спойлер-блоки открываются сразу:</p>
+          <ul class="rail-legend">
+            <li><span class="badge-dot">🟢</span> <strong>Общий слой</strong> — D0–D3, без финалов</li>
+            <li><span class="badge-dot">🟡</span> <strong>Руты</strong> — события и концовки веток</li>
+            <li><span class="badge-dot">🔴</span> <strong>Глубокий лор</strong> — устройство мира, порридж, Мажор</li>
+          </ul>
+        </section>
+
+        <section class="rail-module">
+          <h2 class="rail-module-title">Категории</h2>
+          <div class="rail-tag-cloud">
+            <a class="rail-cat-pill" href="../category/avtorskie-arkhivy.html">
+              Авторские архивы <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/geroini.html">
+              Героини <span>(7)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/istoriya-moda-i-arkhiv.html">
+              История мода и архив <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontrol-i-zashchita.html">
+              Контроль и защита <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/kontsovki.html">
+              Концовки <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/lena.html">
+              Лена <span>(1)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/mazhor.html">
+              Мажор <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/miku.html">
+              Мику <span>(2)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya.html">
+              Обитатели лагеря <span>(3)</span>
+            </a>
+            <a class="rail-cat-pill" href="../category/obitateli-lagerya-i-tssr.html">
+              Обитатели лагеря и ЦСР <span>(3)</span>
+            </a>
+          </div>
+        </section>
+
+<section class="rail-module rail-toc-module">
+  <h2 class="rail-module-title">На этой странице</h2>
+  <nav class="rail-toc-nav" aria-label="Быстрая навигация по статье">
+    <ul>
+      <li class="rail-toc-lvl-2">
+        <a href="#proiskhozhdenie-i-detstvo" data-toc-target="proiskhozhdenie-i-detstvo">Происхождение и детство</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#rol-v-syuzhete-po-rutam" data-toc-target="rol-v-syuzhete-po-rutam">Роль в сюжете по рутам</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#sliyanie-s-slepym-i-tekhnofantazm" data-toc-target="sliyanie-s-slepym-i-tekhnofantazm">Слияние с «Слепым» и технофантазм</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#klyuchevye-kadry" data-toc-target="klyuchevye-kadry">Ключевые кадры</a>
+      </li>
+      <li class="rail-toc-lvl-2">
+        <a href="#svyazi-s-drugimi-statyami" data-toc-target="svyazi-s-drugimi-statyami">Связи с другими статьями</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="fandom-footer">
+    <div class="fandom-footer-inner">
+      <div class="footer-left">
+        <strong>7 Дней Лета: Lost Alpha Вики</strong> — Неофициальная энциклопедия лора модификации «7 Дней Лета: Lost Alpha» (7DL).
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Главная</a>
+        <span>•</span>
+        <a href="../all-pages.html">Все статьи (50)</a>
+        <span>•</span>
+        <span>Категорий: 22</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wiki-link-preview" class="wiki-link-preview" hidden role="tooltip"></div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>
