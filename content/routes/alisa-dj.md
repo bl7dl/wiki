@@ -81,7 +81,7 @@ infobox:
 ## Ключевые кадры
 
 :::gallery
-assets/img/art/alisa-dj80.jpg | За диджейским пультом (Алиса-Диджей, День 3)
+assets/img/art/alisa-dj80.jpg | За диджейским пультом (Коммон-рут, День 3)
 assets/img/art/dvdj-studio.jpg | Ночная музыка и световые волны (Алиса-Диджей, День 7)
 assets/img/art/dvdj-bus.jpg | Прощальный автобус (Алиса-Диджей, День 7)
 assets/img/art/psr-alisa-family.jpg | Тени прошлого и детдомовской судьбы (Алиса-Диджей)

@@ -17,7 +17,7 @@ navboxes:
   - "routes"
   - "characters"
 quote:
-  text: "Выбери свою историю."
+  text: "Я с трудом вспоминаю, с чего всё началось…"
   author: "Пролог"
   source: "Коммон-рут, День 0 — Пролог"
 infobox:
